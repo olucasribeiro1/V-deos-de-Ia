@@ -1,0 +1,16 @@
+L1|Embaixo de cada rua tem quilômetros de cano que ninguém vê. Quando um deles entope ou racha, o esgoto vai parar no rio, na praia... e na sua casa.
+L2|Oi, eu sou o Davi. Hoje eu vou te mostrar como a Nortesul cuida dessa cidade escondida, sem quebrar a rua.
+L3|A Nortesul Hidrotecnologia trabalha com saneamento desde mil novecentos e noventa, em São Paulo, Rio de Janeiro, Bahia e Santa Catarina.
+L4|Antigamente, pra saber o que tinha dentro do cano, alguém tinha que descer no poço. Espaço apertado, pouco ar, gás tóxico. Perigoso.
+L5|Hoje, quem desce é a câmera. A câmera periscópio entra no poço presa num bastão de carbono, com zoom e luz de LED, e enxerga o cano sem ninguém entrar.
+L6|Quando precisa ir mais longe, entra o robô. Ele percorre a tubulação filmando tudo, e marca na tela a profundidade, a distância e a inclinação.
+L7|Trinca, raiz, gordura, cano deslocado: cada defeito fica registrado no lugar exato, direto no tablet da equipe.
+L8|E se o cano estiver danificado? Em vez de abrir uma vala na rua inteira, dá pra fazer um cano novo por dentro do velho.
+L9|Uma manga flexível com resina é inflada com ar dentro da tubulação, cola na parede e endurece. Pronto: cano novo, sem quebrar o asfalto.
+L10|Pra entupimento, a Nortesul tem o caminhão combinado de desobstrução, que já roda forte na Bahia. Ele carrega seis metros cúbicos, divididos entre água limpa e resíduo.
+L11|O jato de alta pressão desmancha o entupimento por dentro do cano, e ao mesmo tempo o vácuo suga tudo pro tanque. Sem pá, sem enxada, e sem ninguém dentro do poço.
+L12|Menos obra é menos entulho, menos caminhão rodando, menos trânsito parado, e menos esgoto vazando pro meio ambiente.
+L13|Tudo com área isolada, equipe com equipamento de proteção completo, e técnico acompanhando em tempo real.
+L14|Em Salvador, por exemplo, a Nortesul inspeciona a rede de esgoto a serviço da Embasa.
+L15|Tecnologia no lugar do esforço braçal. Precisão no lugar do achismo. Isso é Nortesul Hidrotecnologia.
+L16|Segue a Nortesul pra ver o trabalho que acontece debaixo dos seus pés.
