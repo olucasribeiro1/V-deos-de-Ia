@@ -12,7 +12,7 @@ Mistura **filmagem real** (as que você mandou) com **animação** (corte da rua
 - **sem trabalho braçal pesado** e **sem gente descendo no poço**;
 - **com menos impacto ambiental**.
 
-**Duração:** narração v3 com **1:37** (pausas encurtadas no próprio áudio, sem regerar; antes 1:47) (voz Will, um pouco mais rápida: speed 1.17 · stability 0.40 · style 0.35), mais o selo final ≈ **1:42**. Foco nos **métodos e na tecnologia**, sem a parte de história da empresa. Cortes de 1,3 a 2,5 s.
+**Duração:** narração v3 com **1:47** (aprovada, pausas originais) (voz Will, um pouco mais rápida: speed 1.17 · stability 0.40 · style 0.35), mais o selo final ≈ **1:52**. Foco nos **métodos e na tecnologia**, sem a parte de história da empresa. Cortes de 1,3 a 2,5 s.
 
 ## Logo e crachá
 - **Logo oficial do vídeo:** o **selo redondo original**, com fundo branco e aro dourado (`logo/nortesul-logo-circular.png`). Só a área de fora do círculo fica transparente, e o ícone da lente da captura de tela sai.
