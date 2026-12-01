@@ -15,12 +15,9 @@ Mistura **filmagem real** (as que você mandou) com **animação** (corte da rua
 **Duração:** narração gerada com **2:17** (350 palavras, voz Will, stability 0.40 · style 0.35 · speed 1.08), mais o cartão final com o logo ≈ **2:22**. Cortes de 1,5 a 3 s.
 
 ## Logo e crachá
-- O logo NORTESUL foi recortado com **fundo transparente** (`logo/`), em três versões:
-  - **original**, com símbolo azul e texto preto, para fundo claro;
-  - **azul + branco**, para fundo escuro;
-  - **toda branca**.
-- **Crachá do Davi:** o texto "NorteSul" sai. No lugar entra **só o logo com fundo transparente**, aplicado sobre o crachá branco para continuar legível. O crachá faz parte do boneco, então aparece em todas as cenas.
-- **Final:** o logo com fundo transparente, grande, montando as duas faixas azuis como água correndo.
+- **Logo oficial do vídeo:** o **selo redondo original**, com fundo branco e aro dourado (`logo/nortesul-logo-circular.png`). Só a área de fora do círculo fica transparente, e o ícone da lente da captura de tela sai.
+- **Crachá do Davi:** o texto "NorteSul" sai e entra o **selo redondo**. O crachá faz parte do boneco, então aparece em todas as cenas.
+- **Final:** o selo redondo grande, entrando com brilho no aro dourado.
 
 ## Sistema 2D ↔ real
 O Davi **transita entre a animação e as imagens reais**:
@@ -52,8 +49,8 @@ O Davi **transita entre a animação e as imagens reais**:
 | 12 | Menos obra é menos entulho, menos caminhão rodando, menos trânsito parado, e menos esgoto vazando pro meio ambiente. | Montagem com contadores caindo para verde; o rio e a praia do início voltam limpos | "ENTULHO ↓ · CO₂ ↓ · TRÂNSITO ↓ · VAZAMENTO ↓" |
 | 13 | Tudo com área isolada, equipe com equipamento de proteção completo, e técnico acompanhando em tempo real. | **Real:** a foto da equipe com correntes, cones, capacetes e a placa; o Davi aponta | "✓ ÁREA ISOLADA · ✓ EPI · ✓ ACOMPANHAMENTO" |
 | 14 | Em Salvador, por exemplo, a NORTESUL inspeciona a rede de esgoto a serviço da Embasa. | **Real:** a placa "A serviço da Embasa" + o vídeo WA0083 na orla | "SALVADOR · BA" |
-| 15 | Tecnologia no lugar do esforço braçal. Precisão no lugar do achismo. Isso é NORTESUL Hidrotecnologia. | O Davi fecha; o **logo com fundo transparente** monta com as duas faixas azuis "correndo" como água | Logo grande |
-| 16 | Segue a NORTESUL pra ver o trabalho que acontece debaixo dos seus pés. | Cartão final: **logo com fundo transparente** + site **nortesultec.com.br** + comercial@nortesultec.com.br | — |
+| 15 | Tecnologia no lugar do esforço braçal. Precisão no lugar do achismo. Isso é NORTESUL Hidrotecnologia. | O Davi fecha; o **selo redondo NORTESUL (branco e dourado)** entra com um brilho correndo no aro | Logo grande |
+| 16 | Segue a NORTESUL pra ver o trabalho que acontece debaixo dos seus pés. | Cartão final: **selo redondo NORTESUL** + site **nortesultec.com.br** + comercial@nortesultec.com.br | — |
 
 ## A confirmar
 - **Caminhão:** você disse "6 metros quadrados". Para tanque, o certo é **6 metros cúbicos** (6 mil litros), e assim está na narração. O tanque dividido entre água limpa e resíduo é o padrão desse tipo de caminhão. Não coloquei pressão nem vazão porque não achei a ficha do modelo; se tiver, eu ponho na tela.
