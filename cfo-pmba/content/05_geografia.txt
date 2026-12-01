@@ -1,0 +1,283 @@
+@D Ciências Humanas II — Geografia | #2f6f3e | Cerca de 10 das 20 questões de Ciências Humanas da PM · cobrada com textos longos e afirmativas I, II, III e IV
+
+@A Sociedade e natureza: recursos naturais, desigualdade e meio ambiente | 5 | 4 questões na PM 2025 (Q30, Q35, Q41, Q45) — o assunto mais cobrado de toda a parte de Humanas
+@H Mecanismos da natureza (base)
+- **Clima × tempo**: tempo é o estado momentâneo da atmosfera; clima é a sucessão habitual dos tipos de tempo. Fatores: latitude, altitude, maritimidade/continentalidade, massas de ar, correntes marinhas, relevo, vegetação.
+- **Climas do Brasil**: equatorial (Amazônia, quente e úmido), tropical (Brasil Central, chuvas no verão e inverno seco), tropical semiárido (sertão nordestino, chuvas escassas e irregulares), tropical litorâneo/atlântico (litoral leste, inclusive Salvador), tropical de altitude (Sudeste serrano), subtropical (Sul).
+- **Biomas brasileiros** (IBGE): Amazônia (maior), Cerrado ("berço das águas", fronteira agrícola), **Caatinga** (exclusivamente brasileiro, semiárido; presente em grande parte da Bahia), **Mata Atlântica** (o mais devastado, onde vive a maioria da população), Pantanal (maior planície alagável) e Pampa.
+- **Hidrografia**: o **Rio São Francisco** ("rio da integração nacional") nasce na Serra da Canastra (MG), atravessa a Bahia (barragem de Sobradinho) e deságua entre AL e SE; base da transposição para o semiárido.
+@H Recursos naturais e desigualdade (o que a UNEB cobra)
+- **Recursos renováveis** (água, solo, florestas, energia solar e eólica – se bem manejados) × **não renováveis** (petróleo, carvão, minérios).
+- **Desigualdade na apropriação**: as maiores reservas de petróleo estão no **Oriente Médio** (Arábia Saudita, Irã, Iraque), na Venezuela e na Rússia — não "no Hemisfério Norte desenvolvido". Os países ricos **consomem** muito mais recursos per capita do que possuem.
+- Exploração mineral na África e na América Latina: riqueza concentrada em **transnacionais**, comunidades locais pobres ("maldição dos recursos").
+- **Terras raras** (usadas em celulares, turbinas, carros elétricos): produção dominada pela **China**.
+- **Água**: o Brasil tem cerca de 12% da água doce superficial do mundo, mas mal distribuída (Amazônia tem a maior parte; Nordeste semiárido, a menor). Crise hídrica no **Chifre da África**, agravada por conflitos e pelo clima.
+- **Hidrelétricas**: energia renovável, mas com impactos (inundação de áreas, deslocamento de populações ribeirinhas e indígenas, perda de biodiversidade) — ex.: Belo Monte (PA), Sobradinho (BA).
+- **Sobrepesca** e poluição dos oceanos afetam comunidades pesqueiras e ecossistemas marinhos.
+@H Mudanças climáticas e justiça ambiental
+- O aquecimento global antrópico (gases de efeito estufa: CO2, metano) provoca **elevação do nível do mar** (ameaça pequenas ilhas e cidades costeiras de países pobres), eventos extremos (secas, enchentes, ondas de calor), insegurança alimentar e hídrica.
+- **Os países e grupos mais pobres são os mais vulneráveis**, com menor capacidade de adaptação — é a ideia de **injustiça/racismo ambiental**, frequente nas provas.
+- A **transição energética** (solar, eólica, hidrogênio verde) envolve também países emergentes (China lidera a produção de painéis solares; o Brasil e a Bahia são grandes produtores de energia eólica).
+!> Padrão das alternativas erradas em 2025: afirmar algo **absurdo do ponto de vista ambiental** ("o aquecimento aumentou a água no Nordeste", "o degelo aumentou as reservas na América Latina", "o desmatamento aumentou terras férteis") ou **absoluto** ("liderada exclusivamente pelos países desenvolvidos"). Elimine-as primeiro.
+Q: [UNEB 2025 – PM, Q30] Analise: I. A Amazônia é grande reserva de biodiversidade e reguladora climática, mas sua exploração intensa gera consequências ambientais e sociais, incluindo a exclusão de comunidades tradicionais. II. O acesso desigual à água no Brasil evidencia disparidades, com o semiárido nordestino enfrentando desafios históricos de abastecimento. III. A transição energética global é liderada exclusivamente pelos países mais desenvolvidos, enquanto os em desenvolvimento continuam dependentes de fósseis. IV. A sobrepesca tem impactado comunidades pesqueiras e causado desequilíbrio nos ecossistemas marinhos. Está correto:
+A) II, III e IV.
+B) I, II, III e IV.
+C) I, III e IV.
+D) I, II e III.
+E) I, II e IV.
+G: E | III erra pelo "exclusivamente" (China, Índia e Brasil também lideram em renováveis).
+Q: [UNEB 2025 – PM, Q41] Regiões menos desenvolvidas são mais vulneráveis às mudanças climáticas, por terem menor capacidade de mitigação e adaptação. Entre os exemplos de consequências, destaca-se:
+A) O agravamento das secas no sul da Espanha e da Itália, afetando a produção agrícola.
+B) O crescimento na oferta de terras agricultáveis devido ao desmatamento.
+C) O aumento da disponibilidade hídrica no Nordeste do Brasil devido ao aquecimento global.
+D) A diminuição da frequência de tempestades tropicais no Oceano Índico.
+E) A elevação do nível do mar, afetando especialmente pequenas ilhas e regiões costeiras de países em desenvolvimento.
+G: E | A une mudança climática + vulnerabilidade dos países pobres. A até é verdade, mas Espanha e Itália são países desenvolvidos.
+Q: [UNEB 2025 – PM, Q35 – adaptada] Considerando a relação desigual entre sociedade e recursos naturais agravada pela emergência climática, qual cenário a exemplifica?
+A) O acesso limitado ao petróleo nos países do Oriente Médio, que enfrentam escassez desse recurso.
+B) O crescimento das reservas de água potável na América Latina devido ao degelo.
+C) A intensificação das secas no sul da Espanha e da Itália.
+D) A abundância de alimentos no sul da Ásia devido ao aumento do nível do mar.
+E) A crise hídrica no Chifre da África, exacerbada por conflitos armados e mudanças climáticas, deixando milhões em vulnerabilidade extrema.
+G: E | O Oriente Médio é o maior detentor de petróleo (A absurda).
+Q: [UNEB 2025 – PM, Q45] Sobre desigualdades na distribuição dos recursos naturais: I. O Hemisfério Norte concentra a maior parte das reservas de petróleo, o que lhe permite dominar o mercado energético. II. A exploração mineral na África gera riquezas concentradas em multinacionais, enquanto comunidades locais permanecem pobres. III. A exploração de terras raras está concentrada na China. IV. Os impactos das hidrelétricas, como inundações e deslocamento de populações, são frequentemente ignorados nos discursos sobre sustentabilidade. Está correto:
+A) I e II.
+B) I, III e IV.
+C) I, II e IV.
+D) II, III e IV.
+E) I, II, III e IV.
+G: D | I está errada: as maiores reservas estão no Oriente Médio e na Venezuela, e não são controladas pelos países desenvolvidos do Norte.
+Q: [Estilo UNEB] O bioma brasileiro exclusivamente nacional, adaptado ao clima semiárido e predominante no interior da Bahia, é:
+A) o Cerrado.
+B) o Pantanal.
+C) o Pampa.
+D) a Caatinga.
+E) a Mata Atlântica.
+G: D | Vegetação xerófila, caducifólia.
+
+@A Espaço mundial: capitalismo, industrialização, transnacionais e nova ordem | 4 | PM Q43 (dominação e subordinação); itens 2.1 a 2.6 do edital
+- **Fases do capitalismo**: comercial/mercantil (séc. XV-XVIII) → industrial (séc. XVIII-XIX) → financeiro/monopolista (fim do séc. XIX, imperialismo) → informacional/globalizado (pós-1970).
+- **Divisão Internacional do Trabalho (DIT)**: **clássica** – países centrais exportam manufaturados e países periféricos, matérias-primas; **nova DIT** (pós-1950) – industrialização de alguns periféricos (Brasil, México, Tigres Asiáticos, depois China) com filiais de **transnacionais**, que buscam mão de obra barata, incentivos fiscais e mercado consumidor. O centro mantém o controle da **tecnologia, das finanças e das marcas**.
+- **Dominação × subordinação**: dívida externa, **neoliberalismo** (Consenso de Washington, privatizações, abertura comercial, Estado mínimo) imposto por **FMI e Banco Mundial** como condição para empréstimos nos anos 1980-90 → maior **dependência** dos periféricos.
+- **Fim da Guerra Fria**: crise do socialismo soviético, **queda do Muro de Berlim (1989)** e **desagregação da URSS (1991)**, surgimento da CEI. **Nova ordem mundial**: unipolar no plano militar (EUA) e **multipolar** no econômico (EUA, União Europeia, Japão, China). Ascensão dos **BRICS** (Brasil, Rússia, Índia, China, África do Sul; ampliado a partir de 2024).
+- **Organizações**: ONU (política), OMC (comércio, 1995), FMI (estabilidade financeira), Banco Mundial (desenvolvimento), OTAN (militar), G7 e G20.
+- **Classificações**: desenvolvidos × subdesenvolvidos (ou centro × periferia; Norte × Sul). **IDH** (renda, educação, longevidade).
+Q: [UNEB 2025 – PM, Q43] Qual alternativa melhor exemplifica as dinâmicas de dominação e subordinação entre países centrais e periféricos?
+A) Políticas que promovem desenvolvimento igualitário entre Norte e Sul.
+B) A aplicação de políticas neoliberais em países periféricos, que intensificaram a dependência econômica em relação aos países centrais.
+C) A expansão das megacidades nos países desenvolvidos sem impactos nos periféricos.
+D) O equilíbrio econômico promovido pela globalização.
+E) O fortalecimento da economia agrícola dos subdesenvolvidos sem intervenção externa.
+G: B | FMI/Banco Mundial e o receituário neoliberal.
+Q: [Estilo UNEB] A Nova Divisão Internacional do Trabalho caracteriza-se:
+A) pela ausência total de indústrias nos países subdesenvolvidos.
+B) pela industrialização de alguns países periféricos por meio de filiais de transnacionais, mantendo-se nos países centrais o controle tecnológico e financeiro.
+C) pela exportação de manufaturados exclusivamente pelos países africanos.
+D) pelo fim das empresas transnacionais.
+E) pela volta do pacto colonial.
+G: B | Industrialização "dependente" ou "tardia".
+Q: [Estilo UNEB] O fim da Guerra Fria trouxe:
+A) o fortalecimento do Pacto de Varsóvia.
+B) a desagregação da URSS (1991) e a expansão da globalização sob uma ordem econômica multipolar.
+C) a reunificação da Coreia.
+D) a extinção da OTAN.
+E) a bipolaridade entre China e Japão.
+G: B | A OTAN não acabou — expandiu-se para o Leste.
+Q: [Estilo UNEB] São motivos que levam transnacionais a instalar fábricas em países periféricos, EXCETO:
+A) maior controle tecnológico e de pesquisa nos países periféricos.
+B) mão de obra mais barata.
+C) legislação ambiental e trabalhista mais flexível.
+D) incentivos fiscais.
+E) mercado consumidor em expansão.
+G: A | Pesquisa e tecnologia ficam nas matrizes (países centrais).
+Q: [Estilo UNEB] O Índice de Desenvolvimento Humano (IDH) considera:
+A) apenas o PIB.
+B) número de transnacionais.
+C) produção industrial e exportações.
+D) renda, educação e expectativa de vida.
+E) população absoluta e área.
+G: D | Três dimensões.
+
+@A Cidade e campo: tecnologia, agropecuária e urbanização | 4 | PM Q28 e Q44; itens 2.1.2, 3.2.1 e 3.2.2 do edital
+@H Transformações no campo
+- **Modernização conservadora** da agricultura brasileira (pós-1960): mecanização, insumos químicos, crédito rural, **Revolução Verde** → aumento da produtividade, mas também **concentração fundiária**, **êxodo rural**, expulsão de pequenos produtores e impactos ambientais (desmatamento, agrotóxicos, assoreamento).
+- **Agronegócio** e complexos agroindustriais integrados ao mercado global (soja, milho, carne, celulose); **fronteira agrícola** avançando sobre o Cerrado e a Amazônia; **MATOPIBA** (Maranhão, Tocantins, Piauí e **Bahia** – oeste baiano, Luís Eduardo Magalhães e Barreiras).
+- **Agricultura de precisão** (GPS, drones, sensores) integra o campo às **redes globais** de produção e consumo — o rural **não é isolado** nem autossuficiente.
+- **Agricultura familiar**: responsável por grande parte dos alimentos do mercado interno; luta pela reforma agrária (MST).
+@H Urbanização brasileira
+- Acelerada a partir de 1950-60, impulsionada pela **industrialização** e pelo **êxodo rural**; hoje cerca de 85% da população é urbana.
+- **Metropolização** (regiões metropolitanas, como a RMS – Salvador), **conurbação**, **megalópole** (eixo Rio–São Paulo), **macrocefalia urbana**, rede urbana hierarquizada (metrópoles nacionais e regionais; **Salvador é metrópole regional**).
+- **Problemas**: favelização, segregação socioespacial, déficit habitacional, mobilidade, violência, enchentes e deslizamentos em áreas de risco; **gentrificação**.
+- **Desconcentração industrial** (desde os anos 1970-90): indústrias saem da região metropolitana de São Paulo para o interior e para outros estados (guerra fiscal) — ex.: polos automotivos na Bahia e em PE; Polo Petroquímico de Camaçari (BA, 1978).
+Q: [UNEB 2025 – PM, Q28] Sobre a relação cidade-campo: I. A revolução tecnológica e a mecanização aumentaram a produtividade, mas resultaram em concentração de terras e êxodo rural. II. A industrialização metropolitana atraiu a força de trabalho rural, gerando urbanização acelerada no século XX. III. A desconcentração industrial a partir de 1990 favoreceu relação mais equilibrada entre urbano e rural e a diversificação econômica do interior. IV. As áreas rurais, com as tecnologias de informação, permanecem isoladas das redes globais, economicamente independentes dos centros urbanos. Está correto:
+A) I, II, III e IV.
+B) Somente I, II e III.
+C) Somente II, III e IV.
+D) Somente I e II.
+E) Somente I, III e IV.
+G: B | IV é falsa: o campo está integrado às redes globais.
+Q: [UNEB 2025 – PM, Q44] Qual alternativa melhor descreve o impacto das práticas tecnológicas no setor rural e sua inserção nas redes globais?
+A) A agricultura de precisão e as tecnologias de automação aumentam a produtividade rural e contribuem para a maior interconexão das áreas rurais com as redes globais de consumo e produção.
+B) Uso de tecnologias tradicionais sem preocupação com interações globais, mantendo a economia rural isolada.
+C) A modernização das cidades não se reflete no setor rural.
+D) A desconexão das áreas rurais das cadeias globais.
+E) A diminuição do papel do setor rural nas economias periféricas.
+G: A | Integração campo–mercado global.
+Q: [Estilo UNEB] A "modernização conservadora" da agricultura brasileira recebe esse nome porque:
+A) preservou as técnicas tradicionais.
+B) modernizou a produção sem alterar a estrutura fundiária concentrada, aprofundando desigualdades.
+C) promoveu ampla reforma agrária.
+D) eliminou o uso de máquinas.
+E) aumentou a população rural.
+G: B | Moderniza técnicas, conserva o latifúndio.
+Q: [Estilo UNEB] O oeste baiano integra a região conhecida como MATOPIBA, caracterizada:
+A) pela produção de cacau na Mata Atlântica.
+B) pela exploração de petróleo em águas profundas.
+C) pela expansão da fronteira agrícola de grãos (especialmente soja) sobre o Cerrado.
+D) pelo turismo de praia.
+E) pela pecuária extensiva de subsistência.
+G: C | Maranhão, Tocantins, Piauí e Bahia.
+Q: [Estilo UNEB] O fenômeno em que duas ou mais cidades crescem até que suas malhas urbanas se encontrem chama-se:
+A) metropolização.
+B) megalópole.
+C) gentrificação.
+D) conurbação.
+E) desmetropolização.
+G: D | Ex.: Salvador e Lauro de Freitas.
+
+@A População: crescimento, estrutura, migrações e mobilidade | 4 | PM Q33; item 2.4 e 3.2.3 do edital
+- **Transição demográfica**: altas natalidade e mortalidade → queda da mortalidade (crescimento acelerado) → queda da natalidade → baixo crescimento. O Brasil está na fase final: **taxa de fecundidade abaixo da reposição (≈ 1,6 filho por mulher; reposição = 2,1)** e **envelhecimento** da população (pirâmide com base estreita e topo largo).
+- **Países desenvolvidos**: crescimento baixo, nulo ou negativo (Japão, Itália, Alemanha), envelhecimento → pressão na **previdência** e **incentivo à imigração** para suprir mão de obra.
+- **Países subdesenvolvidos** (sobretudo África subsaariana): crescimento ainda elevado.
+- **Teorias**: **Malthusiana** (população cresce em PG, alimentos em PA → controle moral), **Neomalthusiana** (controle de natalidade nos pobres), **Reformista** (a pobreza gera o crescimento, não o contrário; solução = desenvolvimento social).
+- **Migrações**: internacionais (busca de trabalho, refugiados de guerras e do clima; restrições crescentes nos EUA e na Europa; fluxo de venezuelanos e haitianos para o Brasil); internas no Brasil: nordestinos para o Sudeste (séc. XX), para o Centro-Oeste e a Amazônia (fronteira agrícola), **migração de retorno** ao Nordeste (anos 2000), **migração pendular** (casa–trabalho em regiões metropolitanas), **êxodo rural**, **transumância** (sazonal).
+- **Conceitos**: população **absoluta** (total – Brasil ≈ 203 milhões no Censo 2022) × **relativa** (densidade demográfica = hab/km²); **PEA**; **bônus demográfico** (proporção alta de pessoas em idade ativa).
+Q: [UNEB 2025 – PM, Q33] Analise: I. A migração internacional busca melhores condições econômicas, mas enfrenta barreiras crescentes por políticas mais restritivas. II. O crescimento populacional dos países desenvolvidos supera o dos subdesenvolvidos, devido à alta natalidade. III. A mobilidade interna no Brasil está associada à desigualdade regional, com fluxos para Sul e Sudeste. IV. A estagnação demográfica em nações desenvolvidas tem levado a políticas de incentivo à imigração. Está correto:
+A) II, III e IV.
+B) I, III e IV.
+C) I, II, III e IV.
+D) I e III.
+E) II e IV.
+G: B | II é falsa: os desenvolvidos crescem menos. (Gabarito oficial: B.)
+Q: [Estilo UNEB] A redução da taxa de fecundidade no Brasil para menos de 2,1 filhos por mulher indica que:
+A) a população cresce aceleradamente.
+B) a mortalidade infantil aumentou.
+C) a população tende, a longo prazo, a parar de crescer e envelhecer.
+D) a pirâmide etária tem base larga.
+E) o Brasil está no início da transição demográfica.
+G: C | Abaixo do nível de reposição.
+Q: [Estilo UNEB] A teoria demográfica que afirma que a melhoria das condições sociais (educação, saúde, renda) leva naturalmente à redução da natalidade é a:
+A) neomalthusiana.
+B) mercantilista.
+C) malthusiana.
+D) darwinista.
+E) reformista.
+G: E | Inverte a lógica malthusiana.
+Q: [Estilo UNEB] O deslocamento diário de trabalhadores que moram em Lauro de Freitas ou Camaçari e trabalham em Salvador é exemplo de:
+A) transumância.
+B) migração de retorno.
+C) migração pendular.
+D) diáspora.
+E) êxodo rural.
+G: C | Ida e volta no mesmo dia.
+Q: [Estilo UNEB] Densidade demográfica é:
+A) a diferença entre natalidade e mortalidade.
+B) o número total de habitantes.
+C) a taxa de crescimento anual.
+D) a proporção de idosos.
+E) a relação entre o número de habitantes e a área (hab/km²).
+G: E | População relativa.
+
+@A Brasil: formação territorial, industrialização, Estado e regionalização | 4 | PM Q34 (políticas territoriais) e Q42 (desenvolvimento desigual e combinado); item 3 do edital
+@H Industrialização brasileira (tardia, dependente e concentrada)
+T| Fase | Características
+T| Até 1930 | Indústria de bens de consumo não duráveis (tecidos, alimentos), capital do café, imigrantes
+T| Era Vargas (1930-1945) | **Substituição de importações**; Estado investe na **indústria de base** (CSN – Volta Redonda, Vale do Rio Doce, depois Petrobras)
+T| JK (1956-1961) | **Tripé**: capital estatal + capital privado nacional + capital estrangeiro; bens de consumo duráveis (automóveis); concentração no Sudeste
+T| Ditadura (1964-1985) | "Milagre econômico", grandes obras, endividamento externo; Polo de Camaçari (BA)
+T| Anos 1990 em diante | Abertura comercial, privatizações, **desconcentração industrial** e guerra fiscal; desindustrialização relativa e reprimarização da pauta exportadora (commodities)
+@H Papel do Estado e políticas territoriais
+O Estado regula o uso do território, planeja e distribui infraestrutura. Políticas territoriais devem buscar **redistribuição equitativa** de recursos e infraestrutura entre regiões, reduzindo disparidades entre centro e periferia, com **desenvolvimento sustentável e justiça social** (gabarito da PM 2025). Exemplos históricos: **SUDENE** (1959, Celso Furtado), **SUDAM** (1966), **Zona Franca de Manaus** (1967), construção de Brasília (interiorização), transposição do São Francisco, programas habitacionais.
+@H Regionalizações do Brasil
+T| Proposta | Regiões | Critério
+T| IBGE (oficial; atual desde 1988, com o Tocantins) | Norte, Nordeste, Sudeste, Sul e Centro-Oeste | Limites estaduais; fins estatísticos e administrativos
+T| Geoeconômica (Pedro Geiger, 1967) | Amazônia, Nordeste e Centro-Sul | Processo histórico-econômico; não segue limites estaduais (o norte de MG fica no Nordeste)
+T| Quatro Brasis (Milton Santos – geógrafo **baiano** – e Maria Laura Silveira) | Região Concentrada, Nordeste, Centro-Oeste e Amazônia | Difusão do **meio técnico-científico-informacional**
+**Desenvolvimento desigual e combinado**: as regiões têm níveis diferentes de modernização, mas estão **interligadas** por fluxos econômicos e sociais (capitais, migrantes, mercadorias), de modo que as transformações de uma afetam as outras — não há regiões "isoladas".
+Q: [UNEB 2025 – PM, Q42] Assinale a alternativa que melhor explica o conceito de desenvolvimento desigual e combinado no Brasil:
+A) A regionalização é marcada por uniformidade, exigindo políticas unificadas.
+B) Coexistem regiões industrializadas e rurais sem qualquer interdependência.
+C) O crescimento concentra-se nas regiões desenvolvidas enquanto Norte e Nordeste estagnam sem interação.
+D) As regiões, embora apresentem níveis distintos de desenvolvimento, estão interconectadas por fluxos econômicos e sociais, configurando um desenvolvimento desigual, mas combinado, em que as transformações de uma região impactam outras.
+E) Norte e Nordeste são completamente isolados do restante do país.
+G: D | "Desigual" (níveis diferentes) + "combinado" (interdependência).
+Q: [UNEB 2025 – PM, Q34] Assinale a principal função das políticas territoriais do Estado em relação à equidade e ao desenvolvimento sustentável:
+A) Centralizar decisões nas metrópoles, com pouca intervenção nas periferias.
+B) Focar exclusivamente nos impactos ambientais urbanos.
+C) Promover a redistribuição equitativa dos recursos naturais e da infraestrutura entre as regiões, reduzindo disparidades entre áreas centrais e periféricas, assegurando desenvolvimento sustentável e justiça social.
+D) Concentrar as atividades econômicas nas áreas metropolitanas.
+E) Fomentar a especulação imobiliária nas grandes cidades.
+G: C | Equidade territorial.
+Q: [Estilo UNEB] Na regionalização geoeconômica do Brasil, a Bahia está inteiramente:
+A) no Centro-Sul.
+B) no Nordeste.
+C) na Amazônia.
+D) fora de qualquer região.
+E) dividida entre Amazônia e Centro-Sul.
+G: B | O Nordeste geoeconômico inclui toda a Bahia (e o norte de MG).
+Q: [Estilo UNEB] O "tripé" econômico do governo JK combinava:
+A) agricultura, pecuária e mineração.
+B) indústria de base exclusivamente estatal.
+C) café, açúcar e algodão.
+D) capital estatal, capital privado nacional e capital estrangeiro.
+E) Estado mínimo, privatizações e abertura.
+G: D | Base do Plano de Metas.
+Q: [Estilo UNEB] O geógrafo Milton Santos propôs dividir o Brasil em "quatro Brasis" com base:
+A) na produção de café.
+B) nos limites estaduais.
+C) apenas no clima.
+D) na difusão desigual do meio técnico-científico-informacional pelo território.
+E) na quantidade de população indígena.
+G: D | Região Concentrada (Sudeste e Sul), Nordeste, Centro-Oeste e Amazônia.
+
+@A Ciências Humanas no BM: conhecimento, poder, sistemas e espaço global | 3 | Conteúdo do Anexo III (itens 1 a 7), cobrado no BM 2025 (Q28, Q33, Q39, Q41, Q44)
+O edital do Bombeiro traz Ciências Humanas em forma de **competências**: compreender processos históricos e geográficos; análise crítica de conjunturas; organização do espaço geográfico; inter-relações filosóficas, sociológicas e culturais; sistemas econômicos (propriedade e produção); o homem no espaço global (bens materiais e valores sociais); **o conhecimento como forma de poder**.
+- **"Conhecimento é poder"** (*scientia potentia est*, atribuída a **Francis Bacon**, séc. XVII): quem domina informação e técnica controla a natureza e a sociedade. **Michel Foucault**: saber e poder estão interligados (disciplina, vigilância). O **Iluminismo** (séc. XVIII, e não o feudalismo) fez da razão e do conhecimento a base da crítica ao poder absoluto.
+- **Revolução técnico-científico-informacional** (Terceira Revolução Industrial, pós-1970): informática, biotecnologia, robótica, novos materiais e energia; base da globalização; aumenta a velocidade da informação e também a exclusão digital.
+- **Consumo e valores**: o consumo de bens materiais não é só necessidade básica — expressa **status e identidade**, e varia conforme o contexto histórico e cultural (sociedade de consumo, Bauman).
+- **Espaço geográfico**: produto da interação sociedade–natureza; o **desmatamento na Amazônia** relaciona-se à expansão agropecuária e a políticas de incentivo ao crescimento (gabarito BM 2025).
+Q: [UNEB 2025 – BM, Q28] A organização do espaço geográfico reflete as interações sociedade–meio ambiente. Assinale a correta:
+A) Os desertos não apresentam interação humana ou exploração econômica.
+B) A urbanização não altera os ecossistemas locais.
+C) As mudanças climáticas não têm relação com atividades humanas.
+D) A exploração de recursos naturais não impacta a biodiversidade.
+E) O avanço do desmatamento na Amazônia é consequência da expansão agropecuária e de políticas de incentivo ao crescimento econômico na região.
+G: E | Todas as outras negam a relação sociedade–natureza.
+Q: [UNEB 2025 – BM, Q41] As inter-relações entre aspectos das sociedades humanas: é correto afirmar que:
+A) O colonialismo europeu resultou em transformações econômicas, culturais e políticas nos territórios ocupados, muitas vezes à custa das populações locais e de seus recursos.
+B) A Revolução Científica não teve impacto fora da Europa.
+C) O Renascimento ignorou completamente as tradições anteriores.
+D) O Mercosul surgiu sem base histórica de integração.
+E) As cidades gregas se desenvolveram só pela geografia.
+G: A | Leitura crítica do colonialismo.
+Q: [UNEB 2025 – BM, Q33 – adaptada] Sobre as relações entre o homem, os bens materiais e os valores sociais no espaço global, é correto afirmar:
+A) Os valores sociais associados ao consumo de bens materiais variam de acordo com o contexto histórico e cultural, influenciando o status e a identidade dos indivíduos.
+B) A sociedade industrial eliminou a influência de valores sociais na produção.
+C) A globalização reduziu as desigualdades econômicas entre as nações.
+D) As economias emergentes não produzem bens no espaço global.
+E) O consumo reflete exclusivamente necessidades básicas.
+G: A | Consumo como valor social e identitário.
+Q: [Estilo UNEB] A expressão "conhecimento é poder" relaciona-se à ideia de que:
+A) apenas a força militar gera poder.
+B) o feudalismo do século XVIII valorizou a razão científica.
+C) o domínio da informação e da técnica confere capacidade de controle sobre a natureza e sobre a sociedade.
+D) o conhecimento não tem relação com as estruturas sociais.
+E) o saber é neutro e desinteressado.
+G: C | Bacon; Foucault aprofunda a relação saber–poder.
+Q: [Estilo UNEB] A Terceira Revolução Industrial (técnico-científico-informacional) tem como base:
+A) máquina a vapor e carvão.
+B) eletricidade e petróleo apenas.
+C) informática, telecomunicações, biotecnologia e robótica.
+D) a manufatura artesanal.
+E) a energia hidráulica dos moinhos.
+G: C | A 1ª foi vapor/carvão; a 2ª, eletricidade/petróleo/aço.

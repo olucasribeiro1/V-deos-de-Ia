@@ -1,0 +1,384 @@
+@D Direito Administrativo, Estatuto PMBA e LGPD | #4a2c82 | 1 questão na PM 2025 e 4 no BM 2025 · o Estatuto (Lei 7.990/01) é a lei da sua futura carreira
+
+@A Princípios da Administração Pública | 4 | PM 2025, Q71 (anulada – moralidade × impessoalidade no uso de viatura para fins particulares)
+@H Princípios expressos – art. 37 da CF (LIMPE)
+T| Princípio | Significado | Exemplo
+T| **Legalidade** | O administrador só pode fazer o que a lei **permite/determina** (para o particular: pode tudo que a lei não proíbe) | Não pode aplicar sanção não prevista em lei
+T| **Impessoalidade** | Atuação voltada ao interesse público, sem favorecimentos ou perseguições; os atos são imputados ao órgão, não ao agente; vedada promoção pessoal | Proibição de nome/foto de autoridade em propaganda oficial (art. 37, §1º); nepotismo
+T| **Moralidade** | Ética, honestidade, probidade, boa-fé | Usar viatura oficial para fins particulares viola moralidade (e impessoalidade)
+T| **Publicidade** | Transparência e divulgação oficial dos atos (condição de eficácia), ressalvado o sigilo legal | Portal da transparência; publicação no DOE
+T| **Eficiência** (EC 19/98) | Melhores resultados com menor custo; qualidade, celeridade | Avaliação de desempenho; estágio probatório
+@H Princípios implícitos/reconhecidos
+- **Supremacia do interesse público** sobre o privado e **indisponibilidade do interesse público** (os dois "superprincípios").
+- **Razoabilidade e proporcionalidade** (adequação, necessidade, proporcionalidade em sentido estrito) — fundamental no uso da força.
+- **Autotutela** (Súmula 473 STF): a Administração **pode anular** seus atos ilegais e **revogar** os inconvenientes ou inoportunos, respeitados os direitos adquiridos.
+- **Continuidade do serviço público**, **motivação**, **segurança jurídica**, **finalidade**, **hierarquia**.
+Q: [UNEB 2025 – PM, Q71 – adaptada] Um soldado recebeu ordem para usar veículo público em caráter particular, transportando bens pessoais de um superior, e recusou-se, invocando princípio da Administração. O princípio mais diretamente invocado é o da:
+A) publicidade.
+B) eficiência.
+C) impessoalidade.
+D) moralidade.
+E) legalidade.
+G: D | A banca **anulou** a questão (moralidade, impessoalidade e legalidade estão todas envolvidas). Fique com a ideia: uso de bem público para interesse privado ofende a moralidade administrativa — e o art. 57, X, do Estatuto da PMBA prevê demissão para quem utiliza pessoal ou recurso material da repartição em atividades particulares.
+Q: [Estilo UNEB] A vedação de que conste nome ou imagem de autoridade em publicidade de obras públicas decorre principalmente do princípio da:
+A) hierarquia.
+B) continuidade.
+C) eficiência.
+D) autotutela.
+E) impessoalidade.
+G: E | Art. 37, §1º, CF.
+Q: [Estilo UNEB] Segundo o princípio da legalidade, na Administração Pública:
+A) vale apenas para atos discricionários.
+B) basta a ordem do superior.
+C) o agente pode fazer tudo o que a lei não proíbe.
+D) a lei é dispensável quando há interesse público.
+E) o agente só pode fazer o que a lei autoriza ou determina.
+G: E | Legalidade estrita (administrativa).
+Q: [Estilo UNEB] A possibilidade de a Administração anular seus próprios atos ilegais, sem precisar recorrer ao Judiciário, decorre do princípio da:
+A) indisponibilidade.
+B) autotutela.
+C) impessoalidade.
+D) eficiência.
+E) publicidade.
+G: B | Súmula 473 do STF.
+Q: [Estilo UNEB] O princípio da eficiência foi inserido expressamente no art. 37 da CF pela:
+A) EC 45/2004.
+B) Lei 9.784/99.
+C) redação original de 1988.
+D) EC 19/1998 (Reforma Administrativa).
+E) EC 104/2019.
+G: D | Os outros quatro são originais.
+
+@A Poderes administrativos e abuso de poder | 5 | BM 2025, Q74 (poder de polícia – interdição de prédio). Item 2 do edital
+T| Poder | Conceito | Exemplo
+T| **Vinculado** | Lei define todos os elementos; sem margem de escolha | Concessão de aposentadoria compulsória
+T| **Discricionário** | Lei dá margem de escolha (conveniência e oportunidade = **mérito administrativo**), dentro dos limites legais | Definir horários de policiamento; autorização de uso
+T| **Hierárquico** | Organizar, distribuir funções, **dar ordens, fiscalizar, rever, delegar e avocar** dentro da estrutura interna | Comandante distribui o efetivo; superior revê ato de subordinado
+T| **Disciplinar** | **Apurar infrações e aplicar penalidades** a servidores e a particulares com **vínculo especial** (contratados, alunos) | Aplicar detenção a policial; multar empresa contratada
+T| **Regulamentar (normativo)** | Editar decretos e regulamentos para **fiel execução da lei** (art. 84, IV, CF), sem inovar | Decreto que regulamenta o Estatuto
+T| **De polícia** | **Limitar e condicionar o exercício de direitos, liberdades e o uso da propriedade em benefício do interesse público** (CTN, art. 78) | **Interdição** de prédio, vistoria do Corpo de Bombeiros (AVCB), apreensão de mercadorias, fechamento de estabelecimento
+@H Poder de polícia em detalhe
+- **Atributos (DAC)**: **D**iscricionariedade (em regra), **A**utoexecutoriedade (executa sem ordem judicial), **C**oercibilidade (imposição, inclusive com força).
+- **Ciclo**: ordem de polícia (lei) → consentimento (licença, autorização) → fiscalização → sanção.
+- **Polícia administrativa** (ilícitos administrativos; preventiva; recai sobre **bens, direitos e atividades**; vários órgãos) × **polícia judiciária** (ilícitos penais; repressiva/investigativa; recai sobre **pessoas**; Polícia Civil/PF). A PM, ao fazer **policiamento ostensivo**, exerce polícia administrativa (preventiva).
+- Delegação: o STF admite delegar consentimento, fiscalização e sanção a pessoas de direito privado da Administração indireta (prestadoras de serviço público), mas **não a ordem de polícia** (Tema 532).
+@H Abuso de poder (gênero)
+- **Excesso de poder**: o agente é competente mas **ultrapassa os limites** de sua competência (vício de **competência**).
+- **Desvio de poder/de finalidade**: o agente pratica o ato com **finalidade diversa** do interesse público (vício de **finalidade**) — ex.: remover um policial por perseguição pessoal.
+- O abuso pode ser comissivo ou omissivo; pode configurar crime (Lei 13.869/2019).
+Q: [UNEB 2025 – BM, Q74] Durante uma vistoria, o Corpo de Bombeiros interditou um prédio em risco de desabamento. Essa ação é exemplo de:
+A) Poder disciplinar.
+B) Poder discricionário.
+C) Poder de polícia.
+D) Poder hierárquico.
+E) Poder regulamentar.
+G: C | Limitação ao uso da propriedade em nome da segurança coletiva.
+Q: [Estilo UNEB] O Comandante de um batalhão avoca para si a decisão de um processo que estava com um subordinado. Exerce o poder:
+A) disciplinar.
+B) de polícia.
+C) hierárquico.
+D) vinculado.
+E) regulamentar.
+G: C | Avocar e delegar são manifestações da hierarquia.
+Q: [Estilo UNEB] Um oficial transfere um sargento para uma cidade distante para puni-lo por ter feito uma denúncia. Houve:
+A) exercício regular do poder hierárquico.
+B) desvio de finalidade.
+C) excesso de poder por incompetência.
+D) poder regulamentar.
+E) ato vinculado válido.
+G: B | A remoção não serve para punir: finalidade desviada.
+Q: [Estilo UNEB] São atributos do poder de polícia:
+A) tipicidade, onerosidade e vinculação.
+B) motivação, publicidade e eficiência.
+C) discricionariedade, autoexecutoriedade e coercibilidade.
+D) delegabilidade total, autonomia e soberania.
+E) imperatividade, gratuidade e hierarquia.
+G: C | DAC.
+Q: [Estilo UNEB] A polícia administrativa distingue-se da polícia judiciária porque:
+A) a judiciária atua sobre ilícitos administrativos.
+B) não há diferença.
+C) a administrativa atua sobre pessoas e reprime crimes.
+D) a administrativa atua predominantemente de forma preventiva sobre bens, direitos e atividades, enquanto a judiciária apura ilícitos penais.
+E) ambas são exercidas exclusivamente pela Polícia Civil.
+G: D | Preventiva × repressiva/investigativa.
+
+@A Atos administrativos: conceito, requisitos, atributos, classificação e extinção | 4 | BM 2025, Q77 (autoexecutoriedade). Item 3 do edital
+**Conceito**: manifestação unilateral de vontade da Administração (ou de quem lhe faça as vezes), que, agindo nessa qualidade, tenha por fim imediato adquirir, resguardar, transferir, modificar, extinguir e declarar direitos, ou impor obrigações, sob regime de direito público e sujeita a controle.
+@H Requisitos / elementos (CO-FI-FO-MO-OB)
+T| Elemento | Conceito | Vinculado ou discricionário?
+T| **Co**mpetência | Quem pode praticar (definida em lei); delegável e avocável, salvo exclusiva | Sempre vinculado
+T| **Fi**nalidade | Interesse público (genérico) e o fim específico previsto em lei | Sempre vinculado
+T| **Fo**rma | Modo de exteriorização (em regra escrita) | Vinculado
+T| **Mo**tivo | Situação de fato e de direito que justifica o ato. **Teoria dos motivos determinantes**: o motivo declarado vincula a validade do ato | Pode ser discricionário (mérito)
+T| **Ob**jeto | Conteúdo, o efeito jurídico imediato | Pode ser discricionário (mérito)
+@H Atributos (PATI)
+- **P**resunção de legitimidade e veracidade (relativa – admite prova em contrário); **A**utoexecutoriedade (executa sem ordem judicial – ex.: fechamento de estabelecimento por descumprir normas de incêndio, demolição de construção em risco); **T**ipicidade (corresponde a figuras definidas em lei); **I**mperatividade (impõe obrigações independentemente da concordância do particular).
+@H Classificação e espécies
+- **Vinculados** × **discricionários**; **simples** (um órgão), **complexos** (vontades de órgãos diferentes formam um ato – ex.: nomeação que depende de aprovação do Senado), **compostos** (um ato principal + um acessório – ex.: ato que depende de visto); **gerais** × **individuais**; **internos** × **externos**; de **império** × de **gestão** × de **expediente**.
+- Espécies: **normativos** (decretos, regulamentos, regimentos, resoluções), **ordinatórios** (portarias, ordens de serviço, circulares, instruções), **negociais** (**licença** – vinculada e definitiva; **autorização** – discricionária e precária; permissão; aprovação; visto; homologação), **enunciativos** (certidões, atestados, pareceres), **punitivos** (multas, interdições, sanções disciplinares).
+@H Extinção
+T| Forma | Motivo | Quem | Efeitos
+T| **Anulação** | **Ilegalidade** | Administração (autotutela) ou **Judiciário** | **Ex tunc** (retroage); prazo de **5 anos** para atos favoráveis ao destinatário de boa-fé (Lei 9.784/99, art. 54)
+T| **Revogação** | **Conveniência e oportunidade** (mérito) | **Só a Administração** | **Ex nunc** (não retroage); não alcança atos vinculados, consumados ou que geraram direito adquirido
+T| Cassação | Descumprimento de condições pelo beneficiário | Administração | —
+T| Caducidade | Lei superveniente torna o ato incompatível | — | —
+T| Contraposição | Ato posterior com efeitos opostos (exoneração × nomeação) | — | —
+- **Convalidação**: corrige vícios **sanáveis** (competência não exclusiva e forma não essencial), com efeitos retroativos.
+Q: [UNEB 2025 – BM, Q77 – adaptada] O Corpo de Bombeiros determinou o fechamento temporário de um estabelecimento que descumpria normas de segurança contra incêndio. O proprietário foi informado de que os atos administrativos podem ser executados pela própria Administração, sem necessidade de autorização judicial. Trata-se do atributo da:
+A) Imperatividade.
+B) Coercibilidade.
+C) Autoexecutoriedade.
+D) Discricionariedade.
+E) Presunção de veracidade.
+G: C | Execução direta, sem passar pelo Judiciário.
+Q: [Estilo UNEB] A revogação de um ato administrativo:
+A) pode ser feita pelo Judiciário no exercício da função jurisdicional.
+B) decorre de ilegalidade e produz efeitos retroativos.
+C) é obrigatória quando há vício de forma.
+D) decorre de conveniência e oportunidade e produz efeitos ex nunc.
+E) pode atingir atos vinculados.
+G: D | Ilegalidade gera anulação.
+Q: [Estilo UNEB] São elementos do ato administrativo sempre vinculados:
+A) motivo e objeto.
+B) mérito e conveniência.
+C) objeto e forma.
+D) competência e finalidade (e, em regra, forma).
+E) motivo e finalidade.
+G: D | Motivo e objeto concentram o mérito.
+Q: [Estilo UNEB] Pela teoria dos motivos determinantes:
+A) a finalidade substitui o motivo.
+B) o ato discricionário dispensa motivo.
+C) os motivos declarados vinculam a validade do ato; se forem falsos ou inexistentes, o ato é nulo.
+D) o motivo pode ser alterado depois do ato.
+E) só se aplica a atos vinculados.
+G: C | Mesmo na exoneração ad nutum, se o motivo for declarado e falso, o ato é nulo.
+Q: [Estilo UNEB] A licença distingue-se da autorização porque:
+A) a licença é discricionária e precária.
+B) a licença não pode ser negada em nenhuma hipótese.
+C) a licença é ato vinculado (preenchidos os requisitos, deve ser concedida), enquanto a autorização é discricionária e precária.
+D) ambas são vinculadas.
+E) a autorização é definitiva.
+G: C | Ex.: licença para construir × autorização de porte de arma (para civil).
+
+@A Organização administrativa: órgãos e entidades | 3 | Item 4 do edital
+- **Desconcentração**: distribuição de competências **dentro da mesma pessoa jurídica**, criando **órgãos** (há hierarquia). Ex.: Estado da Bahia → SSP → PMBA → batalhões.
+- **Descentralização**: transferência para **outra pessoa jurídica** (não há hierarquia, mas **controle/tutela/supervisão**). Por **outorga/serviços** (lei cria entidade da Administração indireta) ou **delegação/colaboração** (contrato ou ato: concessionárias e permissionárias).
+- **Administração direta**: União, Estados, DF, Municípios e seus **órgãos**. **Administração indireta**: **autarquias**, **fundações públicas**, **empresas públicas** e **sociedades de economia mista** (art. 37, XIX: autarquia é **criada por lei**; as demais têm criação **autorizada por lei**).
+@H Órgãos públicos
+- Centros de competência **sem personalidade jurídica** (teoria do órgão ou da imputação – Otto Gierke): a vontade do agente é imputada à pessoa jurídica. Alguns órgãos independentes e autônomos têm capacidade processual para defender suas prerrogativas.
+- Classificação quanto à posição: **independentes** (cúpula dos Poderes: Presidência, Governadoria, Casas Legislativas, Tribunais, MP), **autônomos** (Ministérios, Secretarias de Estado, AGU), **superiores** (gabinetes, diretorias, comandos), **subalternos** (execução). Quanto à estrutura: **simples** × **compostos**; quanto à atuação: **singulares** (um agente) × **colegiados**.
+- A **Polícia Militar da Bahia** e o **Corpo de Bombeiros Militar** são **órgãos da Administração direta** do Estado (não têm personalidade jurídica própria).
+@H Entidades da Administração indireta
+T| Entidade | Personalidade | Criação | Exemplos
+T| Autarquia | Direito público | Por lei específica | INSS, Banco Central, **UNEB** (autarquia estadual), Detran-BA
+T| Fundação pública | Direito público (fundação autárquica) ou privado | Lei cria ou autoriza | Funai, IBGE
+T| Empresa pública | Direito privado; capital **100% público**; qualquer forma societária | Autorizada por lei | Caixa Econômica Federal, Correios
+T| Sociedade de economia mista | Direito privado; maioria do capital votante público; **sempre S.A.** | Autorizada por lei | Banco do Brasil, Petrobras, Embasa
+Q: [Estilo UNEB] A criação, pelo Estado, de batalhões e companhias dentro da estrutura da Polícia Militar é exemplo de:
+A) desconcentração.
+B) descentralização por outorga.
+C) descentralização por delegação.
+D) privatização.
+E) criação de autarquia.
+G: A | Distribuição interna de competências, com hierarquia.
+Q: [Estilo UNEB] Os órgãos públicos:
+A) são sempre independentes.
+B) são criados por contrato.
+C) só existem na Administração indireta.
+D) são centros de competência sem personalidade jurídica, integrantes da estrutura de uma pessoa jurídica.
+E) têm personalidade jurídica própria.
+G: D | Teoria do órgão.
+Q: [Estilo UNEB] A autarquia é:
+A) concessionária de serviço público.
+B) empresa com capital misto.
+C) órgão sem personalidade jurídica.
+D) pessoa jurídica de direito público, criada por lei específica, para desempenhar atividade típica de Estado.
+E) pessoa jurídica de direito privado, criada por autorização legal.
+G: D | Art. 37, XIX, CF.
+Q: [Estilo UNEB] A sociedade de economia mista:
+A) tem capital 100% público.
+B) é criada diretamente por lei.
+C) é pessoa jurídica de direito privado, sob a forma de sociedade anônima, com maioria do capital votante pertencente ao Poder Público.
+D) não se sujeita a concurso público.
+E) é pessoa jurídica de direito público.
+G: C | Ex.: Banco do Brasil, Petrobras.
+Q: [Estilo UNEB] A Secretaria da Segurança Pública da Bahia, quanto à posição estatal, é órgão:
+A) independente.
+B) autônomo.
+C) subalterno.
+D) colegiado.
+E) da Administração indireta.
+G: B | Secretarias de Estado e Ministérios = órgãos autônomos.
+
+@A Agentes públicos e regime jurídico do militar estadual | 4 | BM 2025, Q73 (classificação dos agentes). Item 5 do edital
+T| Categoria | Quem são | Vínculo
+T| Agentes políticos | Chefes do Executivo e vices, Ministros e Secretários, parlamentares (para parte da doutrina, magistrados e membros do MP) | Mandato/cargo de natureza política
+T| Servidores públicos (estatutários) | Titulares de **cargo** público efetivo ou em comissão | Estatuto (lei) – regime jurídico-administrativo
+T| Empregados públicos | Titulares de **emprego** público (estatais, celetistas) | CLT
+T| Servidores temporários | Contratados por tempo determinado para necessidade temporária de excepcional interesse público (art. 37, IX) | Contrato administrativo
+T| **Militares** | Forças Armadas e **militares dos Estados (PM e CBM)** | **Estatuto próprio** (na Bahia, Lei 7.990/2001); vínculo permanente, hierarquia e disciplina
+T| Particulares em colaboração | Honoríficos (jurados, mesários), delegados (concessionários, notários), credenciados | Sem vínculo profissional
+!> Na BM 2025 (Q73), a banca deu como resposta **"servidores estatutários"** para bombeiros militares, por terem vínculo permanente regido por estatuto. A doutrina mais moderna os coloca numa **categoria própria (militares)**; na prova, se "militares" não estiver entre as opções, marque **estatutários**.
+Q: [UNEB 2025 – BM, Q73] Os bombeiros militares estaduais possuem vínculo permanente com o Estado, regido por normas específicas. Eles se classificam como:
+A) Agentes políticos.
+B) Servidores temporários.
+C) Agentes honoríficos.
+D) Empregados públicos.
+E) Servidores estatutários.
+G: E | Gabarito oficial — vínculo estatutário (Lei 7.990/2001).
+Q: [Estilo UNEB] Um cidadão convocado para servir como jurado no Tribunal do Júri é:
+A) servidor estatutário.
+B) agente político.
+C) particular em colaboração (agente honorífico).
+D) militar.
+E) empregado público.
+G: C | Função pública transitória, sem vínculo profissional.
+Q: [Estilo UNEB] O Governador do Estado é exemplo de:
+A) servidor temporário.
+B) empregado público.
+C) agente honorífico.
+D) agente credenciado.
+E) agente político.
+G: E | Cargo de natureza política, eletivo.
+Q: [Estilo UNEB] Os empregados públicos:
+A) não precisam de concurso.
+B) ocupam empregos públicos e são regidos pela CLT.
+C) ocupam cargos e são regidos por estatuto.
+D) são agentes políticos.
+E) têm estabilidade do art. 41 da CF.
+G: B | Ex.: empregados da Caixa, dos Correios.
+Q: [Estilo UNEB] A contratação temporária prevista no art. 37, IX, da CF exige:
+A) aprovação em concurso de provas e títulos.
+B) necessidade permanente da Administração.
+C) nomeação pelo Presidente.
+D) necessidade temporária de excepcional interesse público, nos casos previstos em lei.
+E) filiação a sindicato.
+G: D | Ex.: contratação emergencial em calamidade.
+
+@A Estatuto dos Policiais Militares da Bahia (Lei 7.990/2001 – arts. 1º a 92) | 5 | Regime jurídico do militar estadual; vale para PM e, no que couber, para o CBM. Lema (art. 1º-A): "PMBA, uma Força a serviço do cidadão"; CBMBA (art. 1º-B): "Vidas alheias e riquezas salvar"
+@H Fundamentos e ingresso
+- **Art. 2º**: os integrantes da PMBA constituem **categoria especial de servidores públicos militares estaduais**. **Art. 3º**: **hierarquia e disciplina são a base institucional** da Polícia Militar.
+- **Art. 5º – Requisitos de ingresso**: brasileiro nato ou naturalizado; **18 a 30 anos**; em dia com o serviço militar; eleitor; idoneidade moral; aptidão física e mental; **estatura mínima 1,60 m (homens) e 1,55 m (mulheres)**; escolaridade exigida; **CNH categoria B**.
+- **Art. 6º**: ingresso por **concurso** de provas ou de provas e títulos, mediante matrícula em curso. **Art. 7º e 8º**: **compromisso de honra** solene, na presença da tropa.
+- **Art. 35**: **estabilidade após 3 anos** de efetivo exercício, com aprovação no estágio probatório. **Art. 36**: estágio probatório de **36 meses** (assiduidade, disciplina, hierarquia e ética, responsabilidade, adequação aos deveres, eficiência); o período do curso de formação (praça especial) **conta** para o estágio.
+@H Hierarquia (art. 9º) – postos e graduações
+T| Círculo | Postos / graduações (do maior para o menor)
+T| Oficiais | **Coronel, Tenente-Coronel, Major, Capitão, 1º Tenente** (a PMBA não tem 2º Tenente)
+T| Praças especiais | **Aspirante-a-Oficial**, **Aluno-a-Oficial**, alunos dos cursos de formação de sargentos, cabos e soldados
+T| Praças | Subtenente, 1º Sargento, Cabo, Soldado 1ª Classe
+- **Art. 10**: **Posto** = grau do **Oficial**, conferido por ato do **Governador** e registrado em **Carta Patente**; **Graduação** = grau do **Praça**, conferido pelo **Comandante-Geral**. **Art. 11**: precedência entre iguais pela **antiguidade**.
+- **Art. 19 e 20**: **Praças Especiais** são os Aspirantes a Oficial e os alunos dos cursos de formação (o **aprovado no CFO entra como Aluno-a-Oficial**, praça especial). O aluno recebe **bolsa de estudo** (art. 20, §2º); se já for militar de carreira, pode optar pela remuneração do posto/graduação (§3º).
+@H Situações institucionais (art. 16)
+**Ativa**: de carreira, praças especiais, **agregados** (deixam de ocupar vaga na escala, permanecendo sem número – art. 21), excedentes, **ausentes** e desertores, desaparecidos e extraviados. **Inatividade**: **reserva remunerada** e **reformados**. E a reserva não remunerada.
+- **Art. 28 – Ausente**: quem, por **mais de 24 horas consecutivas**, deixa de comparecer à OPM sem comunicar, ausenta-se sem licença, ou não se apresenta findo o trânsito/férias/licença ou após cumprir pena. **Art. 29**: **desertor**, nos casos da lei penal militar (mais de 8 dias).
+- **Art. 30-31**: desaparecido (declarado pelo Comandante-Geral); após **30 dias**, extraviado.
+@H Valores, ética e deveres
+- **Art. 37 – Valores institucionais da organização**: dignidade do homem, **disciplina, hierarquia**, credibilidade, ética, efetividade, solidariedade, capacitação profissional, doutrina, tradição; **do profissional**: eficiência e eficácia, espírito profissional, aparência pessoal, autoestima, profissionalismo, **bravura**, solidariedade, dedicação.
+- **Art. 39 – Ética**: amar a verdade; **respeitar a dignidade da pessoa humana**; **cumprir e fazer cumprir as leis e ordens, à exceção das manifestamente ilegais**; ser justo e imparcial; ser discreto; não usar o posto para obter facilidades pessoais; zelar pelo bom conceito da PM e pelo patrimônio público.
+- **Art. 40**: ao militar da ativa é **vedado comerciar** ou participar da administração/gerência de sociedade (exceto como acionista ou quotista sem gerência).
+- **Art. 43 – Subordinação**: as ordens dos superiores, **salvo as manifestamente ilegais**, devem ser plena e prontamente acatadas. **Art. 44**: funções de **comando, chefia, coordenação e direção** são **privativas dos Oficiais**. **Art. 46**: soldados podem, **excepcional e temporariamente**, comandar fração de tropa. **Art. 48**: quem comanda responde integralmente pelas ordens e decisões.
+@H Responsabilidade e regime disciplinar
+- **Art. 50**: o PM responde **civil, penal e administrativamente**; as esferas são **cumuláveis e independentes**. A responsabilidade administrativa é **afastada** se houver **absolvição criminal que negue o fato ou a autoria**. **Prescrição** administrativa: **5 anos** (infrações puníveis com demissão), **3 anos** (detenção), **180 dias** (demais), contados da data em que o fato se tornou conhecido; se a falta também for crime, prescreve com o crime; sindicância/processo **interrompem** a prescrição.
+- **Art. 51**: rol de **transgressões** (ex.: não comunicar irregularidade; deixar de punir transgressor; retardar ordem; não cumprir ordem legal; simular doença; faltar ou atrasar; permutar serviço sem permissão; **abandonar serviço**; portar arma sem registro; dar ordem ilegal; deixar de cumprimentar superior; prestar informação falsa a superior).
+- **Art. 52 – Sanções disciplinares**: **advertência, detenção, demissão e cassação de proventos de inatividade**.
+- **Art. 54**: **advertência – por escrito**. **Art. 55**: **detenção** – reincidência em faltas punidas com advertência e demais violações não sujeitas a demissão, **não podendo exceder 30 dias**, cumprida **em área livre do quartel**. **Art. 56**: registros cancelados após **2 anos (advertência)** e **4 anos (detenção)** sem nova infração, sem efeito retroativo.
+- **Art. 57 – Demissão**: violência física ou moral, **tortura ou coação contra cidadãos (ainda que fora do serviço)**; crimes incompatíveis (homicídio qualificado ou de grupo de extermínio, latrocínio, extorsão qualificada, estupro, crimes contra a administração pública, **deserção**); **tráfico**; terrorismo; quadrilha; revelação de segredo; **insubordinação ou desrespeito grave a superior**; improbidade; **usar pessoal ou recurso material da repartição em atividades particulares**; usar o posto para facilidades pessoais; comerciar na ativa; **dar ordem ilegal**; permanecer no **mau comportamento por mais de 18 meses**.
+@H Apuração disciplinar
+- **Art. 58**: a autoridade que tiver ciência de irregularidade é **obrigada** a apurá-la (sindicância ou processo disciplinar).
+- **Art. 59**: **afastamento cautelar** do acusado, com proibição de uso de uniforme e arma.
+- **Art. 60 – Sindicância**: apura autoria e materialidade; prazo de **30 dias, prorrogável por metade (15)**; pode resultar em arquivamento, **processo disciplinar sumário** (faltas puníveis com **advertência e detenção**), **processo administrativo disciplinar – PAD** (faltas puníveis com **demissão**), **IPM** ou encaminhamento ao MP.
+- PAD: comissão (sem parentes do acusado até o 3º grau – art. 64); **contraditório e ampla defesa**, defesa por advogado ou defensor (art. 74); defesa final em **10 dias** (art. 81); relatório da comissão em **20 dias, prorrogáveis por 10** (art. 84); julgamento em **30 dias** (art. 86), acatando o relatório salvo se contrário às provas (art. 87). PAD que possa resultar em **indignidade ou incompatibilidade do Oficial** é julgado pelo **Tribunal de Justiça** (art. 66). Se a transgressão também for crime, os autos vão ao **MP** (art. 89). **Revisão** a qualquer tempo diante de fatos novos (art. 91).
+- **Art. 92 – Direitos**: garantia da patente e graduação; remuneração; alimentação em serviço; **fardamento**; promoção; férias com adicional de 1/3; adicional noturno e de serviço extraordinário; licenças maternidade e paternidade; seguro contra acidentes; transferência a pedido para a reserva, entre outros.
+Q: [Estilo UNEB] Segundo a Lei 7.990/2001, são sanções disciplinares aplicáveis aos policiais militares:
+A) prisão administrativa de até 60 dias.
+B) advertência, detenção, demissão e cassação de proventos de inatividade.
+C) advertência, suspensão e multa.
+D) apenas advertência e demissão.
+E) repreensão, prisão, licenciamento e exclusão.
+G: B | Art. 52. "Prisão" e "repreensão" aparecem em regulamentos de outras corporações — cuidado.
+Q: [Estilo UNEB] A detenção disciplinar, segundo o Estatuto da PMBA:
+A) é aplicada verbalmente.
+B) tem seu registro cancelado após 1 ano.
+C) não pode exceder 30 dias e é cumprida em área livre do quartel.
+D) pode durar até 60 dias em cela.
+E) depende de decisão judicial.
+G: C | Art. 55 (cancelamento do registro após 4 anos – art. 56).
+Q: [Estilo UNEB] No Estatuto da PMBA, o grau hierárquico do Oficial, conferido por ato do Governador e registrado em Carta Patente, denomina-se:
+A) graduação.
+B) círculo.
+C) posto.
+D) precedência.
+E) comissão.
+G: C | Graduação é do praça, conferida pelo Comandante-Geral.
+Q: [Estilo UNEB] O policial militar que, por mais de 24 horas consecutivas, deixa de comparecer à sua OPM sem comunicar o motivo é considerado:
+A) extraviado.
+B) desertor.
+C) excedente.
+D) agregado.
+E) ausente.
+G: E | Art. 28. Desertor: mais de 8 dias (CPM).
+Q: [Estilo UNEB] Segundo o Estatuto, as ordens dos superiores devem ser plena e prontamente acatadas:
+A) salvo as manifestamente ilegais.
+B) em qualquer caso, inclusive as ilegais.
+C) apenas em operações.
+D) apenas se o subordinado concordar.
+E) apenas se dadas por escrito.
+G: A | Art. 43 e art. 39, IV.
+Q: [Estilo UNEB] A responsabilidade administrativa do policial militar por falta punível com demissão prescreve em:
+A) 3 anos.
+B) 180 dias.
+C) 2 anos.
+D) nunca prescreve.
+E) 5 anos.
+G: E | Art. 50, §5º, "b", 1. Detenção: 3 anos; demais: 180 dias.
+
+@A Lei Geral de Proteção de Dados – LGPD (Lei 13.709/2018 – arts. 1º a 32) | 4 | BM 2025, Q78 (princípio da finalidade)
+- **Art. 1º – Objetivo**: proteger os **direitos fundamentais de liberdade e de privacidade** e o livre desenvolvimento da personalidade da **pessoa natural**. Aplica-se ao tratamento de dados por pessoa natural ou jurídica, **de direito público ou privado**, inclusive nos **meios digitais**.
+- **Art. 2º – Fundamentos**: respeito à privacidade; **autodeterminação informativa**; liberdade de expressão, informação, comunicação e opinião; inviolabilidade da intimidade, honra e imagem; desenvolvimento econômico e tecnológico e inovação; livre iniciativa, concorrência e defesa do consumidor; direitos humanos e dignidade.
+- **Art. 4º – Não se aplica** ao tratamento: por pessoa natural para fins exclusivamente **particulares e não econômicos**; para fins exclusivamente **jornalísticos, artísticos ou acadêmicos**; para fins exclusivos de **segurança pública, defesa nacional, segurança do Estado ou investigação e repressão de infrações penais** (regidos por **legislação específica**, que deve observar os princípios da LGPD); dados vindos do exterior sem tratamento no Brasil.
+@H Definições (art. 5º)
+- **Dado pessoal**: informação relacionada a pessoa natural **identificada ou identificável**. **Dado pessoal sensível**: origem **racial ou étnica**, **convicção religiosa**, **opinião política**, filiação a **sindicato** ou organização religiosa, filosófica ou política, dado referente à **saúde ou vida sexual**, dado **genético ou biométrico**. **Dado anonimizado**: não permite identificar o titular.
+- **Titular** (pessoa a quem os dados se referem); **controlador** (toma as decisões sobre o tratamento); **operador** (trata em nome do controlador); **encarregado/DPO** (canal de comunicação entre controlador, titulares e **ANPD**); **agentes de tratamento** = controlador + operador.
+- **Consentimento**: manifestação **livre, informada e inequívoca** para finalidade determinada.
+@H Princípios (art. 6º) – além da boa-fé
+**Finalidade** (propósitos legítimos, específicos, explícitos e informados ao titular), **adequação**, **necessidade** (mínimo necessário), **livre acesso**, **qualidade dos dados**, **transparência**, **segurança**, **prevenção**, **não discriminação** (vedados fins discriminatórios ilícitos ou abusivos) e **responsabilização e prestação de contas**.
+@H Bases legais (art. 7º) e outros pontos
+- Hipóteses de tratamento: **consentimento**; cumprimento de **obrigação legal**; pela **administração pública** para execução de **políticas públicas**; estudos por órgão de pesquisa; execução de contrato; exercício regular de direitos em processo; **proteção da vida ou da incolumidade física**; tutela da saúde; **legítimo interesse**; proteção do crédito.
+- **Crianças e adolescentes** (art. 14): melhor interesse; dados de **crianças** exigem consentimento **específico e em destaque de pelo menos um dos pais** ou responsável.
+- **Direitos do titular** (art. 18): confirmação e **acesso**, **correção**, anonimização/bloqueio/eliminação de dados desnecessários, **portabilidade**, eliminação dos dados tratados com consentimento, informação sobre compartilhamento, **revogação do consentimento**.
+- **Poder público** (arts. 23 a 32): trata dados para atender sua **finalidade pública**, na persecução do interesse público, para executar competências legais, **com transparência**, indicando o encarregado; o uso compartilhado deve atender finalidades específicas de políticas públicas.
+Q: [UNEB 2025 – BM, Q78] O Capitão Eduardo requisitou informações de um cidadão para elaborar um relatório de segurança pública. De acordo com a LGPD, qual princípio deve ser observado na utilização dessas informações?
+A) Princípio da discricionariedade.
+B) Princípio da eficiência.
+C) Princípio da finalidade.
+D) Princípio da moralidade.
+E) Princípio da publicidade.
+G: C | Os dados só podem ser usados para o propósito legítimo e informado que justificou a coleta.
+Q: [Estilo UNEB] É dado pessoal sensível, segundo a LGPD:
+A) a placa do veículo.
+B) o nome completo.
+C) o número do telefone.
+D) o dado biométrico (como a impressão digital) e a origem racial ou étnica.
+E) o endereço residencial.
+G: D | Art. 5º, II.
+Q: [Estilo UNEB] Segundo a LGPD, a pessoa natural ou jurídica a quem competem as decisões referentes ao tratamento de dados pessoais é o:
+A) operador.
+B) titular.
+C) encarregado.
+D) controlador.
+E) ANPD.
+G: D | O operador apenas executa em nome do controlador.
+Q: [Estilo UNEB] A LGPD NÃO se aplica ao tratamento de dados realizado para fins exclusivos de:
+A) cadastro de clientes de uma loja.
+B) segurança pública e investigação e repressão de infrações penais, que serão regidos por legislação específica.
+C) gestão de recursos humanos de uma empresa.
+D) matrícula em escola privada.
+E) prontuário de hospital particular.
+G: B | Art. 4º, III — mas os princípios da LGPD devem ser observados.
+Q: [Estilo UNEB] O princípio da LGPD segundo o qual o tratamento deve se limitar ao mínimo necessário para a realização de suas finalidades é o da:
+A) qualidade dos dados.
+B) necessidade.
+C) prevenção.
+D) livre acesso.
+E) transparência.
+G: B | Também chamado de minimização.

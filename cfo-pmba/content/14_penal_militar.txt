@@ -1,0 +1,292 @@
+@D Direito Penal Militar e Processual Penal Militar | #3d3d3d | 7 das 20 questões de Direito na PM 2025 (35%) · conteúdo curto e de altíssimo retorno · a banca dá o caso e pergunta o nome do crime
+
+@A Crime militar: conceito, classificação e competência | 4 | Base para todo o resto (art. 9º do CPM – Decreto-Lei 1.001/1969)
+- **Crime militar em tempo de paz** (art. 9º do CPM, com redação da Lei 13.491/2017): I – os crimes previstos **só no CPM** ou nele definidos de modo diverso da lei comum; II – os crimes previstos no CPM **e os previstos na legislação penal** (CP e leis especiais), quando praticados: **a)** por militar em atividade contra militar na mesma situação; **b)** por militar em atividade, **em lugar sujeito à administração militar**, contra militar da reserva, reformado ou civil; **c)** por militar **em serviço ou atuando em razão da função**, em comissão de natureza militar ou em formatura, ainda que fora do lugar sujeito à administração militar, contra militar da reserva, reformado ou civil; **d)** durante manobras ou exercício; **e)** contra o patrimônio sob a administração militar ou a ordem administrativa militar.
+- **Crime propriamente militar**: só o militar pode praticar e só existe no CPM (deserção, abandono de posto, dormir em serviço, insubordinação). **Impropriamente militar**: também previsto na lei comum, mas se torna militar pelas circunstâncias do art. 9º (furto no quartel, lesão em serviço).
+- **Competência**: Justiça Militar estadual (art. 125, §4º, CF) julga os **militares dos Estados** nos crimes militares; **civil não é julgado pela Justiça Militar estadual**. Os **crimes dolosos contra a vida de civil** praticados por militar estadual são do **Tribunal do Júri**.
+- **Importância prática**: o CPM não prevê os benefícios da Lei 9.099/95 (art. 90-A da Lei 9.099) e tem regras próprias de prescrição e de penas (inclui **impedimento**, **reforma**, **suspensão do exercício do posto**).
+Q: [Estilo UNEB] Um soldado PM, em serviço, agride fisicamente outro soldado PM no interior do quartel. O crime é:
+A) militar, julgado pela Justiça Militar estadual.
+B) de competência da Justiça Federal.
+C) de competência do Tribunal do Júri.
+D) contravenção penal.
+E) comum, julgado pela Justiça comum.
+G: A | Militar da ativa contra militar da ativa (art. 9º, II, "a").
+Q: [Estilo UNEB] O crime de deserção é classificado como:
+A) impropriamente militar.
+B) contravenção.
+C) crime eleitoral.
+D) crime comum.
+E) propriamente militar.
+G: E | Só o militar pode desertar.
+Q: [Estilo UNEB] Um policial militar em serviço mata dolosamente um civil durante uma ocorrência. Quem julga?
+A) Juiz de direito da auditoria militar, singularmente.
+B) Tribunal do Júri.
+C) Conselho de Justiça Militar.
+D) Tribunal de Justiça, em instância única.
+E) Superior Tribunal Militar.
+G: B | Art. 125, §4º, CF (ressalva do júri) e art. 9º, §1º, CPM.
+Q: [Estilo UNEB] Após a Lei 13.491/2017, podem ser crimes militares:
+A) somente os praticados em tempo de guerra.
+B) apenas os previstos no CPM.
+C) apenas os praticados por oficiais.
+D) os previstos no CPM e os previstos na legislação penal comum, quando praticados nas hipóteses do art. 9º, II.
+E) somente os praticados dentro do quartel.
+G: D | Ex.: abuso de autoridade ou tortura praticados por militar em serviço.
+Q: [Estilo UNEB] Na Justiça Militar estadual, compete ao juiz de direito, singularmente, julgar:
+A) os crimes dolosos contra a vida de civis.
+B) todos os crimes militares.
+C) os crimes comuns praticados por militares de folga.
+D) os crimes militares cometidos contra civis e as ações contra atos disciplinares militares.
+E) apenas os crimes de deserção.
+G: D | Art. 125, §5º, CF; os demais crimes militares vão ao Conselho de Justiça.
+
+@A Crimes contra a autoridade ou disciplina militar (motim, revolta, aliciação, incitamento, violência contra superior e militar de serviço, desrespeito, insubordinação, resistência) | 5 | PM 2025: Q72 (insubordinação). Item 1.1 do edital de Penal Militar
+T| Crime (CPM) | Conduta | Pena
+T| **Motim** (art. 149) | **Reunirem-se militares** agindo contra a ordem recebida de superior ou negando-se a cumpri-la; recusando obediência; assentindo em recusa conjunta de obediência ou em resistência/violência em comum contra superior; ocupando quartel, navio, aeronave ou viatura militar | Reclusão de 4 a 8 anos, com aumento de 1/3 para os **cabeças**
+T| **Revolta** (art. 149, par. único) | É o **motim com os agentes armados** | Reclusão de 8 a 20 anos (+1/3 cabeças)
+T| **Aliciação** para motim ou revolta (art. 154) | **Aliciar** militar para a prática de motim, revolta ou conspiração | Reclusão de 2 a 4 anos
+T| **Incitamento** (art. 155) | **Incitar à desobediência, à indisciplina ou à prática de crime militar** (inclui distribuir material com esse fim) | Reclusão de 2 a 4 anos
+T| **Violência contra superior** (art. 157) | **Praticar violência contra superior** | Detenção de 3 meses a 2 anos (agravada se o superior é comandante, se há arma, lesão ou morte)
+T| **Violência contra militar de serviço** (art. 158) | Praticar violência contra **oficial de dia, de serviço ou de quarto, sentinela, vigia ou plantão** | Reclusão de 3 a 8 anos
+T| **Desrespeito a superior** (art. 160) | **Desrespeitar superior diante de outro militar** | Detenção de 3 meses a 1 ano, se o fato não constituir crime mais grave
+T| **Desrespeito a símbolo nacional** (art. 161) | Praticar, **diante da tropa** ou em lugar sujeito à administração militar, ato que se traduza em **ultraje a símbolo nacional** (bandeira, hino, armas, selo) | Detenção de 1 a 2 anos
+T| **Despojamento desprezível** (art. 162) – desrespeito à **farda** | **Despojar-se de uniforme**, condecoração, insígnia ou distintivo **por menosprezo ou vilipêndio** | Detenção de 6 meses a 1 ano
+T| **Recusa de obediência – insubordinação** (art. 163) | **Recusar obedecer a ordem do superior sobre assunto ou matéria de serviço**, ou relativamente a dever imposto em lei, regulamento ou instrução | Detenção de 1 a 2 anos, se o fato não constituir crime mais grave
+T| Oposição a ordem de sentinela (art. 164) | Opor-se às ordens da sentinela | Detenção de 6 meses a 1 ano
+T| **Resistência mediante ameaça ou violência** (art. 177) | **Opor-se à execução de ato legal**, mediante ameaça ou violência ao executor ou a quem o auxilia | Detenção de 6 meses a 2 anos; reclusão de 2 a 4 anos se o ato não se executa
+$> **Motim** = reunião de militares **sem armas** contra a ordem; **revolta** = motim **armado**; **aliciação** = recrutar para motim/revolta; **incitamento** = estimular desobediência/indisciplina/crime militar; **insubordinação** = **um** militar recusa ordem de serviço; **desrespeito** = falta de respeito **diante de outro militar**; **violência contra superior** = agressão física.
+!> **Insubordinação × desobediência (CPM)**: insubordinação (art. 163) é a recusa de ordem **de superior hierárquico** sobre matéria de serviço; desobediência (art. 301) é desobedecer a **ordem legal de autoridade militar** (não exige relação de superior). Na PM 2025 (Q72), recusar ordem direta do superior por discordar da estratégia = **insubordinação**. Na BM 2025 (Q76), recusar convocação emergencial foi considerado **desobediência** pela banca.
+Q: [UNEB 2025 – PM, Q72] Em reunião operacional, o Soldado Cláudio recusou-se a cumprir ordem direta de seu superior hierárquico, alegando que discordava da estratégia. Qual crime militar foi cometido?
+A) Abandono de posto.
+B) Insubordinação.
+C) Motim.
+D) Deserção.
+E) Desacato.
+G: B | Recusa de obediência a ordem de superior sobre matéria de serviço (art. 163). Motim exige reunião de militares.
+Q: [Estilo UNEB] Dez soldados armados ocupam a reserva de armamento do batalhão e se recusam a obedecer ao comandante. Configura-se:
+A) motim.
+B) insubordinação individual.
+C) revolta.
+D) deserção coletiva.
+E) incitamento.
+G: C | Motim com agentes armados (art. 149, parágrafo único).
+Q: [Estilo UNEB] Um cabo distribui panfletos no quartel convocando os colegas a desobedecerem às escalas de serviço. Comete:
+A) desrespeito a superior.
+B) incitamento.
+C) aliciação.
+D) motim.
+E) fato atípico.
+G: B | Art. 155: incitar à desobediência e à indisciplina.
+Q: [Estilo UNEB] Um soldado empurra e dá um soco na sentinela que o impedia de entrar no paiol. Comete, em tese:
+A) motim.
+B) desacato a militar.
+C) desrespeito a superior.
+D) violência contra militar de serviço.
+E) insubordinação.
+G: D | Art. 158 (sentinela).
+Q: [Estilo UNEB] Durante a formatura, um militar rasga a bandeira nacional diante da tropa, em sinal de desprezo. Comete:
+A) desrespeito a símbolo nacional.
+B) despojamento desprezível.
+C) motim.
+D) incitamento.
+E) dano simples.
+G: A | Art. 161. Tirar e jogar a farda por menosprezo seria despojamento desprezível (art. 162).
+
+@A Crimes contra o serviço militar e o dever militar (insubmissão, incapacidade simulada, deserção, abandono de posto, descumprimento de missão, embriaguez e dormir em serviço) | 5 | PM 2025: Q64 (embriaguez em serviço), Q70 (abandono de posto), Q74 (deserção). Item 1.2 do edital
+T| Crime (CPM) | Conduta | Pena
+T| **Insubmissão** (art. 183) | **Deixar de apresentar-se o convocado à incorporação**, dentro do prazo, ou ausentar-se antes do ato oficial de incorporação | Impedimento de 3 meses a 1 ano (crime do **civil convocado**, ainda não militar)
+T| **Criação ou simulação de incapacidade física** (art. 184) | **Criar ou simular incapacidade física** que inabilite o convocado para o serviço militar | Detenção de 6 meses a 2 anos
+T| **Deserção** (art. 187) | **Ausentar-se** o militar, **sem licença**, da unidade em que serve ou do lugar em que deve permanecer, **por mais de 8 dias** | Detenção de 6 meses a 2 anos; **se oficial, a pena é agravada**
+T| **Abandono de posto** (art. 195) | **Abandonar, sem ordem superior, o posto ou lugar de serviço** que lhe tenha sido designado, **ou o serviço que lhe cumpria, antes de terminá-lo** | Detenção de 3 meses a 1 ano
+T| **Descumprimento de missão** (art. 196) | **Deixar o militar de desempenhar a missão que lhe foi confiada** | Detenção de 6 meses a 2 anos, se não constituir crime mais grave (admite forma culposa)
+T| **Embriaguez em serviço** (art. 202) | **Embriagar-se o militar, quando em serviço, ou apresentar-se embriagado para prestá-lo** | Detenção de 6 meses a 2 anos
+T| **Dormir em serviço** (art. 203) | **Dormir** o militar em serviço, como oficial de quarto ou de ronda, ou em situação equivalente, ou, não sendo oficial, em serviço de **sentinela, vigia, plantão** às máquinas, ao leme, de ronda ou serviço semelhante | Detenção de 3 meses a 1 ano
+@H Deserção em detalhe (arts. 187 a 194)
+- **Consumação**: no **primeiro minuto do 9º dia** de ausência (prazo de graça de 8 dias). Até o 8º dia, o militar é apenas **ausente** (no Estatuto da PMBA, ausência começa após 24 h – art. 28).
+- **Casos assimilados** (art. 188): deixar de se apresentar no lugar designado, **dentro de 8 dias, findo o prazo de trânsito ou férias**; deixar de se apresentar dentro de 8 dias após terminada ou cassada a **licença** ou agregação, ou declarado o estado de sítio ou de guerra; após **cumprir pena**, deixar de se apresentar dentro de 8 dias; conseguir exclusão do serviço ativo ou inatividade **criando ou simulando incapacidade**.
+- **Atenuante especial** (art. 189): se o agente **se apresenta voluntariamente dentro de 8 dias** após a consumação, a pena é **reduzida de metade**; se a apresentação ocorre depois de 8 e até 60 dias, a redução é de 1/3. Agravante: se praticada em presença de inimigo ou com fuga do poder da escolta.
+- **Deserção especial** (art. 190): deixar de se apresentar no momento da partida do navio ou aeronave. **Concerto para deserção** (art. 191): ajustar com outro militar a deserção. **Deserção por evasão ou fuga** (art. 192): evadir-se da escolta ou do recinto de prisão e ficar ausente por mais de 8 dias. **Favorecimento a desertor** (art. 193): dar asilo, transporte ou ocultar desertor. **Omissão de oficial** (art. 194): deixar o oficial de proceder contra desertor sabendo da deserção.
+!> **Abandono de posto × deserção**: deixar o posto **durante o serviço** (ainda que por minutos) = **abandono de posto**; sumir da unidade **por mais de 8 dias** = **deserção**. **Embriaguez em serviço** independe de causar dano. E **dormir em serviço** só é crime nas funções listadas (sentinela, vigia, plantão, ronda...).
+Q: [UNEB 2025 – PM, Q64] O Cabo Roberto foi flagrado em serviço apresentando sinais evidentes de embriaguez, comprovados por exame técnico. Pelo CPM, a conduta configura:
+A) Motim.
+B) Embriaguez em serviço.
+C) Deserção.
+D) Insubordinação.
+E) Desrespeito a símbolo nacional.
+G: B | Art. 202.
+Q: [UNEB 2025 – PM, Q70] Durante patrulha noturna, o Cabo Luiz deixou seu posto antes do horário estipulado e foi encontrado em um bar próximo, alegando que a ausência não comprometeria a missão. Qual crime do CPM?
+A) Abandono de posto.
+B) Descumprimento de missão.
+C) Deserção.
+D) Insubmissão.
+E) Insubordinação.
+G: A | Abandonar o posto/serviço antes de terminá-lo, sem ordem (art. 195). É crime de perigo abstrato: não importa se houve prejuízo.
+Q: [UNEB 2025 – PM, Q74] O Soldado Almeida, sem autorização, ausentou-se do posto por mais de oito dias consecutivos, alegando problemas pessoais. Qual medida deve ser adotada?
+A) Instauração de inquérito policial militar por deserção.
+B) Enquadramento por descumprimento de missão.
+C) Condução coercitiva para retorno imediato ao serviço.
+D) Instauração de processo por insubordinação.
+E) Aplicação de sanção administrativa por abandono de posto.
+G: A | Gabarito oficial. Tecnicamente, consumada a deserção, lavra-se o **termo de deserção** (instrução provisória de deserção – IPD), que tem caráter de instrução provisória e substitui o IPM (art. 452 do CPPM). A banca chamou de "IPM por deserção".
+Q: [Estilo UNEB] O militar que se apresenta voluntariamente dentro de 8 dias após a consumação da deserção:
+A) tem a pena reduzida de metade.
+B) fica isento de pena.
+C) responde apenas administrativamente.
+D) tem a pena aumentada.
+E) responde por insubmissão.
+G: A | Art. 189, I.
+Q: [Estilo UNEB] Um soldado, de serviço como sentinela na guarda do quartel, é encontrado dormindo. Comete:
+A) descumprimento de missão.
+B) deserção.
+C) abandono de posto.
+D) dormir em serviço (art. 203 do CPM).
+E) fato atípico, pois não saiu do posto.
+G: D | Crime propriamente militar de perigo.
+Q: [Estilo UNEB] O civil convocado que não se apresenta à incorporação no prazo comete:
+A) insubmissão.
+B) abandono de posto.
+C) deserção.
+D) desobediência.
+E) motim.
+G: A | Art. 183 — o insubmisso ainda não é militar.
+
+@A Crimes contra a Administração Militar: desacato e desobediência | 5 | PM 2025: Q77 (desacato a superior); BM 2025: Q76 (desobediência). Item 1.3 do edital
+T| Crime (CPM) | Conduta | Pena
+T| **Desacato a superior** (art. 298) | **Desacatar superior, ofendendo-lhe a dignidade ou o decoro, ou procurando deprimir-lhe a autoridade** | **Reclusão de até 4 anos**, se o fato não constituir crime mais grave (agravada se o superior é oficial general ou comandante da unidade)
+T| **Desacato a militar** (art. 299) | Desacatar **militar no exercício de função de natureza militar ou em razão dela** | Detenção de 6 meses a 2 anos
+T| Desacato a assemelhado ou funcionário (art. 300) | Desacatar funcionário civil no exercício da função ou em razão dela, em lugar sujeito à administração militar | Detenção de 6 meses a 2 anos
+T| **Desobediência** (art. 301) | **Desobedecer a ordem legal de autoridade militar** | Detenção de até 6 meses e multa
+- **Desacato** = ofensa, humilhação, menosprezo à **autoridade** (palavras, gestos, atitudes), praticada **na presença** do ofendido. **Desrespeito a superior** (art. 160) é menos grave e exige que o fato ocorra **diante de outro militar**; quando há **intenção de deprimir a autoridade**, o crime é o **desacato** (mais grave).
+- Desacato no CPM **continua sendo crime** e foi reafirmado pelo STF; o **civil** também pode responder por desacato a militar (perante a Justiça Militar da União, em caso de Forças Armadas; na Justiça Militar estadual, civis não são julgados — responderiam pelo art. 331 do CP na Justiça comum).
+Q: [UNEB 2025 – PM, Q77] Durante inspeção, o Sargento Torres repreendeu o Soldado Lima por atrasos. Incomodado, o soldado respondeu em voz alta: "Você só sabe falar, mas não faz nada de útil por aqui!", provocando risos entre os presentes. Qual crime?
+A) Desacato.
+B) Insultos à honra.
+C) Difamação.
+D) Insubordinação.
+E) Desobediência.
+G: A | Ofensa que deprime a autoridade do superior diante da tropa — desacato a superior (art. 298), segundo a banca.
+Q: [UNEB 2025 – BM, Q76] Em convocação emergencial para combater incêndio florestal, o Soldado Carlos recebeu ordens diretas para se apresentar à base em 30 minutos, mas recusou-se, alegando compromissos pessoais, sem justificativa formal. Essa conduta configura:
+A) Motim.
+B) Abandono de posto.
+C) Insubordinação.
+D) Desobediência.
+E) Insurreição.
+G: D | Gabarito oficial: desobediência a ordem legal de autoridade militar (art. 301). Note que, se a ordem é de superior sobre matéria de serviço, o art. 163 (insubordinação) também seria discutível — decore o gabarito da banca.
+Q: [Estilo UNEB] Um tenente chama publicamente o seu capitão de "covarde e incompetente" na frente da tropa, para desmoralizá-lo. Em tese, comete:
+A) desrespeito a superior apenas.
+B) desacato a superior.
+C) motim.
+D) fato atípico.
+E) injúria do Código Penal.
+G: B | Ofensa com o fim de deprimir a autoridade.
+Q: [Estilo UNEB] O crime de desacato a superior, no CPM, é punido com:
+A) detenção de até 6 meses.
+B) prisão simples.
+C) detenção de 15 dias a 1 mês.
+D) multa apenas.
+E) reclusão de até 4 anos.
+G: E | Art. 298 — mais grave que o desacato a militar (art. 299).
+Q: [Estilo UNEB] Desobedecer a ordem legal de autoridade militar caracteriza, no CPM, o crime de:
+A) desacato.
+B) desobediência (art. 301).
+C) motim.
+D) deserção.
+E) resistência.
+G: B | Sem violência ou ameaça; com elas, resistência (art. 177).
+
+@A Processo Penal Militar: inquérito policial militar (IPM) | 5 | PM 2025: Q61 (finalidade do IPM). Item 1 do edital de PPM (CPPM – Decreto-Lei 1.002/1969)
+- **Polícia judiciária militar** (art. 7º e 8º): exercida pelos **comandantes** e autoridades militares nas respectivas jurisdições; apura crimes militares e sua autoria, cumpre mandados, requisita perícias. Pode ser **delegada** a oficiais.
+- **Art. 9º – Conceito e finalidade**: "O inquérito policial militar é a **apuração sumária de fato** que, nos termos legais, configure **crime militar**, e de sua **autoria**. Tem o caráter de **instrução provisória**, cuja finalidade precípua é a de **ministrar elementos necessários à propositura da ação penal**." Os exames, perícias e avaliações nele realizados têm caráter **definitivo** (podem ser usados no processo).
+- **Instauração** (art. 10), por **portaria**: de ofício pela autoridade militar; por determinação ou delegação da autoridade superior; por **requisição do MP**; por decisão do STM; a requerimento da parte ofendida; quando de **sindicância** resultar indício de crime militar.
+- **Encarregado** (art. 15): oficial de **posto superior ao do indiciado**, ou, se do mesmo posto, mais antigo — se possível, não inferior a **capitão**. Pode ter **escrivão** (oficial subalterno ou, para indiciado praça, sargento/subtenente).
+- **Art. 12 – Medidas preliminares**: dirigir-se ao local, apreender instrumentos e objetos, efetuar a prisão do infrator, colher provas.
+- **Características**: **sigiloso** (art. 16 – o advogado tem acesso ao que já foi documentado); escrito; inquisitivo; **a autoridade militar não pode mandar arquivar os autos** do IPM (art. 24), ainda que conclusivo da inexistência de crime ou de inimputabilidade — o arquivamento passa pelo MP e pelo Judiciário.
+- **Prazos** (art. 20): **20 dias** se o indiciado estiver **preso** (contados do dia da prisão); **40 dias** se estiver **solto**, prorrogáveis por mais **20 dias** pela autoridade militar superior.
+- **Detenção do indiciado** (art. 18): independentemente de flagrante, o indiciado pode ficar **detido durante as investigações por até 30 dias**, comunicando-se a autoridade judiciária; prorrogável por mais 20 dias pelo comandante da região (dispositivo de constitucionalidade discutível; a prova costuma cobrar a letra da lei).
+- **Relatório** (art. 22): o encarregado faz relatório minucioso e pode opinar pela existência ou não do crime. **Dispensa de IPM** (art. 28): quando o fato e sua autoria **já estiverem esclarecidos por documentos ou outras provas materiais**; nos **crimes contra a honra** decorrentes de escrito ou publicação com autor identificado; e nos crimes dos arts. 341 e 349 do CPM. Além disso, **deserção e insubmissão** têm **instrução própria** (termo de deserção/de insubmissão), que faz as vezes do IPM.
+Q: [UNEB 2025 – PM, Q61] Instaurado IPM para apurar suposto crime praticado por soldado em patrulhamento, qual é a principal finalidade desse inquérito?
+A) Investigar crimes militares e formar a base para a denúncia.
+B) Gerar relatórios administrativos de conduta.
+C) Solucionar conflitos internos nas corporações militares.
+D) Processar os militares por infrações administrativas.
+E) Aplicar sanções aos crimes cometidos por civis contra militares.
+G: A | Art. 9º do CPPM: ministrar elementos para a propositura da ação penal.
+Q: [Estilo UNEB] Estando o indiciado preso, o IPM deve terminar em:
+A) 40 dias.
+B) 30 dias.
+C) 20 dias.
+D) 10 dias.
+E) 60 dias.
+G: C | Art. 20 (solto: 40 dias, prorrogáveis por 20).
+Q: [Estilo UNEB] Concluído o IPM sem indícios de crime, o comandante:
+A) arquiva após ouvir o indiciado.
+B) deve aplicar punição disciplinar obrigatoriamente.
+C) deve destruir os autos.
+D) pode arquivar os autos por despacho.
+E) não pode mandar arquivar os autos; deve remetê-los à Justiça Militar, para manifestação do MP.
+G: E | Art. 24 do CPPM.
+Q: [Estilo UNEB] O encarregado do IPM deve ser, sempre que possível:
+A) praça mais antigo que o indiciado.
+B) o próprio comandante-geral, obrigatoriamente.
+C) promotor de justiça militar.
+D) oficial de posto superior ao do indiciado, não inferior a capitão.
+E) delegado de polícia civil.
+G: D | Art. 15.
+Q: [Estilo UNEB] Segundo o art. 28 do CPPM, o IPM pode ser dispensado:
+A) nunca.
+B) quando o fato e sua autoria já estiverem esclarecidos por documentos ou outras provas materiais.
+C) quando o comandante preferir sindicância.
+D) quando o indiciado for oficial.
+E) em todos os crimes de menor gravidade.
+G: B | Art. 28, "a". (Deserção e insubmissão têm instrução própria: o termo.)
+
+@A Processo Penal Militar: prisão em flagrante e processo de deserção | 4 | PM 2025: Q79 (prisão em flagrante de militar agressor). Itens 2 e 3 do edital de PPM
+@H Prisão em flagrante no CPPM (arts. 243 a 253)
+- **Art. 243**: "**Qualquer pessoa poderá e os militares deverão prender** quem for **insubmisso ou desertor**, ou seja encontrado em **flagrante delito**."
+- **Art. 244 – Flagrante**: considera-se em flagrante quem: **a)** está cometendo o crime; **b)** acaba de cometê-lo; **c)** é **perseguido logo após** o fato, em situação que faça acreditar ser ele o autor; **d)** é **encontrado, logo depois**, com instrumentos, objetos, material ou papéis que façam presumir sua participação. Nas infrações **permanentes**, enquanto não cessar a permanência.
+- **Lavratura do auto** (art. 245): apresentado o preso ao **comandante** ou ao **oficial de dia/de serviço**, ou à autoridade correspondente, ouvem-se o condutor e as testemunhas e interroga-se o acusado. Se o oficial for o próprio ofendido, a autoridade é outra.
+- **Nota de culpa** em até **24 horas** (art. 247). O auto é remetido ao juiz. **Relaxamento** (art. 247, §2º): se o fato não constituir crime ou não houver indícios de autoria, a autoridade relaxa a prisão.
+- O preso militar fica em **quartel** da corporação, à disposição da Justiça (art. 242 trata da prisão especial de oficiais).
+@H Processo de deserção (arts. 451 a 457)
+- **Termo de deserção** (art. 451): consumado o crime, o **comandante** da unidade faz lavrar **imediatamente** o termo de deserção, assinado por ele e por **duas testemunhas idôneas**, além do militar incumbido da lavratura. O termo é publicado em boletim.
+- **Art. 452**: o termo de deserção tem o **caráter de instrução provisória** e destina-se a fornecer os elementos para a ação penal, **sujeitando, desde logo, o desertor à prisão**.
+- **Deserção de oficial** (art. 454): lavrado o termo, o oficial desertor é **agregado** (fica sem número, aguardando); ao **apresentar-se ou ser capturado**, é submetido a **inspeção de saúde** e o processo segue na Justiça Militar.
+- **Deserção de praça** (art. 456): a **praça sem estabilidade** (inclusive **praça especial**) é **excluída** do serviço ativo; a **praça estável** é **agregada**. Ao **apresentar-se ou ser capturada**, passa por **inspeção de saúde**: se apta, a praça excluída é **reincluída** (condição de procedibilidade – sem reinclusão não há ação penal); se considerada **incapaz** definitivamente, fica isenta da reinclusão e do processo.
+- **Art. 453**: o desertor que **não for julgado dentro de 60 dias**, contados da apresentação voluntária ou captura, será **posto em liberdade**, salvo se tiver dado causa ao retardamento.
+!> **Atenção, futuro Aluno-a-Oficial**: você será **praça especial**. Se desertar durante o CFO, será **excluído** do serviço ativo (art. 456, §4º). Já como oficial, você seria **agregado** (art. 454).
+Q: [UNEB 2025 – PM, Q79] O Tenente André flagrou um soldado agredindo fisicamente outro militar durante o serviço. Qual medida deve ser adotada imediatamente?
+A) Efetuar a prisão em flagrante do agressor.
+B) Repreender verbalmente o agressor.
+C) Registrar o fato apenas para fins administrativos.
+D) Determinar o preenchimento de relatório de ocorrência.
+E) Notificar o superior e aguardar ordens.
+G: A | "Os militares deverão prender" quem for encontrado em flagrante (art. 243 do CPPM).
+Q: [Estilo UNEB] Consumada a deserção de um soldado sem estabilidade, a consequência administrativa imediata é:
+A) exclusão do serviço ativo.
+B) promoção suspensa apenas.
+C) transferência para a reserva remunerada.
+D) nenhuma, até o julgamento.
+E) agregação.
+G: A | Art. 456, §4º (praça estável é agregada).
+Q: [Estilo UNEB] O termo de deserção:
+A) é lavrado pelo juiz-auditor.
+B) tem caráter de instrução provisória e sujeita o desertor, desde logo, à prisão.
+C) é mera formalidade administrativa sem efeito penal.
+D) exige IPM prévio.
+E) só é lavrado após 30 dias de ausência.
+G: B | Art. 452.
+Q: [Estilo UNEB] O desertor preso que não for julgado em 60 dias, contados de sua apresentação ou captura:
+A) é automaticamente absolvido.
+B) é transferido para presídio comum.
+C) continua preso indefinidamente.
+D) é excluído da corporação.
+E) será posto em liberdade, salvo se tiver dado causa ao retardamento.
+G: E | Art. 453.
+Q: [Estilo UNEB] No CPPM, considera-se em flagrante delito quem:
+A) é apontado como autor uma semana depois.
+B) é encontrado, logo depois do crime, com instrumentos ou objetos que façam presumir sua participação.
+C) foge do local sem ser perseguido e é encontrado meses depois.
+D) é suspeito por ter antecedentes.
+E) confessa o crime a um amigo.
+G: B | Art. 244, "d" (flagrante presumido).

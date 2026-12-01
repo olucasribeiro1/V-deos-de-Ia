@@ -1,0 +1,313 @@
+@D Informática | #3c4a5c | 5 questões (PM e BM) · zerar elimina · em 2025: segurança (2), internet/intranet, hardware e Office em cada prova
+
+@A Segurança da informação: malwares, golpes, backup e boas práticas | 5 | PM Q59 (ransomware) e Q60 (certificação); BM Q68 (backup). Itens 8 e 9 do edital
+@H Pilares (princípios) da segurança
+- **Confidencialidade** (só quem tem autorização acessa), **Integridade** (a informação não é alterada indevidamente), **Disponibilidade** (está acessível quando necessário) — a tríade **CID**. Acrescentam-se **Autenticidade** (garantia da identidade do autor) e **Irretratabilidade/não repúdio** (o autor não pode negar a autoria).
+@H Malwares (códigos maliciosos)
+T| Tipo | Como age
+T| Vírus | Infecta arquivos e programas; precisa ser **executado** pelo usuário para se propagar
+T| Worm | **Propaga-se sozinho** pela rede, explorando vulnerabilidades; consome recursos
+T| Cavalo de Troia (trojan) | Parece um programa legítimo, mas executa ações maliciosas (porta de entrada)
+T| **Ransomware** | **Criptografa os arquivos** e exige **resgate** (geralmente em criptomoeda) para liberá-los
+T| Spyware | Espiona e coleta informações do usuário
+T| Keylogger | Captura o que é **digitado** (senhas) — tipo de spyware
+T| Screenlogger | Captura a tela/posição do mouse (teclados virtuais de bancos)
+T| Adware | Exibe propagandas
+T| Backdoor | Abre uma "porta dos fundos" para acesso remoto
+T| Bot / botnet | Computador "zumbi" controlado remotamente; botnets fazem ataques DDoS
+T| Rootkit | Esconde a presença do invasor no sistema
+@H Golpes e ataques
+- **Phishing**: mensagem falsa (e-mail, SMS – smishing, WhatsApp) que imita instituição para roubar dados. **Pharming**: redireciona o usuário a site falso mesmo digitando o endereço certo (envenenamento de DNS). **Engenharia social**: manipulação psicológica. **DoS/DDoS**: negação de serviço (derruba sites por sobrecarga).
+- **Firewall**: filtra o tráfego da rede (não é antivírus). **Antivírus**: detecta e remove malwares. **Autenticação de dois fatores (2FA)**: algo que você sabe + algo que você tem/é.
+@H Backup (cópia de segurança)
+T| Tipo | O que copia | Restauração
+T| Completo (normal) | Todos os arquivos selecionados | Mais rápida (um só conjunto)
+T| Incremental | Só o que mudou desde o **último backup de qualquer tipo** | Mais lenta (último completo + todos os incrementais)
+T| Diferencial | Tudo o que mudou desde o **último backup completo** | Último completo + último diferencial
+- Regra **3-2-1**: 3 cópias, em 2 mídias diferentes, 1 fora do local (offsite/nuvem). Para dados **confidenciais**, o backup deve ser **criptografado** e armazenado em local seguro, com testes periódicos de restauração.
+Q: [UNEB 2025 – PM, Q59] Vários computadores foram bloqueados, arquivos essenciais foram criptografados e uma mensagem exigia pagamento em criptomoeda para liberação. Esse malware é o:
+A) Keylogger.
+B) Worm.
+C) Cavalo de Troia.
+D) Ransomware.
+E) Spyware.
+G: D | Sequestro de dados mediante resgate.
+Q: [Estilo UNEB] O malware que se replica automaticamente pela rede, sem necessidade de ser executado pelo usuário, é o:
+A) trojan.
+B) vírus.
+C) adware.
+D) worm.
+E) keylogger.
+G: D | O vírus depende de execução.
+Q: [Estilo UNEB] Um policial recebe SMS com link de "regularização da CNH" que leva a uma página idêntica à do Detran pedindo seus dados. Trata-se de:
+A) ransomware.
+B) firewall.
+C) DDoS.
+D) backup diferencial.
+E) phishing (smishing).
+G: E | Isca para capturar dados.
+Q: [Estilo UNEB – baseada na BM 2025] Para quem manipula dados altamente confidenciais e precisa de recuperação rápida e segura, a estratégia de backup mais adequada é:
+A) compartilhar os arquivos em redes sociais.
+B) confiar apenas no antivírus.
+C) manter uma única cópia no mesmo computador, sem criptografia.
+D) fazer backups completos periódicos e criptografados, com cópias em locais distintos (inclusive fora do ambiente principal) e testes de restauração.
+E) fazer backup apenas uma vez por ano.
+G: D | Criptografia + redundância + local externo.
+Q: [Estilo UNEB] O princípio que garante que a informação não foi alterada de forma não autorizada é a:
+A) integridade.
+B) autenticidade.
+C) confidencialidade.
+D) disponibilidade.
+E) legalidade.
+G: A | Integridade = informação íntegra, sem adulteração.
+
+@A Certificação digital e assinatura digital | 4 | PM Q60. Item 8 do edital
+- **Criptografia simétrica**: uma única chave (secreta) para cifrar e decifrar — rápida, mas exige compartilhar a chave.
+- **Criptografia assimétrica**: **par de chaves** — **pública** (divulgada) e **privada** (secreta, só o titular). O que uma cifra, só a outra decifra.
+- **Assinatura digital**: o remetente usa sua **chave privada** sobre o resumo (hash) do documento; qualquer um confere com a **chave pública**. Garante **autenticidade, integridade e não repúdio** (irretratabilidade) — **não** garante confidencialidade (sigilo).
+- **Sigilo**: o remetente cifra com a **chave pública do destinatário**; só a chave privada do destinatário decifra.
+- **Certificado digital**: arquivo eletrônico emitido por uma **Autoridade Certificadora (AC)** que associa a identidade do titular (nome, CPF/CNPJ) à sua **chave pública**, com prazo de validade. No Brasil, a cadeia oficial é a **ICP-Brasil** (raiz: ITI). Tipos A1 (arquivo, 1 ano) e A3 (token/cartão, até 5 anos).
+!> Em 2025 (PM), estavam erradas as afirmativas que diziam que a assinatura digital é "baseada em criptografia **simétrica**" e garante "**repúdio**" — o correto é **assimétrica** e **não repúdio**. A afirmativa sobre a AC estava correta.
+Q: [UNEB 2025 – PM, Q60] Julgue: 1. A assinatura digital autentica identidades em transações pela intranet, por meio de chaves privadas, garantindo integridade em plataformas analógicas. 2. A certificação digital garante autoria, integridade e repúdio de um documento, baseada em criptografia simétrica. 3. A certificação digital é emitida por uma Autoridade Certificadora (AC), que valida a identidade do solicitante e emite um certificado com informações do titular (nome, CPF/CNPJ) e sua chave pública. A sequência correta é:
+A) 1.V, 2.F, 3.V.
+B) 1.V, 2.F, 3.F.
+C) 1.F, 2.F, 3.V.
+D) 1.F, 2.V, 3.V.
+E) 1.V, 2.V, 3.F.
+G: C | 1 erra ("intranet", "analógicas"); 2 erra ("repúdio", "simétrica").
+Q: [Estilo UNEB] Na assinatura digital, o remetente utiliza:
+A) a chave pública do destinatário.
+B) a sua própria chave privada.
+C) a chave privada do destinatário.
+D) uma senha compartilhada por e-mail.
+E) a chave pública da AC.
+G: B | A verificação é feita com a chave pública do remetente.
+Q: [Estilo UNEB] A assinatura digital NÃO garante, por si só:
+A) identificação do autor.
+B) confidencialidade.
+C) autenticidade.
+D) não repúdio.
+E) integridade.
+G: B | Para sigilo, é preciso cifrar o conteúdo.
+Q: [Estilo UNEB] No Brasil, a infraestrutura oficial de chaves públicas que dá validade jurídica aos certificados digitais é a:
+A) ICP-Brasil.
+B) Receita Federal.
+C) Serpro.
+D) ANATEL.
+E) ABNT.
+G: A | Coordenada pelo ITI.
+Q: [Estilo UNEB] Na criptografia assimétrica, para enviar uma mensagem sigilosa a João, Maria deve cifrá-la com:
+A) a chave privada de João.
+B) qualquer chave simétrica.
+C) a chave pública de João.
+D) a chave privada de Maria.
+E) a chave pública de Maria.
+G: C | Só a chave privada de João decifra.
+
+@A Internet, intranet, navegadores, correio eletrônico e nuvem | 5 | PM Q56 (internet × intranet). Itens 5, 6 e 7 do edital
+- **Internet**: rede **pública** mundial, baseada no protocolo **TCP/IP**. **Intranet**: rede **privada** de uma organização, que usa as **mesmas tecnologias da internet** (TCP/IP, navegador, e-mail, chat), com acesso restrito a usuários autorizados. **Extranet**: parte da intranet acessível a parceiros externos autorizados (fornecedores, clientes), geralmente via **VPN**.
+T| Protocolo | Função
+T| HTTP / HTTPS | Páginas web (HTTPS = criptografado com TLS/SSL; cadeado no navegador)
+T| SMTP | **Envio** de e-mails
+T| POP3 | Recebimento: **baixa** as mensagens para o computador (em geral, apaga do servidor)
+T| IMAP | Recebimento: **sincroniza**, mantém as mensagens no servidor (acesso de vários dispositivos)
+T| FTP | Transferência de arquivos
+T| DNS | Traduz nomes (www.pm.ba.gov.br) em endereços IP
+T| DHCP | Atribui IP automaticamente aos dispositivos
+- **URL**: protocolo://domínio/caminho. Domínio .gov.br = governo; .br = Brasil.
+- **E-mail**: campos **Para**, **Cc** (cópia visível), **Cco** (cópia oculta — os demais não veem quem recebeu). Anexos não são abertos automaticamente.
+- **Navegadores**: Chrome, Edge, Firefox, Safari. Navegação anônima/privada **não salva histórico e cookies localmente**, mas **não esconde** o acesso do provedor ou da empresa. Cookies = pequenos arquivos com dados de navegação.
+- **Computação em nuvem**: acesso a recursos pela internet sob demanda. **SaaS** (software como serviço: Gmail, Microsoft 365, Google Drive), **PaaS** (plataforma), **IaaS** (infraestrutura: servidores virtuais). Nuvem **pública, privada e híbrida**. Vantagens: acesso de qualquer lugar, escalabilidade, colaboração; riscos: dependência de conexão e de terceiros.
+Q: [UNEB 2025 – PM, Q56] Sobre internet e intranet, assinale a correta:
+A) E-mails e chats são exclusivos da Internet, não aplicáveis à intranet.
+B) A intranet é uma rede privada que funciona de forma semelhante à internet, com acesso limitado a usuários autorizados dentro de uma organização, enquanto a Internet é uma rede pública.
+C) O Google Drive é exclusivo de redes intranet.
+D) A intranet não permite navegação externa, enquanto a Internet é exclusivamente interna.
+E) A internet é só para entretenimento; a intranet, só corporativa.
+G: B | Mesmas tecnologias, acesso restrito.
+Q: [Estilo UNEB] O protocolo utilizado para ENVIAR e-mails é o:
+A) FTP
+B) SMTP
+C) IMAP
+D) HTTP
+E) POP3
+G: B | POP3 e IMAP recebem.
+Q: [Estilo UNEB] Um oficial quer enviar um e-mail a vários comandantes sem que cada um saiba quem mais recebeu. Deve usar o campo:
+A) Para
+B) Cc
+C) Responder a todos
+D) Cco
+E) Assunto
+G: D | Cópia carbono oculta.
+Q: [Estilo UNEB] O Google Drive e o Microsoft OneDrive são exemplos de:
+A) IaaS exclusivamente.
+B) armazenamento em nuvem oferecido como serviço (SaaS).
+C) protocolos de rede.
+D) sistemas operacionais.
+E) malwares.
+G: B | Acesso via internet de qualquer lugar.
+Q: [Estilo UNEB] A rede que permite a fornecedores autorizados acessarem parte dos sistemas internos de uma empresa é chamada de:
+A) LAN doméstica.
+B) internet.
+C) deep web.
+D) intranet.
+E) extranet.
+G: E | Extensão da intranet para parceiros externos.
+
+@A Hardware: componentes, memórias, processadores, armazenamento e periféricos | 4 | PM Q57 (cache); BM Q69 (SSD). Itens 10 e 11 do edital
+T| Memória | Características
+T| Registradores | Dentro do processador; a mais rápida e menor
+T| **Cache** | Memória de **altíssima velocidade integrada ao processador** (níveis L1, L2, L3); guarda dados usados com frequência para reduzir o tempo de acesso à RAM
+T| **RAM** | Memória principal, **volátil** (perde o conteúdo ao desligar), de leitura e escrita; guarda programas em execução
+T| **ROM** | Não volátil, apenas leitura (firmware/BIOS/UEFI)
+T| Secundária (armazenamento) | HD, SSD, pendrive, cartão, mídia óptica — não volátil, maior capacidade
+- **HD** (disco rígido): magnético, com partes móveis, mais barato por GB, mais lento e sensível a impactos. **SSD**: **memória flash**, sem partes móveis, **mais rápido, menor consumo de energia e mais resistente a impactos**. **RAID**: combinação de vários discos para desempenho/redundância.
+- **Processador (CPU)**: ULA (cálculos), unidade de controle, registradores; núcleos (cores) e **threads**; clock em GHz. **GPU**: processamento gráfico.
+- **Periféricos**: entrada (teclado, mouse, scanner, microfone, webcam), saída (monitor, impressora, caixa de som), **entrada e saída** (touchscreen, multifuncional, modem, pendrive).
+- Unidades: 1 byte = 8 bits; KB → MB → GB → TB (fator 1.024).
+Q: [UNEB 2025 – PM, Q57] A memória de alta velocidade integrada ao processador, que armazena temporariamente dados frequentemente acessados, aumentando o desempenho, é a:
+A) Cache.
+B) Memória ROM.
+C) Armazenamento em nuvem.
+D) Memória RAM.
+E) Threads.
+G: A | Cache L1/L2/L3.
+Q: [UNEB 2025 – BM, Q69] O dispositivo de armazenamento que utiliza memória flash, oferecendo maior velocidade, menor consumo e maior resistência a impactos que os tradicionais, é o:
+A) HD (Hard Disk Drive).
+B) SSD (Solid State Drive).
+C) Pendrive.
+D) RAID.
+E) Memória RAM.
+G: B | O pendrive também usa flash, mas a questão compara a "dispositivos de armazenamento tradicionais" (HD) em computadores.
+Q: [Estilo UNEB] A memória RAM é classificada como:
+A) magnética.
+B) volátil, de leitura e escrita.
+C) não volátil e somente leitura.
+D) secundária e permanente.
+E) óptica.
+G: B | Perde dados sem energia.
+Q: [Estilo UNEB] É periférico de entrada e saída:
+A) monitor comum.
+B) impressora a laser simples.
+C) mouse.
+D) tela sensível ao toque (touchscreen).
+E) teclado.
+G: D | Exibe e recebe comandos.
+Q: [Estilo UNEB] Quantos bytes há em 1 KB?
+A) 8
+B) 2.048
+C) 1.024
+D) 512
+E) 1.000
+G: C | 2<super>10</super>.
+
+@A Editores de texto, planilhas e apresentações (Office e LibreOffice) | 4 | PM Q58 (Word – Controlar Alterações); BM Q70 (Excel – Validação de Dados). Item 1 do edital
+@H Word / Writer
+T| Recurso | Onde/atalho | Para que serve
+T| **Controlar Alterações** | Guia Revisão | Registra cada inserção/exclusão de cada revisor; permite **aceitar ou rejeitar** mudanças; usado com **Comentários** na revisão colaborativa
+T| Comentários | Revisão | Observações na margem, sem alterar o texto
+T| Localizar / Substituir | Ctrl+L (Localizar) / Ctrl+U (Substituir) no Word em português | Busca e troca de termos
+T| Quebra de página | Ctrl+Enter | Inicia nova página
+T| Sumário automático | Referências | Usa os **estilos de título**
+T| Mala direta | Correspondências | Cartas personalizadas a partir de uma lista
+T| Painel de navegação | Exibir | Navegar pelos títulos
+- Atalhos (Word em português): **Ctrl+N** negrito, **Ctrl+I** itálico, **Ctrl+S** sublinhado, **Ctrl+B** salvar, **Ctrl+P** imprimir, **Ctrl+O** novo, **Ctrl+A** abrir, **Ctrl+T** selecionar tudo, **Ctrl+Z** desfazer, **Ctrl+R** refazer, **Ctrl+E** centralizar, **Ctrl+J** justificar. No LibreOffice Writer: Ctrl+B negrito, Ctrl+I itálico, Ctrl+U sublinhado, Ctrl+S salvar.
+- Formatos: .docx (Word), **.odt** (Writer – formato aberto ODF); .xlsx/**.ods**; .pptx/**.odp**. O LibreOffice abre e salva em formatos Microsoft; exporta PDF nativamente.
+@H Excel / Calc
+- Referências: **relativa** (A1 – muda ao copiar), **absoluta** ($A$1 – fixa), **mista** ($A1 ou A$1). No Calc, referência a outra planilha: Planilha2.A1 (Excel: Planilha2!A1).
+- Funções: =SOMA(A1:A10), =MÉDIA(), =MÁXIMO(), =MÍNIMO(), =CONT.NÚM() (conta números), =CONT.VALORES() (conta não vazias), =CONT.SE(intervalo;critério), =SOMASE(), **=SE(teste;valor_se_verdadeiro;valor_se_falso)**, =PROCV(valor;tabela;coluna;0), =HOJE(), =AGORA(), =ARRED().
+- Operadores: ^ potência; & concatenar; ordem de precedência: % → ^ → * e / → + e −. Ex.: =2+3*2^2 = 2 + 3×4 = 14.
+- **Validação de Dados** (guia Dados): **restringe o que pode ser digitado** em uma célula (ex.: números inteiros entre 1 e 100; lista suspensa). **Formatação Condicional**: muda a aparência conforme o valor (não impede a digitação). **Filtro**: exibe linhas que atendem a critérios. **Tabela Dinâmica**: resume grandes volumes de dados.
+- Erros: #DIV/0! (divisão por zero), #NOME? (função escrita errado), #REF! (referência inválida), #VALOR! (tipo de dado errado), #N/D (valor não encontrado – PROCV).
+@H PowerPoint / Impress
+Modos: Normal, Classificação de Slides, Anotações, Apresentação (**F5** inicia do começo; **Shift+F5** do slide atual). **Transição** = efeito entre slides; **Animação** = efeito em objetos dentro do slide. **Slide mestre** padroniza o layout de todos os slides.
+Q: [UNEB 2025 – PM, Q58] Em um relatório no Word elaborado em colaboração, é preciso registrar quem alterou o quê, aceitar ou rejeitar modificações e trocar comentários. O recurso é:
+A) Inserir Referências Cruzadas.
+B) Localizar e Substituir.
+C) Ferramenta de Tabelas.
+D) Controlar Alterações.
+E) Painel de Navegação.
+G: D | Guia Revisão.
+Q: [UNEB 2025 – BM, Q70] Para restringir a entrada em uma célula a valores numéricos entre 1 e 100 no Excel, deve-se usar:
+A) Tabela Dinâmica.
+B) Filtro de Dados.
+C) Validação de Dados, com configuração personalizada para limitar o intervalo.
+D) Proteção de planilha sem critérios.
+E) Formatação Condicional.
+G: C | Formatação condicional só muda a aparência.
+Q: [Estilo UNEB] No Excel, a fórmula =SE(B2>=60;"Habilitado";"Eliminado") em uma célula onde B2 = 59,75 retorna:
+A) 60
+B) #VALOR!
+C) Eliminado
+D) VERDADEIRO
+E) Habilitado
+G: C | 59,75 < 60 → falso.
+Q: [Estilo UNEB] Ao copiar a fórmula =A1*$B$1 da célula C1 para C2, obtém-se:
+A) =A1*$B$1
+B) =A2*$B$2
+C) =A2*$B$1
+D) =B1*$B$1
+E) =A2*B2
+G: C | A1 é relativa (vira A2); $B$1 é absoluta.
+Q: [Estilo UNEB] O formato nativo de documentos de texto do LibreOffice Writer é:
+A) .docx
+B) .pdf
+C) .odt
+D) .txt
+E) .ods
+G: C | OpenDocument Text; .ods é do Calc.
+
+@A Sistemas operacionais: Windows e Linux; arquivos e pastas | 3 | Itens 2, 3 e 4 do edital (Windows 7, Windows 10 e Linux; atalhos, ícones, lixeira)
+@H Windows
+- **Explorador de Arquivos** (Win+E). Atalhos: **Win+D** (mostrar área de trabalho), **Win+L** (bloquear), **Alt+Tab** (alternar janelas), **Ctrl+Shift+Esc** (Gerenciador de Tarefas), **F2** (renomear), **Delete** (envia à **Lixeira**), **Shift+Delete** (exclui **definitivamente**, sem Lixeira), Ctrl+C/Ctrl+X/Ctrl+V (copiar/recortar/colar), Ctrl+Z (desfazer), **Win+I** (Configurações, no Windows 10), **Win+R** (Executar).
+- **Lixeira**: guarda itens excluídos de discos locais; **arquivos excluídos de pendrive ou unidades de rede não vão para a Lixeira**. Pode-se restaurar.
+- Arrastar arquivo **na mesma unidade = mover**; **para outra unidade = copiar** (Ctrl força cópia; Shift força mover).
+- Nomes de arquivo **não podem** conter: \ / : * ? " < > |. Extensões: .exe, .pdf, .jpg, .mp4, .zip.
+- Painel de Controle (Win 7) × Configurações (Win 10); Windows Defender (antivírus nativo); Firewall do Windows; BitLocker (criptografia de disco).
+@H Linux
+- Sistema **livre e de código aberto** (licença GPL); kernel criado por **Linus Torvalds**; distribuições: Ubuntu, Debian, Fedora, Mint. Diferencia **maiúsculas de minúsculas** (Arquivo.txt ≠ arquivo.txt).
+- Superusuário: **root** (diretório /root); diretório pessoal: /home/usuario; raiz: **/**. Ambientes gráficos: GNOME, KDE.
+T| Comando | Função
+T| ls | Lista arquivos
+T| cd | Muda de diretório
+T| pwd | Mostra o diretório atual
+T| mkdir / rmdir | Cria / remove diretório
+T| cp / mv / rm | Copia / move ou renomeia / remove
+T| chmod | Altera permissões
+T| sudo | Executa como superusuário
+T| cat | Exibe conteúdo de arquivo
+Q: [Estilo UNEB] No Windows 10, o atalho que exclui um arquivo definitivamente, sem enviá-lo à Lixeira, é:
+A) Delete
+B) Ctrl+Delete
+C) Shift+Delete
+D) Alt+F4
+E) Win+D
+G: C | Shift+Delete pula a Lixeira.
+Q: [Estilo UNEB] No Linux, o comando que lista o conteúdo de um diretório é:
+A) rm
+B) cd
+C) pwd
+D) ls
+E) mkdir
+G: D | ls = list.
+Q: [Estilo UNEB] Ao arrastar um arquivo de uma pasta do disco C: para um pendrive (outra unidade), o Windows, por padrão:
+A) move o arquivo.
+B) copia o arquivo.
+C) exclui o arquivo.
+D) cria um atalho.
+E) compacta o arquivo.
+G: B | Entre unidades diferentes, o padrão é copiar.
+Q: [Estilo UNEB] É característica do Linux:
+A) ser software livre, de código aberto, com várias distribuições.
+B) não possuir interface gráfica.
+C) ser software proprietário da Microsoft.
+D) não permitir usuários múltiplos.
+E) não diferenciar maiúsculas de minúsculas.
+G: A | GPL; Ubuntu, Debian etc.
+Q: [Estilo UNEB] O atalho Win+L no Windows serve para:
+A) abrir o Gerenciador de Tarefas.
+B) desligar.
+C) abrir o Explorador de Arquivos.
+D) mostrar a área de trabalho.
+E) bloquear o computador.
+G: E | L de lock.

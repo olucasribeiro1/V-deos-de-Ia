@@ -1,0 +1,329 @@
+@D Língua Inglesa | #a14d12 | 5 questões · zerar elimina · em 2025 foram 4 de gramática e 1 de interpretação
+
+@A Compreensão de textos (reading) e estratégias | 4 | PM Q23 (diálogo); edital item 1
+Nas provas da UNEB, os textos em inglês são **curtos** (diálogos, frases, pequenos parágrafos) e os enunciados também vêm em inglês. Estratégias:
+- **Skimming**: leitura rápida para captar a ideia geral. **Scanning**: procurar uma informação específica (nome, data, número).
+- **Cognatos** (palavras parecidas com o português): important, project, optional, information. **Falsos cognatos** (cuidado!):
+T| Inglês | Significa | NÃO significa
+T| actually | na verdade | atualmente (= currently, nowadays)
+T| pretend | fingir | pretender (= intend)
+T| push | empurrar | puxar (= pull)
+T| exquisite | requintado | esquisito (= weird)
+T| library | biblioteca | livraria (= bookstore)
+T| college | faculdade | colégio (= school)
+T| fabric | tecido | fábrica (= factory)
+T| sensible | sensato | sensível (= sensitive)
+T| attend | frequentar, comparecer | atender (= answer/serve)
+T| policy | política (diretriz) | polícia (= police)
+- **Palavras de atitude** no diálogo: "I guess you're right" (acho que você tem razão = concordância hesitante), "definitely" (com certeza), "might" (talvez), "That would be wise" (seria sensato).
+Q: [UNEB 2025 – PM, Q23] Jake: "I can't decide if I should attend the meeting or not. My manager said it's optional, but it's quite important for the future of the project." Liz: "I think you should definitely go. (…) your input is valuable." Jake: "I guess you're right. I'll see if I can rearrange my schedule." Which statement best describes Jake's feelings about attending the meeting?
+A) He is initially uncertain but seems willing to attend after Liz's advice.
+B) He has already attended the meeting and found it unproductive.
+C) He believes attending the meeting is unnecessary and a waste of time.
+D) He is enthusiastic and has already confirmed his attendance.
+E) He is completely opposed to the idea of attending.
+G: A | "I can't decide" (incerteza) → "I guess you're right. I'll see if I can rearrange my schedule" (disposição a ir).
+Q: [Estilo UNEB] In the sentence "Actually, the officer pretended not to see the suspect", the words "actually" and "pretended" mean, respectively:
+A) atualmente – pretendeu
+B) na verdade – fingiu
+C) na verdade – pretendeu
+D) realmente – tentou
+E) atualmente – fingiu
+G: B | Dois falsos cognatos clássicos.
+Q: [Estilo UNEB] "The new policy requires all officers to wear body cameras." The word "policy" refers to:
+A) a political party.
+B) a police officer.
+C) a rule or plan of action adopted by an organization.
+D) a criminal investigation.
+E) a police station.
+G: C | Policy = política/diretriz; police = polícia.
+Q: [Estilo UNEB] "Firefighters arrived quickly; however, the building had already collapsed." The word "however" expresses:
+A) time.
+B) contrast.
+C) conclusion.
+D) addition.
+E) cause.
+G: B | However = no entanto (contraste), como but, although, nevertheless.
+Q: [Estilo UNEB] "Please, attend the briefing at 7 a.m." The verb "attend" means:
+A) comparecer.
+B) atender o telefone.
+C) entender.
+D) esperar.
+E) prestar socorro.
+G: A | Attend = comparecer/frequentar. Atender o telefone = answer the phone.
+
+@A Substantivos: plural, gênero, contáveis e incontáveis, possessivo | 5 | PM Q21 (uncountable) e BM Q24 (plural irregular + demonstrativos)
+@H Plural
+T| Regra | Exemplo
+T| Regra geral: + s | car → cars; book → books
+T| Terminados em s, ss, sh, ch, x, z, o (vários): + es | bus → buses; church → churches; box → boxes; potato → potatoes
+T| Consoante + y: troca por ies | city → cities; army → armies (vogal + y: só + s: boy → boys)
+T| Terminados em f/fe: ves | knife → knives; life → lives; wolf → wolves (exceções: roofs, chiefs)
+T| Irregulares | man → men; woman → women; child → children; foot → feet; tooth → teeth; mouse → mice; person → people; ox → oxen
+T| Iguais no singular e plural | sheep, fish, deer, series, species, police (sempre plural: the police are…)
+@H Contáveis × incontáveis (countable × uncountable)
+- **Contáveis**: podem ser contados, têm plural, aceitam "a/an" e números (a car, two oranges, three books).
+- **Incontáveis**: **não têm plural nem aceitam "a/an"**: water, milk, money, information, advice, news, furniture, equipment, luggage, rice, sugar, bread, homework, knowledge, traffic. Para quantificar: "a glass of milk", "a piece of information".
+T| Com contáveis | Com incontáveis
+T| many (muitos) | much (muito)
+T| few / a few (poucos / alguns) | little / a little (pouco / um pouco)
+T| How many? | How much?
+T| fewer | less
+T| a lot of / lots of / some / any (com os dois tipos) | a lot of / lots of / some / any
+@H Caso possessivo (genitive)
+- Singular: **'s** (the officer**'s** badge). Plural regular terminado em s: só **'** (the officers**'** room). Plural irregular: **'s** (the children**'s** toys; the men**'s** uniforms).
+- Para coisas, prefere-se "of": the door **of** the car.
+Q: [UNEB 2025 – PM, Q21] Countable nouns can appear in singular and plural forms and be modified by numbers. Uncountable nouns do not usually take plural forms. Choose the one that is traditionally regarded as an uncountable noun in English:
+A) Car.
+B) Orange.
+C) Book.
+D) Onion.
+E) Milk.
+G: E | Líquidos (milk, water) são incontáveis.
+Q: [Estilo UNEB] Choose the correct plural forms:
+A) children – foots – men
+B) child – feet – mens
+C) childrens – feets – mens
+D) childs – foots – mans
+E) children – feet – men
+G: E | Plurais irregulares.
+Q: [Estilo UNEB] Complete: "The sergeant gave me some good ______."
+A) advicees
+B) advices
+C) an advice
+D) a advices
+E) advice
+G: E | "Advice" é incontável: sem plural e sem artigo indefinido.
+Q: [Estilo UNEB] Choose the correct option: "How ______ money do you need, and how ______ officers will join the operation?"
+A) much – much
+B) many – many
+C) few – little
+D) much – many
+E) many – much
+G: D | Money (incontável) → much; officers (contável) → many.
+Q: [Estilo UNEB] "The ______ uniforms were washed." (os uniformes dos soldados – plural regular)
+A) soldiers'
+B) soldier
+C) soldier's
+D) soldiers's
+E) soldiers of
+G: A | Plural terminado em s recebe só o apóstrofo.
+
+@A Artigos, demonstrativos, pronomes e determinantes | 3 | BM Q24 (demonstrativos); edital itens 5, 8 e 9
+@H Artigos
+- **The** (definido): coisa específica. Não se usa com nomes de países (exceto the USA, the UK, the Netherlands), refeições, idiomas, esportes e substantivos em sentido geral ("Life is short").
+- **A / an** (indefinido, só singular contável): **a** antes de som de consoante (a uniform, a university — som de "iu"); **an** antes de som de vogal (an officer, an hour — "h" mudo, an MBA).
+@H Demonstrativos
+T| | Perto | Longe
+T| Singular | this (este/esta/isto) | that (aquele/aquela/aquilo)
+T| Plural | these (estes/estas) | those (aqueles/aquelas)
+@H Pronomes
+T| Sujeito | Objeto | Adjetivo possessivo | Pronome possessivo | Reflexivo
+T| I | me | my | mine | myself
+T| you | you | your | yours | yourself / yourselves
+T| he | him | his | his | himself
+T| she | her | her | hers | herself
+T| it | it | its | — | itself
+T| we | us | our | ours | ourselves
+T| they | them | their | theirs | themselves
+- **Adjetivo possessivo** vem antes do substantivo (my car); **pronome possessivo** substitui o substantivo (the car is mine).
+- **Relativos**: who (pessoas, sujeito), whom (pessoas, objeto), which (coisas), that (pessoas/coisas, em restritivas), whose (posse), where (lugar), when (tempo).
+- **Indefinidos**: some (afirmativas e ofertas), any (negativas e interrogativas), no, every + body/one/thing/where (somebody, anything, nobody, everywhere).
+- **Interrogativos**: what, which, who, whom, whose, where, when, why, how (how much, how many, how long, how often).
+Q: [UNEB 2025 – BM, Q24 – adaptada] Complete: "(1) ______ cars here have different designs, but (2) ______ car over there is unique."
+A) This – these
+B) That – this
+C) Those – these
+D) These – that
+E) These – those
+G: D | Perto e plural = these; longe e singular = that.
+Q: [Estilo UNEB] Choose the correct option: "She is ______ honest officer and ______ uniform is always clean."
+A) the – she
+B) an – her
+C) a – hers
+D) a – her
+E) an – hers
+G: B | "Honest" começa com som de vogal (h mudo) → an; antes de substantivo usa-se o adjetivo possessivo "her".
+Q: [Estilo UNEB] "The firefighter ______ saved the child received a medal." Choose the correct relative pronoun:
+A) who
+B) where
+C) which
+D) whom
+E) whose
+G: A | Pessoa + função de sujeito = who (ou that).
+Q: [Estilo UNEB] "Is there ______ problem? No, there isn't ______ problem."
+A) some – any
+B) no – any
+C) any – some
+D) some – some
+E) any – any
+G: E | Interrogativa e negativa: any.
+Q: [Estilo UNEB] "This badge is not yours; it is ______."
+A) myself
+B) my
+C) mine
+D) me
+E) I
+G: C | Pronome possessivo substitui o substantivo (= my badge).
+
+@A Adjetivos: comparativo e superlativo | 4 | BM Q21 e Q23 (comparação de veículos)
+T| Tipo de adjetivo | Comparativo | Superlativo
+T| Curto (1 sílaba) | + er than: fast → faster than | the + est: the fastest
+T| Terminado em e | + r: large → larger | the largest
+T| CVC (consoante-vogal-consoante) | dobra a consoante: big → bigger | the biggest
+T| 2 sílabas terminado em y | ier: easy → easier | the easiest
+T| Longo (2+ sílabas) | more + adj + than: more expensive than | the most expensive
+T| Irregulares | good → better; bad → worse; far → farther/further; little → less; many/much → more | the best; the worst; the farthest; the least; the most
+- **Igualdade**: as … as ("as fast as"). **Inferioridade**: less … than / the least.
+- **Comparativo progressivo**: "the more you study, the better you get".
+Q: [Estilo UNEB – baseada na BM 2025] "Among hybrid cars, electric cars and diesel cars, the electric option is often considered ______, while diesel cars are perceived as ______ when it comes to maintenance."
+A) the more economical – the expensive
+B) the economicalest – more expensive
+C) more economical – most expensive
+D) the most economical – the most expensive
+E) economicaler – expensiver
+G: D | Comparação entre três itens = superlativo; adjetivos longos usam "the most".
+Q: [Estilo UNEB] Choose the correct sentence:
+A) This test is easyer than the last one.
+B) This test is the more easy.
+C) This test is easier than the last one.
+D) This test is more easy than the last one.
+E) This test is most easier.
+G: C | Duas sílabas terminando em y → ier.
+Q: [Estilo UNEB] "My result was bad, but his was ______."
+A) worse
+B) badder
+C) the worse
+D) worst
+E) more bad
+G: A | Bad → worse (comparativo) → the worst (superlativo).
+Q: [Estilo UNEB] "Salvador is ______ city in Bahia."
+A) the most big
+B) more big
+C) biggest
+D) the biggest
+E) the bigger
+G: D | Superlativo de big (CVC) com artigo "the".
+Q: [Estilo UNEB] "The new patrol car is as ______ as the old one."
+A) fastest
+B) fast
+C) more fast
+D) faster
+E) the fast
+G: B | Igualdade: as + adjetivo na forma normal + as.
+
+@A Verbos: tempos, modais, voz passiva, condicionais e discurso indireto | 4 | BM Q22 (reported speech); edital itens 10 e 11
+@H Tempos verbais essenciais
+T| Tempo | Forma | Uso | Marcadores
+T| Simple present | I work / he works | Hábitos, verdades | always, usually, every day
+T| Present continuous | I am working | Ação agora | now, at the moment
+T| Simple past | I worked / I went | Ação concluída em tempo definido | yesterday, last year, ago
+T| Past continuous | I was working | Ação em andamento no passado | while, when
+T| Present perfect | I have worked | Passado sem tempo definido / até agora | already, yet, ever, never, since, for, just
+T| Past perfect | I had worked | Passado anterior a outro passado | before, by the time
+T| Future | I will work / I am going to work | Decisão na hora / plano | tomorrow, next week
+@H Modais (seguidos de verbo no infinitivo sem "to")
+T| Modal | Ideia | Exemplo
+T| can / could | habilidade, permissão, possibilidade | I can swim. Could you help me?
+T| may / might | possibilidade (might = menor), permissão formal | It might rain.
+T| must | obrigação forte, dedução | You must wear the uniform. / He must be tired.
+T| mustn't | proibição | You mustn't smoke here.
+T| should / ought to | conselho | You should definitely go.
+T| would | condicional, pedido educado | I would help. Would you…?
+T| have to / don't have to | obrigação / ausência de obrigação | You don't have to come (não precisa)
+@H Voz passiva: verbo "to be" no tempo da ativa + particípio
+"The police **arrested** the man" → "The man **was arrested** by the police". "They **will open** the gates" → "The gates **will be opened**".
+@H Condicionais
+T| Tipo | Estrutura | Exemplo
+T| Zero | If + present, present | If you heat water, it boils.
+T| First (real) | If + present, will + verbo | If you study, you will pass.
+T| Second (hipotético) | If + past, would + verbo | If I were an officer, I would lead the troop.
+T| Third (impossível, passado) | If + past perfect, would have + particípio | If he had trained, he would have passed.
+@H Discurso indireto (reported speech): recua o tempo
+present → past; past → past perfect; will → would; can → could; "I" → he/she; "now" → then; "today" → that day; "tomorrow" → the next day.
+Ex.: Mark said: "**I am** checking the reports **today**." → Mark said (that) **he was** checking the reports **that day**.
+@H Gerúndio (-ing) e "two-word verbs" (phrasal verbs)
+- Gerúndio depois de preposição ("good **at** swimm**ing**"), como sujeito ("Swimm**ing** is required in the TAF") e após verbos como enjoy, avoid, finish, mind, keep, stop.
+- Phrasal verbs: give up (desistir), look for (procurar), find out (descobrir), carry out (realizar), put out (apagar fogo!), turn off (desligar), break down (quebrar/desabar), call off (cancelar), take off (decolar/tirar).
+Q: [Estilo UNEB – baseada na BM 2025] Mark, a supervisor, said: "I am checking the safety reports today." In reported speech:
+A) Mark said that he was checking the safety reports that day.
+B) Mark said that I was checking the safety reports that day.
+C) Mark said that he is checking the safety reports today.
+D) Mark said that he checks the safety reports tomorrow.
+E) Mark said that he had checked the safety reports the next day.
+G: A | Present continuous → past continuous; "I" → he; "today" → that day.
+Q: [Estilo UNEB] "The fire ______ by the firefighters in less than an hour." (passive, simple past)
+A) has put out
+B) put out
+C) was put out
+D) were put out
+E) is putting out
+G: C | Voz passiva no passado: was/were + particípio; "the fire" é singular → was.
+Q: [Estilo UNEB] "If I ______ the test, I will become an officer."
+A) will pass
+B) pass
+C) would pass
+D) had passed
+E) passed
+G: B | First conditional: if + present, will + verbo.
+Q: [Estilo UNEB] "You ______ use your cell phone during the exam; it is forbidden."
+A) don't have to
+B) must
+C) should
+D) mustn't
+E) can
+G: D | Proibição = mustn't. "Don't have to" = não é necessário.
+Q: [Estilo UNEB] "The firefighters ______ the fire before the building collapsed." Choose the best option:
+A) are putting out
+B) puts out
+C) had put out
+D) put out
+E) have put out
+G: C | Ação anterior a outra no passado = past perfect.
+
+@A Advérbios, preposições, conjunções e formação de palavras | 4 | PM Q22 (ordem dos advérbios) e Q25 (preposição); PM Q24 (sinônimos e antônimos)
+@H Ordem dos advérbios na frase (regra MPT)
+Quando aparecem juntos no fim da frase: **Modo (manner) → Lugar (place) → Tempo (time)**. O advérbio de intensidade/grau (very, too, quite) vem **antes** do advérbio/adjetivo que modifica. Ex.: "He spoke **very carefully** (grau + modo) **in the library** (lugar) **today** (tempo)."
+- Advérbios de **frequência** (always, usually, often, sometimes, rarely, never) ficam **antes do verbo principal** e **depois do verbo to be**: "He **always** arrives early", "She **is always** on time".
+@H Preposições
+- Tempo: **at** (horas: at 7 a.m.; at night), **on** (dias e datas: on Monday, on July 2nd), **in** (meses, anos, estações, partes do dia: in February, in 2025, in the morning).
+- Lugar: at (ponto: at the station), on (superfície: on the table), in (dentro: in the car).
+- Expressões fixas com adjetivo: **good at**, bad at, interested **in**, afraid **of**, proud **of**, responsible **for**, married **to**, different **from**.
+@H Formação de palavras
+- Prefixos negativos: **un**- (unhappy, unnecessary), **in/im/il/ir**- (impossible, illegal, irregular), **dis**- (disagree), **mis**- (misunderstand = entender mal), **re**- (rearrange = reorganizar), **over**- (excesso).
+- Sufixos: **-er/-or** (agente: officer, firefighter), **-ness** (kindness), **-ment** (government), **-tion** (information), **-ful** (cheio de: careful), **-less** (sem: careless, homeless), **-ly** (advérbio: carefully), **-able** (possível: valuable).
+Q: [UNEB 2025 – PM, Q25] "I'm not very good ____ math." Select the correct preposition:
+A) about
+B) in
+C) at
+D) for
+E) on
+G: C | Expressão fixa: good at / bad at.
+Q: [UNEB 2025 – PM, Q22] Which sentence places the adverbs (manner, place, time and degree) in a grammatically correct and coherent manner?
+A) He spoke carefully library very today.
+B) Spoke he carefully too, library it is today.
+C) Today, he spoke library carefully very.
+D) He carefully library spoke too late.
+E) He spoke very carefully in the library today.
+G: E | Grau + modo (very carefully) → lugar (in the library) → tempo (today).
+Q: [UNEB 2025 – PM, Q24] Identify which pairs are synonyms: (1) Expand − Enlarge (2) Timid − Bold (3) Fear − Terror (4) Accurate − Exact (5) Deep − Shallow
+A) Only (2) and (5)
+B) (1), (3) and (4)
+C) Only (1) and (4)
+D) Only (1) and (3)
+E) (1), (2), (3) and (4)
+G: B | (2) tímido × ousado e (5) profundo × raso são antônimos.
+Q: [Estilo UNEB] "The meeting is ______ Monday ______ 9 a.m. ______ February."
+A) in – on – at
+B) on – in – at
+C) on – at – in
+D) at – in – on
+E) in – at – on
+G: C | Dia: on; hora: at; mês: in.
+Q: [Estilo UNEB] The word "careless" means:
+A) descuidado
+B) carinhoso
+C) cuidadoso
+D) sem carro
+E) cuidado excessivo
+G: A | Sufixo -less = sem (care = cuidado).

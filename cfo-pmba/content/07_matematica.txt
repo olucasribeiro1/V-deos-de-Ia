@@ -1,0 +1,607 @@
+@D Matemática | #1d4e89 | 10 questões na PM · 15 no BM · em 2025 o nível foi básico: aplicação direta de fórmulas. Zerar elimina
+
+@A Porcentagem, proporção e juros (simples e compostos) | 5 | PM Q49 (juros simples). Item 8 do edital: grandezas proporcionais, acréscimos, descontos, capitalização simples e composta
+@H Porcentagem e variação percentual
+- x% = x/100. **Aumento** de i%: multiplica por (1 + i). **Desconto** de i%: multiplica por (1 − i). Ex.: aumento de 20% → ×1,20; desconto de 15% → ×0,85.
+- **Aumentos/descontos sucessivos**: multiplicam-se os fatores. +10% e depois −10% = 1,1 × 0,9 = 0,99 → **queda de 1%** (não volta ao original!).
+- **Variação percentual** = (valor final − valor inicial) / valor inicial × 100.
+@H Razão, proporção e regra de três
+- Grandezas **diretamente proporcionais**: uma dobra, a outra dobra (multiplica cruzado). **Inversamente proporcionais**: uma dobra, a outra cai pela metade (multiplica em linha). Ex.: mais soldados → menos dias para concluir uma obra (inversa).
+- Divisão proporcional: dividir 900 em partes proporcionais a 2, 3 e 4 → k = 900/9 = 100 → 200, 300, 400.
+@H Juros
+T| Regime | Fórmula | Crescimento
+T| Simples | J = C · i · t ; M = C (1 + i·t) | Linear (PA)
+T| Composto | M = C (1 + i)<super>t</super> ; J = M − C | Exponencial (PG)
+**Atenção à unidade**: taxa e tempo na mesma unidade (5% a.m. com tempo em meses). Taxas equivalentes em juros simples são proporcionais (12% a.a. = 1% a.m.); em compostos, não.
+Q: [UNEB 2025 – PM, Q49] Uma loja investe R$ 1.000,00 a juros simples de 5% ao mês. Após 4 meses, o montante será:
+A) R$ 1.500,00
+B) R$ 1.300,00
+C) R$ 1.200,00
+D) R$ 1.250,00
+E) R$ 1.100,00
+G: C | J = 1000 × 0,05 × 4 = 200; M = 1.200.
+Q: [Estilo UNEB] Um capital de R$ 2.000,00 é aplicado a juros compostos de 10% ao ano por 2 anos. O montante é:
+A) R$ 2.662,00
+B) R$ 2.440,00
+C) R$ 2.200,00
+D) R$ 2.420,00
+E) R$ 2.400,00
+G: D | 2000 × 1,1<super>2</super> = 2000 × 1,21 = 2.420.
+Q: [Estilo UNEB] Um produto sofreu aumento de 20% e, em seguida, desconto de 20%. Em relação ao preço inicial, o preço final é:
+A) 2% menor.
+B) 20% menor.
+C) igual.
+D) 4% menor.
+E) 4% maior.
+G: D | 1,2 × 0,8 = 0,96 → 4% menor.
+Q: [Estilo UNEB] Se 6 policiais revistam um estádio em 8 horas, quantas horas 12 policiais, no mesmo ritmo, levariam?
+A) 6
+B) 2
+C) 12
+D) 16
+E) 4
+G: E | Inversamente proporcional: 6 × 8 = 12 × t → t = 4.
+Q: [Estilo UNEB] Das 100 vagas do CFOPM, 30% são reservadas a candidatos negros. Se 2 vagas reservadas não forem preenchidas e passarem à ampla concorrência, a ampla concorrência terá:
+A) 70 vagas
+B) 72 vagas
+C) 32 vagas
+D) 30 vagas
+E) 68 vagas
+G: B | 70 + 2 = 72.
+
+@A Conjuntos numéricos, frações e números complexos | 5 | PM Q48 (frações – anulada) e Q50 (irracionais); BM Q58 (frações) e Q60 (racionais). Item 1 do edital
+- **N** (naturais: 0, 1, 2…) ⊂ **Z** (inteiros: …−1, 0, 1…) ⊂ **Q** (racionais: podem ser escritos como a/b, b ≠ 0 – incluem decimais finitos e **dízimas periódicas**) ⊂ **R** (reais = racionais ∪ **irracionais**) ⊂ **C** (complexos).
+- **Irracionais**: decimais infinitos **não periódicos**: √2, √3, √5, π, e. Atenção: √4 = 2 é racional; −√5 é irracional.
+- **Dízima periódica → fração**: 0,333… = 3/9 = 1/3; 0,454545… = 45/99 = 5/11; 1,2333… = (123 − 12)/90 = 111/90.
+- **Frações de frações**: "comeu 2/3 e deu 1/4 **do restante**" → restante = 1/3; deu 1/4 × 1/3 = 1/12; sobrou 1/3 − 1/12 = 3/12 = **1/4**.
+@H Números complexos
+- Forma algébrica: z = a + bi, com **i<super>2</super> = −1**. Parte real a, parte imaginária b. Se a = 0 e b ≠ 0: imaginário puro.
+- Potências de i repetem de 4 em 4: i<super>0</super> = 1, i<super>1</super> = i, i<super>2</super> = −1, i<super>3</super> = −i. Para i<super>n</super>, use o resto de n ÷ 4.
+- Conjugado: z̄ = a − bi. Módulo: |z| = √(a<super>2</super> + b<super>2</super>). Forma trigonométrica: z = |z|(cos θ + i·sen θ).
+- Operações: (2 + 3i) + (1 − i) = 3 + 2i; (2 + 3i)(1 − i) = 2 − 2i + 3i − 3i<super>2</super> = 5 + i.
+@H Conjuntos (problemas de diagrama)
+n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Comece **sempre pela interseção** no diagrama de Venn.
+Q: [UNEB 2025 – PM, Q50] Identifique o número pertencente ao conjunto dos irracionais:
+A) 2 + 3i
+B) 1/2
+C) −3
+D) 8
+E) √2
+G: E | √2 é decimal infinito não periódico. 2 + 3i é complexo não real.
+Q: [UNEB 2025 – BM, Q60] Entre √2, −√5, 7/3 e 2 + i, o número racional é:
+A) 7/3
+B) √2
+C) −√5
+D) 2 + i
+E) nenhum
+G: A | Razão entre inteiros.
+Q: [UNEB 2025 – BM, Q58 – adaptada] Uma pessoa comeu 2/3 de um bolo e depois compartilhou 1/4 da parte restante com um amigo. Que fração do bolo ainda não foi consumida?
+A) 1/4
+B) 1/3
+C) 1/12
+D) 3/4
+E) 1/6
+G: A | Restante 1/3; amigo comeu 1/12; sobra 1/3 − 1/12 = 1/4.
+Q: [Estilo UNEB] O valor de i<super>2026</super> é:
+A) 1
+B) −1
+C) −i
+D) i
+E) 0
+G: B | 2026 ÷ 4 deixa resto 2 → i<super>2</super> = −1.
+Q: [Estilo UNEB] Em um batalhão, 40 policiais fazem curso de tiro, 30 fazem curso de direção e 10 fazem os dois. Quantos fazem pelo menos um dos cursos?
+A) 50
+B) 40
+C) 80
+D) 60
+E) 70
+G: D | 40 + 30 − 10 = 60.
+
+@A Funções: 1º grau, 2º grau, modular, exponencial e logarítmica | 4 | PM Q53 (função quadrática). Item 3 do edital
+@H Função do 1º grau: f(x) = ax + b
+a = coeficiente angular (a > 0 crescente; a < 0 decrescente); b = coeficiente linear (onde corta o eixo y). Raiz: x = −b/a.
+@H Função do 2º grau: f(x) = ax<super>2</super> + bx + c
+- Concavidade: a > 0 para cima (tem **mínimo**); a < 0 para baixo (tem **máximo**).
+- Δ = b<super>2</super> − 4ac. Δ > 0: duas raízes reais; Δ = 0: uma raiz (dupla); Δ < 0: nenhuma raiz real. Raízes: x = (−b ± √Δ)/2a.
+- **Soma das raízes = −b/a; produto = c/a.**
+- **Vértice**: x<sub>v</sub> = −b/2a ; y<sub>v</sub> = −Δ/4a (valor máximo ou mínimo).
+@H Função modular, exponencial e logarítmica
+- |x| = x se x ≥ 0; −x se x < 0. |x| = 3 ⇒ x = 3 ou x = −3. Gráfico em "V".
+- **Exponencial**: f(x) = a<super>x</super> (a > 0, a ≠ 1); crescente se a > 1, decrescente se 0 < a < 1. Equação: igualar bases (2<super>x</super> = 32 ⇒ x = 5).
+- **Logaritmo**: log<sub>b</sub> a = x ⇔ b<super>x</super> = a (a > 0, b > 0, b ≠ 1). Propriedades: log(a·b) = log a + log b; log(a/b) = log a − log b; log a<super>n</super> = n·log a; mudança de base log<sub>b</sub> a = log a / log b. log 1 = 0; log<sub>b</sub> b = 1.
+Q: [UNEB 2025 – PM, Q53] Dada f(x) = x<super>2</super> − 4x + 3, o valor de f(3) é:
+A) −1
+B) 1
+C) 3
+D) 4
+E) 0
+G: E | 9 − 12 + 3 = 0 (3 é raiz).
+Q: [Estilo UNEB] A altura de um sinalizador lançado por bombeiros é h(t) = −5t<super>2</super> + 40t (metros). A altura máxima é:
+A) 80 m
+B) 60 m
+C) 40 m
+D) 160 m
+E) 100 m
+G: A | t<sub>v</sub> = −40/(−10) = 4 s; h(4) = −80 + 160 = 80 m.
+Q: [Estilo UNEB] A soma e o produto das raízes de x<super>2</super> − 7x + 10 = 0 são, respectivamente:
+A) −10 e 7
+B) 5 e 2
+C) −7 e 10
+D) 10 e 7
+E) 7 e 10
+G: E | S = −b/a = 7; P = c/a = 10 (raízes 2 e 5).
+Q: [Estilo UNEB] O valor de x em 3<super>x+1</super> = 81 é:
+A) 2
+B) 80
+C) 4
+D) 27
+E) 3
+G: E | 81 = 3<super>4</super> → x + 1 = 4 → x = 3.
+Q: [Estilo UNEB] Sabendo que log 2 = 0,30 e log 3 = 0,48, o valor de log 12 é:
+A) 0,78
+B) 1,08
+C) 0,96
+D) 1,20
+E) 1,44
+G: B | log 12 = log(2<super>2</super>·3) = 2(0,30) + 0,48 = 1,08.
+
+@A Polinômios e equações polinomiais | 3 | PM Q55 (valor numérico). Item 2 do edital
+- **Grau** = maior expoente. **Valor numérico**: substituir x. P(1) = soma dos coeficientes; P(0) = termo independente.
+- **Raiz**: P(a) = 0. **Teorema do resto**: o resto da divisão de P(x) por (x − a) é P(a). **Teorema de D'Alembert**: P(x) é divisível por (x − a) ⇔ P(a) = 0. Divisão rápida: **Briot-Ruffini**.
+- **Relações de Girard** (grau 3: ax<super>3</super> + bx<super>2</super> + cx + d): soma das raízes = −b/a; soma dos produtos 2 a 2 = c/a; produto = −d/a.
+- Uma equação de grau n tem exatamente n raízes complexas; raízes complexas não reais aparecem em pares conjugados (coeficientes reais).
+- **Produtos notáveis**: (a + b)<super>2</super> = a<super>2</super> + 2ab + b<super>2</super>; (a − b)<super>2</super> = a<super>2</super> − 2ab + b<super>2</super>; (a + b)(a − b) = a<super>2</super> − b<super>2</super>.
+Q: [UNEB 2025 – PM, Q55] Considerando P(x) = x<super>3</super> − 2x<super>2</super> + x, o valor de P(2) é:
+A) 4
+B) 2
+C) 10
+D) 8
+E) 12
+G: B | 8 − 8 + 2 = 2.
+Q: [Estilo UNEB] O resto da divisão de P(x) = x<super>3</super> − 3x + 5 por (x − 2) é:
+A) 7
+B) 9
+C) 3
+D) 5
+E) 0
+G: A | P(2) = 8 − 6 + 5 = 7.
+Q: [Estilo UNEB] Se 1 é raiz de x<super>3</super> − 6x<super>2</super> + 11x − 6 = 0, a soma das outras duas raízes é:
+A) −5
+B) 5
+C) 3
+D) 11
+E) 6
+G: B | Soma de todas = 6 → outras = 6 − 1 = 5 (raízes 1, 2, 3).
+Q: [Estilo UNEB] Simplificando (x<super>2</super> − 9)/(x − 3), para x ≠ 3, obtém-se:
+A) x<super>2</super> − 3
+B) x − 3
+C) x
+D) 3
+E) x + 3
+G: E | Diferença de quadrados.
+Q: [Estilo UNEB] A soma dos coeficientes do polinômio P(x) = (2x − 1)<super>5</super> é:
+A) 32
+B) 5
+C) 0
+D) −1
+E) 1
+G: E | P(1) = (2 − 1)<super>5</super> = 1.
+
+@A Sequências: progressão aritmética (PA) e geométrica (PG) | 4 | BM Q52 (PG); item 1 do edital e "sequências com números, figuras e palavras"
+T| | PA (soma uma razão r) | PG (multiplica por uma razão q)
+T| Termo geral | a<sub>n</sub> = a<sub>1</sub> + (n − 1)·r | a<sub>n</sub> = a<sub>1</sub> · q<super>n−1</super>
+T| Soma | S<sub>n</sub> = (a<sub>1</sub> + a<sub>n</sub>)·n / 2 | S<sub>n</sub> = a<sub>1</sub>(q<super>n</super> − 1)/(q − 1)
+T| Soma infinita | — | S = a<sub>1</sub>/(1 − q), se −1 < q < 1
+T| Propriedade | Termo do meio = média aritmética dos vizinhos | Termo do meio = média geométrica (b<super>2</super> = a·c)
+**Sequências lógicas**: procure o padrão (diferenças, multiplicações, alternância, posição das letras no alfabeto, figuras que giram).
+Q: [UNEB 2025 – BM, Q52] A sequência 2, 4, 8, 16, … é uma progressão geométrica. O próximo termo é:
+A) 24
+B) 32
+C) 30
+D) 64
+E) 20
+G: B | Razão 2: 16 × 2 = 32.
+Q: [Estilo UNEB] Em uma PA, a<sub>1</sub> = 5 e r = 3. O 20º termo é:
+A) 60
+B) 65
+C) 62
+D) 63
+E) 57
+G: C | 5 + 19 × 3 = 62.
+Q: [Estilo UNEB] A soma dos 50 primeiros números naturais ímpares (1 + 3 + 5 + … ) é:
+A) 1.275
+B) 1.250
+C) 2.550
+D) 5.000
+E) 2.500
+G: E | a<sub>50</sub> = 99; S = (1 + 99)·50/2 = 2.500 (= 50<super>2</super>).
+Q: [Estilo UNEB] Um recruta corre 2 km no 1º dia e aumenta 0,5 km por dia. No 9º dia correrá:
+A) 6,5 km
+B) 6 km
+C) 4,5 km
+D) 4 km
+E) 8 km
+G: B | 2 + 8 × 0,5 = 6 km.
+Q: [Estilo UNEB] O valor de 1 + 1/2 + 1/4 + 1/8 + … (infinitos termos) é:
+A) 2
+B) infinito
+C) 1,5
+D) 3
+E) 1,75
+G: A | S = 1/(1 − 1/2) = 2.
+
+@A Sistemas lineares, matrizes e determinantes | 4 | PM Q54 (classificação de sistema); BM Q62 (determinante) e Q63 (sistema – anulada). Item 4 do edital
+- **Matriz** m×n. Soma: elemento a elemento (mesma ordem). Produto A·B: exige **colunas de A = linhas de B**; resultado m×p. **Não é comutativo** (AB ≠ BA em geral).
+- Transposta (troca linhas por colunas); identidade I (1 na diagonal); inversa A<super>−1</super> existe ⇔ det A ≠ 0.
+- **Determinante 2×2**: det = ad − bc. **3×3**: regra de **Sarrus** (diagonais principais menos secundárias).
+- Propriedades: fila de zeros ou filas iguais/proporcionais ⇒ det = 0; trocar duas filas troca o sinal; det(A·B) = det A · det B; det(k·A) = k<super>n</super>·det A (n = ordem); det(A<super>t</super>) = det A.
+@H Classificação de sistemas
+T| Tipo | Soluções | Situação (sistema 2×2)
+T| SPD – possível e determinado | Uma única | Retas concorrentes; det ≠ 0
+T| SPI – possível e indeterminado | Infinitas | Retas coincidentes (equações proporcionais)
+T| SI – impossível | Nenhuma | Retas paralelas distintas
+Q: [UNEB 2025 – PM, Q54] O sistema formado por x + y = 6 e 2x + 2y = 12 tem quantas soluções?
+A) Nenhuma.
+B) Infinitas.
+C) Dez.
+D) Duas.
+E) Uma.
+G: B | A 2ª equação é o dobro da 1ª: retas coincidentes (SPI).
+Q: [Estilo UNEB] O determinante da matriz A = [[3, 2], [1, 4]] é:
+A) 10
+B) 14
+C) 12
+D) 5
+E) −10
+G: A | 3·4 − 2·1 = 10.
+Q: [Estilo UNEB] O sistema x + y = 5 e x + y = 8 é:
+A) possível e indeterminado.
+B) homogêneo.
+C) de solução (5, 8).
+D) possível e determinado.
+E) impossível.
+G: E | Retas paralelas: a mesma soma não pode valer 5 e 8.
+Q: [Estilo UNEB] Se det A = 3 e A é de ordem 3, então det(2A) vale:
+A) 6
+B) 12
+C) 18
+D) 24
+E) 9
+G: D | 2<super>3</super> × 3 = 24.
+Q: [Estilo UNEB] Resolvendo x + y = 10 e x − y = 4, obtém-se:
+A) x = 7, y = 3
+B) x = 8, y = 2
+C) x = 6, y = 4
+D) x = 5, y = 5
+E) x = 3, y = 7
+G: A | Somando: 2x = 14 → x = 7; y = 3.
+
+@A Análise combinatória, binômio de Newton e probabilidade | 4 | PM Q46 (anagramas com repetição). Item 5 do edital
+- **Princípio fundamental da contagem (PFC)**: multiplicar as possibilidades de cada etapa.
+- **Permutação simples**: P<sub>n</sub> = n!. **Com repetição**: n!/(a!·b!…). Ex.: CASA → 4!/2! = 12; BANANA → 6!/(3!·2!) = 60.
+- **Arranjo** (a ordem importa): A<sub>n,p</sub> = n!/(n − p)!. Ex.: escolher comandante e subcomandante entre 10 → 10 × 9 = 90.
+- **Combinação** (a ordem NÃO importa): C<sub>n,p</sub> = n!/[p!(n − p)!]. Ex.: escolher 3 soldados entre 10 para uma patrulha → 120.
+- Dica: "comissão, grupo, equipe" = combinação; "senha, fila, cargos diferentes, pódio" = arranjo/PFC.
+@H Binômio de Newton
+(a + b)<super>n</super>: termo geral T<sub>p+1</sub> = C<sub>n,p</sub> · a<super>n−p</super> · b<super>p</super>. Soma dos coeficientes = (valor com a = b = 1) = 2<super>n</super> para (a + b)<super>n</super>. Triângulo de Pascal.
+@H Probabilidade
+- P(A) = casos favoráveis / casos possíveis (0 ≤ P ≤ 1). **Complementar**: P(não A) = 1 − P(A).
+- **União**: P(A ∪ B) = P(A) + P(B) − P(A ∩ B). **Eventos independentes**: P(A e B) = P(A)·P(B).
+- **Condicional**: P(A|B) = P(A ∩ B)/P(B).
+Q: [UNEB 2025 – PM, Q46] Quantos anagramas distintos podem ser formados com todas as letras da palavra "CASA"?
+A) 36
+B) 72
+C) 24
+D) 48
+E) 12
+G: E | 4!/2! = 24/2 = 12 (letra A repetida).
+Q: [Estilo UNEB] De quantas maneiras podemos escolher 3 policiais entre 8 para uma ronda (sem funções distintas)?
+A) 24
+B) 56
+C) 336
+D) 512
+E) 40
+G: B | C<sub>8,3</sub> = 8·7·6/6 = 56.
+Q: [Estilo UNEB] Entre 8 candidatos, de quantas formas se escolhem o 1º, o 2º e o 3º colocados?
+A) 56
+B) 512
+C) 24
+D) 336
+E) 168
+G: D | Arranjo: 8 × 7 × 6 = 336.
+Q: [Estilo UNEB] Lançando-se dois dados honestos, a probabilidade de a soma ser 7 é:
+A) 1/12
+B) 1/6
+C) 1/2
+D) 1/36
+E) 7/36
+G: B | 6 casos favoráveis (1-6, 2-5, 3-4, 4-3, 5-2, 6-1) em 36.
+Q: [Estilo UNEB] Uma urna tem 5 bolas vermelhas e 3 azuis. Retirando-se 2 bolas sem reposição, a probabilidade de ambas serem azuis é:
+A) 3/8
+B) 6/56
+C) 9/64
+D) 3/28
+E) 1/4
+G: D | (3/8) × (2/7) = 6/56 = 3/28.
+
+@A Geometria plana | 4 | PM Q52 (área do triângulo); BM Q65 (perímetro). Item 6 do edital
+T| Figura | Área | Observação
+T| Triângulo | b·h/2 | Equilátero: (l<super>2</super>√3)/4; Heron: √[p(p−a)(p−b)(p−c)]
+T| Quadrado | l<super>2</super> | Diagonal l√2
+T| Retângulo | b·h | —
+T| Paralelogramo | b·h | —
+T| Trapézio | (B + b)·h/2 | —
+T| Losango | D·d/2 | —
+T| Círculo | πr<super>2</super> | Comprimento da circunferência 2πr
+T| Hexágono regular | 6 · (l<super>2</super>√3)/4 | 6 triângulos equiláteros
+- **Pitágoras**: a<super>2</super> = b<super>2</super> + c<super>2</super> (triângulo retângulo). Ternas: 3-4-5, 6-8-10, 5-12-13.
+- **Soma dos ângulos internos**: triângulo 180°; polígono de n lados: (n − 2)·180°. Número de diagonais: n(n − 3)/2.
+- **Semelhança**: lados proporcionais (razão k); áreas na razão k<super>2</super>; volumes na razão k<super>3</super>. **Teorema de Tales**: retas paralelas cortadas por transversais determinam segmentos proporcionais.
+- **Congruência** de triângulos: LLL, LAL, ALA, LAAo.
+Q: [UNEB 2025 – PM, Q52] A base de um triângulo mede 8 cm e a altura, 5 cm. A área é:
+A) 70 cm<super>2</super>
+B) 30 cm<super>2</super>
+C) 20 cm<super>2</super>
+D) 50 cm<super>2</super>
+E) 40 cm<super>2</super>
+G: C | 8 × 5 / 2 = 20.
+Q: [UNEB 2025 – BM, Q65 – adaptada] Um terreno triangular tem lados de 6 m, 8 m e 10 m. O perímetro e a área são, respectivamente:
+A) 24 m e 24 m<super>2</super>
+B) 24 m e 48 m<super>2</super>
+C) 14 m e 24 m<super>2</super>
+D) 480 m e 24 m<super>2</super>
+E) 24 m e 30 m<super>2</super>
+G: A | Perímetro 24; é retângulo (6-8-10), área = 6·8/2 = 24.
+Q: [Estilo UNEB] Uma escada de 5 m está apoiada em um muro, com o pé a 3 m da base. A altura atingida no muro é:
+A) 3 m
+B) 4 m
+C) 4,5 m
+D) 2 m
+E) √34 m
+G: B | 5<super>2</super> = 3<super>2</super> + h<super>2</super> → h = 4.
+Q: [Estilo UNEB] A soma dos ângulos internos de um hexágono é:
+A) 540°
+B) 360°
+C) 1080°
+D) 720°
+E) 900°
+G: D | (6 − 2)·180° = 720°.
+Q: [Estilo UNEB] Uma praça circular tem raio de 10 m. Usando π = 3,14, sua área é:
+A) 62,8 m<super>2</super>
+B) 628 m<super>2</super>
+C) 31,4 m<super>2</super>
+D) 314 m<super>2</super>
+E) 100 m<super>2</super>
+G: D | π·r<super>2</super> = 3,14 × 100.
+
+@A Geometria espacial | 3 | BM Q54 (volume do cilindro). Prisma, pirâmide, cilindro, cone e esfera
+T| Sólido | Volume | Área
+T| Prisma (e cubo, paralelepípedo) | A<sub>base</sub> · h | Cubo: 6a<super>2</super>; paralelepípedo: 2(ab + ac + bc)
+T| Pirâmide | (A<sub>base</sub> · h)/3 | Base + faces laterais (triângulos)
+T| Cilindro | π r<super>2</super> h | Lateral 2πrh; total 2πr(h + r)
+T| Cone | (π r<super>2</super> h)/3 | Lateral πrg (g = geratriz, g<super>2</super> = h<super>2</super> + r<super>2</super>)
+T| Esfera | (4/3) π r<super>3</super> | 4πr<super>2</super>
+- **Relação de Euler** (poliedros convexos): **V − A + F = 2**.
+- **1 m<super>3</super> = 1.000 L; 1 dm<super>3</super> = 1 L; 1 cm<super>3</super> = 1 mL.**
+- Diagonal do cubo: a√3; do paralelepípedo: √(a<super>2</super> + b<super>2</super> + c<super>2</super>).
+Q: [UNEB 2025 – BM, Q54 – adaptada] Uma lata cilíndrica tem raio de 3 cm e altura de 10 cm. Com π = 3,14, o volume é:
+A) 94,2 cm<super>3</super>
+B) 188,4 cm<super>3</super>
+C) 141,3 cm<super>3</super>
+D) 282,6 cm<super>3</super>
+E) 314 cm<super>3</super>
+G: D | 3,14 × 9 × 10 = 282,6.
+Q: [Estilo UNEB] Uma caixa-d'água em forma de paralelepípedo mede 2 m × 1,5 m × 1 m. Sua capacidade é:
+A) 450 L
+B) 300 L
+C) 4,5 L
+D) 3.000 L
+E) 30.000 L
+G: D | 3 m<super>3</super> = 3.000 L.
+Q: [Estilo UNEB] Um poliedro convexo tem 8 vértices e 12 arestas. O número de faces é:
+A) 6
+B) 20
+C) 8
+D) 4
+E) 5
+G: A | 8 − 12 + F = 2 → F = 6 (cubo).
+Q: [Estilo UNEB] Se o raio de uma esfera dobra, seu volume fica multiplicado por:
+A) 8
+B) 16
+C) 2
+D) 4
+E) 6
+G: A | Volume depende de r<super>3</super>: 2<super>3</super> = 8.
+Q: [Estilo UNEB] Um cone tem raio 3 cm e altura 4 cm. Sua geratriz mede:
+A) √7 cm
+B) 7 cm
+C) 5 cm
+D) 12 cm
+E) 25 cm
+G: C | g<super>2</super> = 9 + 16 = 25.
+
+@A Geometria analítica | 3 | BM Q51 (distância entre pontos). Retas, circunferência e distâncias
+- **Distância entre pontos**: d = √[(x<sub>2</sub> − x<sub>1</sub>)<super>2</super> + (y<sub>2</sub> − y<sub>1</sub>)<super>2</super>]. **Ponto médio**: ((x<sub>1</sub>+x<sub>2</sub>)/2, (y<sub>1</sub>+y<sub>2</sub>)/2).
+- **Coeficiente angular**: m = (y<sub>2</sub> − y<sub>1</sub>)/(x<sub>2</sub> − x<sub>1</sub>) = tg θ. Equação da reta: y − y<sub>0</sub> = m(x − x<sub>0</sub>); reduzida y = mx + n.
+- Retas **paralelas**: m<sub>1</sub> = m<sub>2</sub>. **Perpendiculares**: m<sub>1</sub>·m<sub>2</sub> = −1.
+- **Distância de ponto a reta** ax + by + c = 0: d = |a x<sub>0</sub> + b y<sub>0</sub> + c| / √(a<super>2</super> + b<super>2</super>).
+- **Circunferência**: (x − a)<super>2</super> + (y − b)<super>2</super> = r<super>2</super>, centro (a, b) e raio r.
+Q: [UNEB 2025 – BM, Q51] A distância entre A(2, 3) e B(5, 7) é:
+A) 3
+B) 4
+C) 5
+D) 7
+E) 25
+G: C | √(3<super>2</super> + 4<super>2</super>) = √25 = 5.
+Q: [Estilo UNEB] O coeficiente angular da reta que passa por (1, 2) e (3, 8) é:
+A) 2
+B) 3
+C) −3
+D) 6
+E) 1/3
+G: B | (8 − 2)/(3 − 1) = 3.
+Q: [Estilo UNEB] O centro e o raio da circunferência (x − 2)<super>2</super> + (y + 1)<super>2</super> = 16 são:
+A) (2, −1) e 4
+B) (−2, 1) e 4
+C) (2, −1) e 16
+D) (−2, −1) e 16
+E) (2, 1) e 4
+G: A | Sinais trocados nos parênteses; raio = √16.
+Q: [Estilo UNEB] A reta perpendicular a y = 2x + 1 tem coeficiente angular:
+A) 1
+B) 1/2
+C) −2
+D) 2
+E) −1/2
+G: E | m<sub>1</sub>·m<sub>2</sub> = −1.
+Q: [Estilo UNEB] O ponto médio entre (−2, 4) e (6, 0) é:
+A) (2, 4)
+B) (2, 2)
+C) (8, −4)
+D) (4, 4)
+E) (−4, 2)
+G: B | ((−2+6)/2, (4+0)/2).
+
+@A Trigonometria | 4 | PM Q51 (identidade fundamental); BM Q53 (cos 30° – anulada). Item 7 do edital
+@H Triângulo retângulo
+sen θ = cateto oposto / hipotenusa; cos θ = cateto adjacente / hipotenusa; tg θ = oposto / adjacente = sen θ / cos θ.
+T| Ângulo | 30° | 45° | 60°
+T| sen | 1/2 | √2/2 | √3/2
+T| cos | √3/2 | √2/2 | 1/2
+T| tg | √3/3 | 1 | √3
+- **Relação fundamental**: **sen<super>2</super> x + cos<super>2</super> x = 1** (para qualquer ângulo).
+- Ângulos complementares: sen x = cos(90° − x). Radianos: 180° = π rad.
+- Ciclo trigonométrico: sen positivo nos quadrantes I e II; cos positivo nos I e IV; tg positiva nos I e III. sen 90° = 1; cos 180° = −1.
+- Transformações: sen(a ± b) = sen a cos b ± sen b cos a; cos(a ± b) = cos a cos b ∓ sen a sen b; sen 2x = 2 sen x cos x; cos 2x = cos<super>2</super>x − sen<super>2</super>x.
+- **Triângulos quaisquer**: **Lei dos senos** a/sen A = b/sen B = c/sen C = 2R; **Lei dos cossenos** a<super>2</super> = b<super>2</super> + c<super>2</super> − 2bc·cos A. Área = (a·b·sen C)/2.
+Q: [UNEB 2025 – PM, Q51] Sabendo que sen 45° = cos 45° = √2/2, o valor de sen<super>2</super>(45°) + cos<super>2</super>(45°) é:
+A) √2
+B) √2/2
+C) √(1/2)
+D) 0
+E) 1
+G: E | Relação fundamental (1/2 + 1/2 = 1).
+Q: [Estilo UNEB] Sabendo que sen 30° = 1/2, o valor de cos 30° é:
+A) √2/2
+B) √3/2
+C) √3
+D) 2
+E) 1/2
+G: B | cos<super>2</super> 30° = 1 − 1/4 = 3/4.
+Q: [Estilo UNEB] Do alto de um prédio, um bombeiro avista uma viatura a 40 m da base sob ângulo de elevação (a partir da viatura) de 45°. A altura do prédio é:
+A) 40 m
+B) 20 m
+C) 20√3 m
+D) 40√2 m
+E) 80 m
+G: A | tg 45° = h/40 = 1.
+Q: [Estilo UNEB] Em radianos, 60° equivale a:
+A) π/6
+B) π/4
+C) 2π/3
+D) π/3
+E) π/2
+G: D | 180° = π → 60° = π/3.
+Q: [Estilo UNEB] Em um triângulo com lados b = 3, c = 5 e ângulo A = 60° entre eles, o lado a mede:
+A) √19
+B) 4
+C) 7
+D) √34
+E) 8
+G: A | a<super>2</super> = 9 + 25 − 2·3·5·(1/2) = 19.
+
+@A Estatística: médias, mediana, moda, dispersão e gráficos | 4 | PM Q47 e BM Q55 (média aritmética). Item 9 do edital
+- **Média aritmética**: soma / quantidade. **Ponderada**: Σ(valor × peso)/Σ pesos.
+- **Mediana**: valor central dos dados **ordenados** (n par: média dos dois centrais). **Moda**: valor mais frequente (pode haver mais de uma ou nenhuma).
+- **Dispersão**: amplitude (maior − menor); **variância** = média dos quadrados dos desvios em relação à média; **desvio padrão** = √variância. Coeficiente de variação = desvio/média.
+- Gráficos: **setores** (partes de um todo, %), **barras/colunas** (comparar categorias), **linhas** (evolução no tempo), **histograma** (distribuição de frequência de dados contínuos).
+- Frequência absoluta (quantas vezes) × relativa (%).
+Q: [UNEB 2025 – PM, Q47] A média dos valores 5, 10, 15 e 20 é:
+A) 12,5
+B) 20
+C) 17,5
+D) 10
+E) 15
+G: A | 50/4 = 12,5.
+Q: [UNEB 2025 – BM, Q55 – adaptada] A média aritmética de 10, 15, 20 e 25 é:
+A) 15
+B) 16,5
+C) 17,5
+D) 20
+E) 70
+G: C | 70/4 = 17,5.
+Q: [Estilo UNEB] As notas de um aluno foram 6 (peso 1), 8 (peso 2) e 9 (peso 3). A média ponderada é:
+A) 8,5
+B) 7,5
+C) 23
+D) 8,17
+E) 7,67
+G: D | (6 + 16 + 27)/6 = 49/6 ≈ 8,17.
+Q: [Estilo UNEB] A mediana de 7, 2, 9, 4, 5, 10 é:
+A) 7
+B) 6
+C) 5
+D) 6,5
+E) 9
+G: B | Ordenando: 2, 4, 5, 7, 9, 10 → (5 + 7)/2 = 6.
+Q: [Estilo UNEB] Os valores 4, 6 e 8 têm média 6. A variância populacional é:
+A) 4
+B) 8/3
+C) 2
+D) 6
+E) √(8/3)
+G: B | Desvios: −2, 0, 2 → quadrados 4, 0, 4 → 8/3.
+
+@A Lógica matemática (só no edital do CFOBM) | 3 | Anexo III, item 1: proposições, valores lógicos, operações, negação, sentenças abertas e quantificadores
+- **Proposição**: sentença declarativa que pode ser V ou F (não é: pergunta, ordem, exclamação, sentença aberta "x + 2 = 5").
+T| Conectivo | Símbolo | É verdadeira quando
+T| Conjunção "e" | p ∧ q | As duas são V
+T| Disjunção "ou" | p ∨ q | Pelo menos uma é V
+T| Disjunção exclusiva "ou… ou" | p ⊻ q | Exatamente uma é V
+T| Condicional "se… então" | p → q | Só é F quando p = V e q = F ("Vera Fischer é Falsa")
+T| Bicondicional "se e somente se" | p ↔ q | As duas têm o mesmo valor
+@H Negações (cai muito)
+T| Proposição | Negação
+T| p ∧ q | ~p ∨ ~q (De Morgan)
+T| p ∨ q | ~p ∧ ~q
+T| p → q | **p ∧ ~q** ("mantém a 1ª e nega a 2ª")
+T| Todo A é B | Algum A não é B
+T| Nenhum A é B | Algum A é B
+T| Algum A é B | Nenhum A é B
+- **Equivalências** do condicional: p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q.
+- **Tautologia**: sempre V; **contradição**: sempre F. Tabela-verdade com n proposições tem 2<super>n</super> linhas.
+Q: [Estilo UNEB] A negação de "Se o candidato zerar Inglês, então será eliminado" é:
+A) Se o candidato não zerar Inglês, não será eliminado.
+B) Se for eliminado, zerou Inglês.
+C) O candidato não zera Inglês e é eliminado.
+D) O candidato zera Inglês e não é eliminado.
+E) O candidato não zera Inglês ou é eliminado.
+G: D | ~(p → q) = p ∧ ~q.
+Q: [Estilo UNEB] A negação de "Todos os bombeiros sabem nadar" é:
+A) Nenhum bombeiro sabe nadar.
+B) Todos os bombeiros não sabem nadar.
+C) Algum bombeiro sabe nadar.
+D) Algum bombeiro não sabe nadar.
+E) Quem não sabe nadar não é bombeiro.
+G: D | Todo → algum… não.
+Q: [Estilo UNEB] Sendo p verdadeira e q falsa, é verdadeira:
+A) p ∧ q
+B) ~p
+C) p ∨ q
+D) p → q
+E) p ↔ q
+G: C | Basta uma verdadeira na disjunção.
+Q: [Estilo UNEB] "Se chove, a pista fica molhada" é equivalente a:
+A) Chove e a pista não fica molhada.
+B) Não chove e a pista fica molhada.
+C) Se a pista fica molhada, chove.
+D) Se não chove, a pista não fica molhada.
+E) Se a pista não fica molhada, não chove.
+G: E | Contrapositiva: ~q → ~p.
+Q: [Estilo UNEB] Quantas linhas tem a tabela-verdade de uma proposição com 4 proposições simples?
+A) 32
+B) 8
+C) 4
+D) 12
+E) 16
+G: E | 2<super>4</super> = 16.

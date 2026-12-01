@@ -1,0 +1,56 @@
+@D Referências, onde treinar e reta final | #14213d | Sites oficiais, bancos de questões, legislação atualizada e checklist do dia da prova
+
+@A Fontes oficiais do concurso (use sempre) | 0 | Tudo o que sair sobre o próximo edital aparece primeiro nesses endereços
+T| Fonte | Endereço | O que tem
+T| Site do concurso CFO 2024/2025 (UNEB) | www.cfopmbm2024.uneb.br | Edital, provas PM e BM 2025 com gabarito, resultados, convocações
+T| Site do concurso CFO 2022 (UNEB) | www.cfopmbm2022.uneb.br | Edital 2022, gabaritos definitivos 2022, recursos; documentos de 2019
+T| Diário Oficial do Estado da Bahia | www.dool.egba.ba.gov.br | Publicação oficial de editais e resultados
+T| Polícia Militar da Bahia | www.pm.ba.gov.br | Notícias institucionais e de concursos
+T| Corpo de Bombeiros Militar da Bahia | www.ba.gov.br/bombeiros | Notícias e editais do CFOBM
+T| Legislação estadual (LegislaBahia) | www.legislabahia.ba.gov.br | **Lei 7.990/2001 (Estatuto PMBA)**, **Constituição da Bahia**, **Lei 13.182/2014 (Igualdade Racial)**, Lei 13.201/2014 (organização da PMBA), Lei 14.572/2023 (organização do CBMBA)
+T| Legislação federal (Planalto) | www.planalto.gov.br/ccivil_03 | CF, CP, CPP, **CPM (Decreto-Lei 1.001/69)**, **CPPM (Decreto-Lei 1.002/69)**, LCP, ECA, Leis 7.716, 9.455, 10.741, 11.340, 11.343, 13.146, 13.709, 13.869
+T| Manual de Redação da Presidência da República | www.gov.br/planalto (buscar "Manual de Redação", 3ª edição, 2018) | Base das questões de redação oficial
+T| Fórum Brasileiro de Segurança Pública | forumseguranca.org.br | Anuário Brasileiro de Segurança Pública (repertório para redação)
+!> Leia a **lei seca** dos artigos citados no edital (ex.: CPM arts. 149-203 e 298-301; CPPM arts. 9-28, 243-253, 451-457; CPP arts. 283-310; Lei 7.990 arts. 1º-92). A UNEB copia o texto da lei nas alternativas.
+
+@A Onde encontrar mais questões | 0 | Filtre sempre por banca (UNEB e "CPS UNEB"), por cargo (PM-BA Oficial, CBM-BA Oficial) e por assunto
+T| Plataforma | Endereço | Como usar
+T| QConcursos | www.qconcursos.com | Filtro "Banca: UNEB" + "Órgão: PM-BA / CBM-BA"; tem as provas de 2019, 2022 e 2025 comentadas por usuários e professores
+T| TEC Concursos | www.tecconcursos.com.br | Cadernos por assunto; ótimo para Direito Penal Militar e CPPM
+T| PCI Concursos | www.pciconcursos.com.br | Download gratuito de provas e gabaritos (PM-BA, CBM-BA, UNEB vestibular)
+T| Aprova Concursos | www.aprovaconcursos.com.br | Prova "UNEB 2019 – PM-BA – Aspirante" e outras
+T| Gran Questões / Gran Cursos | questoes.grancursosonline.com.br · blog.grancursosonline.com.br | Questões e notícias do concurso PM-BA Oficial
+T| Estratégia Concursos | www.estrategiaconcursos.com.br/blog | Simulados, revisão de véspera e análise do edital PM/CBM-BA Oficial
+T| Provas do vestibular UNEB | portal.uneb.br (Processos Seletivos) | Ótimo para treinar o estilo da banca em Português, Humanas, Matemática e Naturais
+T| Provas de outros concursos militares | QConcursos/PCI: PM-BA Soldado (IBFC 2019), CBM-BA, PM-SE, PM-PE, PM-AL Oficial | Treino de Direito Penal Militar com casos práticos
+*> Estratégia recomendada: (1) refaça as **provas oficiais de 2025 (PM e BM)** cronometrando 5 horas; (2) faça todas as questões desta apostila; (3) resolva questões da **UNEB** de outros concursos e do vestibular; (4) complete com bancas parecidas em Direito (FCC, FGV, IBFC, AOCP) nos assuntos de Direito Penal Militar.
+
+@A Tabela de memorização final (os números que caem) | 0 | Revise na véspera
+T| Assunto | Número
+T| Prova objetiva | 80 questões · 1,25 ponto cada · mínimo 60 pontos (48 acertos) · zero em disciplina elimina
+T| Redação | 20 a 30 linhas · 0 a 100 · mínimo 50 · barema 25/30/25/20
+T| Corte 2ª etapa | 1,5 candidato/vaga (PM) · 2,0 candidatos/vaga (BM)
+T| Idade e altura | 18 a 30 anos · 1,60 m (H) / 1,55 m (M) · CNH B
+T| Desertor / ausente | Deserção: mais de 8 dias · ausente (Estatuto): mais de 24 h
+T| IPM | 20 dias (preso) · 40 dias (solto) + 20
+T| Inquérito policial | 10 dias (preso) · 30 dias (solto)
+T| Audiência de custódia | até 24 h · nota de culpa em 24 h
+T| Busca domiciliar com mandado | durante o dia (abuso de autoridade: após 21 h ou antes de 5 h)
+T| Detenção disciplinar (Estatuto PMBA) | até 30 dias · registro cancelado: advertência 2 anos, detenção 4 anos
+T| Prescrição disciplinar | 5 anos (demissão) · 3 anos (detenção) · 180 dias (demais)
+T| Estágio probatório / estabilidade | 36 meses · 3 anos
+T| ECA | criança até 12 incompletos · internação máx. 3 anos · provisória 45 dias · liberação aos 21
+T| Estado de defesa | 30 dias + 30 (uma vez)
+T| Militar candidato | menos de 10 anos: afasta-se · mais de 10: agregado → inatividade na diplomação
+T| Pessoa idosa | 60 anos · prioridade especial acima de 80
+T| Feminicídio (art. 121-A) | 20 a 40 anos
+T| Concurso público (CF) | validade até 2 anos, prorrogável uma vez
+
+@A Checklist do dia da prova | 0 | O que levar e como administrar as 5 horas
+- **Levar**: documento oficial com foto (o mesmo da inscrição), **cartão de identificação NÃO assinado**, caneta esferográfica de **tubo transparente**, tinta azul ou preta. **Não levar** relógio, celular ou eletrônicos (se levar, desligar e lacrar conforme as instruções).
+- Chegar **1 hora antes da abertura dos portões** (em 2025: abertura 07h20, fechamento 07h50).
+- **Gestão do tempo sugerida (300 min)**: Português 45 min → Direito 45 min → Humanas 40 min → Matemática 25 min → Inglês 10 min → Informática 10 min → **Redação 80 min** (rascunho + passar a limpo) → **marcar o gabarito 20 min** → revisão 25 min.
+- Comece pela matéria em que você é mais forte; **não deixe nenhuma disciplina em branco** (zero elimina): chute com estratégia se necessário (não há penalidade por erro).
+- Na redação: escolha o tema em que você tem **mais repertório**; conte as linhas; não assine; não use título se estiver em dúvida.
+- Só é permitido sair após **4h30** de prova; o caderno só pode ser levado após **5 horas**.
+$> "A disciplina é a ponte entre metas e realizações." Estude todos os dias, faça as questões, treine a redação toda semana e mantenha o treino físico (barra, corrida e natação). Bons estudos, futuro(a) Aspirante!

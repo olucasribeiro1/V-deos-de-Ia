@@ -1,0 +1,801 @@
+@D Língua Portuguesa | #0f6b5c | 20 questões (PM e BM) · 1º critério de desempate na PM · todas as questões giram em torno de um texto
+
+@A Leitura e interpretação de textos | 5 | 3 questões diretas em 2025 + todas as outras usam trechos do texto. Edital: textos verbais, mistos, não verbais e publicitários
+A UNEB escolhe **um texto central** (em 2025: crônicas — "Menino e celular à mesa", de Fernando Fabbrini, na PM; "Tempo da ansiedade", de Ana Helena Reis, no BM) e faz quase todas as 20 questões sobre ele. Por isso, **a primeira leitura do texto vale ouro**: leia com calma, marque o tema, a tese e o tom (humor, ironia, crítica).
+@H Compreender × interpretar
+- **Compreensão** = o que o texto diz (informação explícita). Comando típico: "de acordo com o texto", "segundo o autor".
+- **Interpretação** = o que se conclui do texto (inferência). Comando típico: "infere-se", "pode-se concluir", "o comportamento pode ser interpretado como".
+- A resposta certa **nunca extrapola** o texto (não generaliza: "todas as crianças", "sempre"), **não reduz** (pega só um detalhe) e **não contradiz**.
+@H Tipos e gêneros que aparecem
+T| Tipo textual | Marca principal | Exemplos de gênero
+T| Narrativo | Fatos em sequência, personagens, tempo, espaço, narrador | Crônica, conto, notícia
+T| Descritivo | Características, retrato estático | Retrato, parte de romances, anúncios
+T| Dissertativo-argumentativo | Tese + argumentos + conclusão | Artigo de opinião, editorial, redação do concurso
+T| Expositivo | Explica sem defender ponto de vista | Verbete, texto didático
+T| Injuntivo | Instruções, verbos no imperativo | Manual, receita, edital
+**Crônica**: texto curto, linguagem leve, parte de um fato do cotidiano para uma reflexão; muitas vezes com humor e ironia. Na crônica da PM 2025, o humor vinha de uma **solução fantasiosa e inusitada** (um avatar do videogame que sai da tela e repreende o menino).
+**Textos mistos e publicitários** combinam linguagem verbal e não verbal (imagem, cor, diagramação). Na propaganda predomina a **função apelativa/conativa** (convencer o leitor, verbos no imperativo, vocativo).
+@H Funções da linguagem (aparecem em textos publicitários)
+T| Função | Foco | Marca
+T| Referencial | Assunto/informação | 3ª pessoa, objetividade (notícia)
+T| Emotiva/expressiva | Emissor | 1ª pessoa, emoção, interjeições
+T| Conativa/apelativa | Receptor | Imperativo, vocativo (propaganda)
+T| Fática | Canal | "Alô?", "Entendeu?", testar o contato
+T| Metalinguística | Código | A língua explicando a língua (dicionário)
+T| Poética | Mensagem | Ritmo, rima, figuras de linguagem
+!> Desconfie de alternativas com palavras absolutas (**sempre, nunca, apenas, exclusivamente, totalmente**). Em 2025, várias alternativas erradas de interpretação diziam que o texto fazia "crítica explícita" quando a crítica era implícita, via humor.
+Q: [UNEB 2025 – PM, Q13] O humor do texto "Menino e celular à mesa" está sustentado, principalmente, na:
+A) Solução fantasiosa e inusitada para resolver uma situação cotidiana problemática.
+B) Utilização de termos exagerados para descrever ações triviais de uma criança.
+C) Personificação do Avatar como um ser que atua como mediador familiar.
+D) Comparação entre os valores antigos e modernos na criação de crianças.
+E) Crítica explícita à falta de educação das crianças na atualidade.
+G: A | O riso nasce da quebra de expectativa: um personagem do jogo "sai" da tela e resolve o problema. A crítica existe, mas é implícita (E está errada pela palavra "explícita").
+Q: [UNEB 2025 – PM, Q08] No texto, o menino grita, esbarra nas pessoas, ignora a avó. O comportamento do menino pode ser interpretado como reflexo de:
+A) Uma criança comum que busca atenção excessiva devido à negligência parental.
+B) Um exemplo da influência de modelos de comportamento modernos sobre os mais velhos.
+C) Um reflexo natural de crianças expostas a jogos eletrônicos desde cedo.
+D) Uma ausência de limites na educação familiar, evidenciada pela dificuldade de imposição de autoridade por parte da avó.
+E) Uma personalidade criativa que não se adapta às normas sociais tradicionais.
+G: D | O próprio texto opõe "hiperatividade" (termo dos educadores modernos) a "falta de limites" (termo dos antigos) e mostra a avó sem autoridade. A, C e E extrapolam o texto.
+Q: [UNEB 2025 – PM, Q14] De acordo com o texto, a aparição do Avatar Prateado tem como objetivo principal:
+A) Despertar no garoto a importância de seguir as regras sociais por meio de um susto.
+B) Criticar os jogos virtuais como uma prática prejudicial às crianças.
+C) Divertir o garoto com elementos fantasiosos durante a refeição.
+D) Mostrar aos adultos presentes a necessidade de supervisão mais rígida.
+E) Ensinar à avó como lidar com crianças hiperativas e desobedientes.
+G: A | O avatar repreende o menino ("Respeite sua avó e coma direitinho!"), que, assustado, obedece. Não há crítica direta aos jogos (B).
+Q: [Estilo UNEB] Em uma campanha publicitária com a frase "Doe sangue. Salve vidas." e a imagem de uma gota vermelha em forma de coração, predomina a função da linguagem:
+A) referencial, pois informa dados objetivos sobre doação.
+B) conativa, pois busca convencer o interlocutor a agir.
+C) fática, pois testa o canal de comunicação.
+D) metalinguística, pois explica o próprio código.
+E) emotiva, pois expressa sentimentos do emissor.
+G: B | Imperativos ("Doe", "Salve") dirigidos ao leitor = função conativa ou apelativa, típica da propaganda. A imagem reforça a mensagem (texto misto).
+Q: [Estilo UNEB] Considerando que a crônica é um gênero que parte de fatos do cotidiano, assinale a alternativa que apresenta característica típica desse gênero:
+A) Linguagem técnica e impessoal, com vocabulário especializado.
+B) Estrutura rígida, com introdução, tese, argumentos e conclusão obrigatórios.
+C) Texto curto, linguagem próxima da oralidade e reflexão sobre situações do dia a dia, muitas vezes com humor ou lirismo.
+D) Narrativa longa, com muitos núcleos de personagens e conflitos paralelos.
+E) Ausência total de subjetividade do autor.
+G: C | A crônica é breve, coloquial e reflexiva. A descreve a redação oficial; B, a dissertação; D, o romance.
+
+@A Discurso direto, indireto e indireto livre | 4 | Caiu nas duas provas de 2025 (PM Q01 e BM Q10)
+T| Tipo | Como aparece | Exemplo
+T| Direto | Fala reproduzida fielmente; travessão ou aspas; verbo de elocução (disse, gritou, perguntou) | − Querido, prefere esta mesa ou aquela?
+T| Indireto | O narrador conta o que o personagem disse; oração subordinada com "que/se"; 3ª pessoa | A avó perguntou se ele preferia aquela mesa.
+T| Indireto livre | A fala/pensamento do personagem se mistura à voz do narrador, SEM verbo de elocução e SEM travessão | Olhou o celular três vezes. Será que ninguém vai responder?
+@H Transposição do direto para o indireto
+T| Discurso direto | Discurso indireto
+T| Presente: "Estou cansado" | Pretérito imperfeito: disse que estava cansado
+T| Pretérito perfeito: "Fiz a prova" | Mais-que-perfeito: disse que tinha feito (fizera) a prova
+T| Futuro do presente: "Irei" | Futuro do pretérito: disse que iria
+T| Imperativo: "Coma!" | Subjuntivo: mandou que comesse
+T| 1ª e 2ª pessoas (eu, tu, você) | 3ª pessoa (ele)
+T| Este, isto, aqui, hoje, amanhã | Aquele, aquilo, ali/lá, naquele dia, no dia seguinte
+!> Em 2025 (PM), a alternativa correta dizia que, fora a fala do avatar, o texto usa **discurso indireto, com o narrador apresentando ações e falas com intermediação interpretativa**. A alternativa que dizia que o indireto livre "usa aspas para delimitar falas" estava errada: o indireto livre justamente **não** usa marcas.
+Q: [UNEB 2025 – PM, Q01] No trecho "− Menino cheio de frescuras! Respeite sua avó e coma direitinho!", verifica-se o discurso direto. Já no restante do texto, é possível identificar, principalmente, o emprego de:
+A) Discurso indireto, com predomínio de marcadores explícitos para as falas dos personagens.
+B) Discurso direto, que predomina em todo o texto, marcando a intervenção dos personagens.
+C) Discurso direto, ao fundir a fala dos personagens com a perspectiva do narrador e do interlocutor.
+D) Discurso indireto livre, que utiliza aspas e outros elementos para delimitar as falas.
+E) Discurso indireto, quando o narrador apresenta as ações e falas dos personagens com intermediários interpretativos.
+G: E | O narrador relata (indireto). D erra porque indireto livre não usa aspas; C descreve o indireto livre, mas o chama de direto.
+Q: [Estilo UNEB] Assinale a transposição correta de "Amanhã eu vou ao quartel", disse o soldado.
+A) O soldado disse que no dia seguinte iria ao quartel.
+B) O soldado disse que no dia seguinte vai ao quartel.
+C) O soldado disse que eu iria ao quartel no dia seguinte.
+D) O soldado disse que amanhã iria ao quartel hoje.
+E) O soldado disse que amanhã ele vai ao quartel.
+G: A | "Amanhã" → "no dia seguinte"; "vou" (presente com valor de futuro) → "iria" (futuro do pretérito); "eu" → ele.
+Q: [Estilo UNEB] "O comandante entrou na sala. Que bagunça era aquela? Ninguém respeitava mais nada?" Os períodos interrogativos configuram:
+A) discurso indireto, introduzido por verbo de elocução.
+B) discurso direto, marcado por travessão.
+C) função fática da linguagem.
+D) linguagem não verbal.
+E) discurso indireto livre, pois o pensamento do personagem aparece na voz do narrador, sem marcas.
+G: E | Não há travessão, aspas nem verbo "dizer/pensar": é o pensamento do comandante fundido à narração.
+Q: [Estilo UNEB] Na passagem do discurso direto "Saiam daqui!", ordenou o sargento, para o indireto, obtém-se:
+A) O sargento ordenou: saíssem daqui.
+B) O sargento ordenou que saíssem dali.
+C) O sargento ordenou que tinham saído daqui.
+D) O sargento ordenou que saiam daqui.
+E) O sargento ordenou que sairão dali.
+G: B | Imperativo → pretérito imperfeito do subjuntivo ("saíssem"); "daqui" → "dali".
+Q: [Estilo UNEB] É característica do discurso direto:
+A) A ausência de qualquer marca gráfica.
+B) A reprodução literal da fala, geralmente com travessão ou aspas e verbo de elocução.
+C) A obrigatoriedade da 3ª pessoa do singular.
+D) O uso de orações subordinadas substantivas.
+E) A conversão dos tempos verbais para o passado.
+G: B | As demais descrevem o indireto (D, E) ou o indireto livre (A).
+
+@A Classes de palavras: substantivo, adjetivo, verbo e suas flexões | 5 | PM Q10 e BM Q12 (flexão), BM Q01 (transitividade). Edital item 2: "Nomes e verbo. Flexões nominais e verbais"
+**Nomes** = substantivo, adjetivo, numeral e pronome. **Flexões nominais**: gênero (masculino/feminino), número (singular/plural) e grau (aumentativo/diminutivo; comparativo/superlativo). **Flexões verbais**: número, pessoa, tempo, modo, voz (e aspecto, como noção semântica).
+@H Modos e tempos verbais
+T| Modo | Uso | Tempos
+T| Indicativo | Fato certo | Presente, pretérito perfeito (cantei), imperfeito (cantava), mais-que-perfeito (cantara/tinha cantado), futuro do presente (cantarei), futuro do pretérito (cantaria)
+T| Subjuntivo | Dúvida, hipótese, desejo | Presente (que eu cante), pretérito imperfeito (se eu cantasse), futuro (quando eu cantar)
+T| Imperativo | Ordem, pedido, conselho | Afirmativo (canta tu, cante você), negativo (não cantes)
+**Formas nominais**: infinitivo (cantar), gerúndio (cantando – ação em curso, contínua) e particípio (cantado – ação concluída).
+**Aspecto**: o pretérito perfeito indica ação **pontual e concluída** ("A situação **mudou** quando o inesperado **aconteceu**"); o imperfeito indica ação **habitual ou durativa** no passado ("Ele **gritava**, **esbarrava**…"); o gerúndio indica ação **em andamento** ("materializando-se").
+@H Imperativo — como se forma (cai muito)
+- **Afirmativo**: tu e vós vêm do presente do indicativo sem o "s" (canta, cantai); as demais pessoas vêm do presente do subjuntivo (cante você, cantemos, cantem).
+- **Negativo**: todas as pessoas vêm do presente do subjuntivo (não cantes, não cante, não cantemos).
+- Em "Respeite sua avó e coma direitinho!" os verbos estão no **imperativo afirmativo** (3ª pessoa, "você"), e não no presente do indicativo.
+@H Vozes verbais
+T| Voz | Estrutura | Exemplo
+T| Ativa | Sujeito pratica | O soldado prendeu o suspeito.
+T| Passiva analítica | Ser + particípio + agente | O suspeito foi preso pelo soldado.
+T| Passiva sintética | VTD + se (partícula apassivadora) | Prenderam-se os suspeitos. / Vendem-se casas. (verbo concorda!)
+T| Reflexiva | Sujeito pratica e sofre | O cabo se feriu.
+@H Transitividade verbal
+- **Intransitivo (VI)**: sentido completo (o menino **correu**).
+- **Transitivo direto (VTD)**: complemento sem preposição — objeto direto (**sentiu** uma pontada; **atraiu** atenções).
+- **Transitivo indireto (VTI)**: complemento com preposição obrigatória — objeto indireto (**obedeceu** ao superior).
+- **Bitransitivo (VTDI)**: os dois (**pagou** a conta ao garçom).
+- **Verbo de ligação (VL)**: liga o sujeito ao predicativo (ser, estar, parecer, permanecer, ficar, continuar, andar).
+!> A transitividade depende do **contexto**: "O menino **comeu**" (VI) × "O menino comeu **a batata**" (VTD). E em 2025 a banca cobrou "atrair" como VTD em "atraiu atenções imediatas".
+Q: [UNEB 2025 – PM, Q10] No trecho "A situação mudou quando o inesperado aconteceu: um Avatar Prateado emergiu do jogo, materializando-se ao lado do menino. Com voz firme, repreendeu-o: − Respeite sua avó e coma direitinho!", assinale a afirmativa correta sobre a flexão verbal:
+A) Mudou e aconteceu − flexão no pretérito perfeito, indicando ações pontuais e concluídas no passado.
+B) Mudou e respeite − flexão no pretérito perfeito e no presente do indicativo.
+C) Repreendeu-o e coma − flexão no pretérito perfeito e no presente do subjuntivo, indicando ação que depende de cumprimento.
+D) Repreendeu-o e respeite − flexão no pretérito perfeito e no presente do indicativo.
+E) Emergiu e materializando-se − flexão no pretérito perfeito e no gerúndio, indicando uma ação pontual e uma ação contínua.
+G: A | "Respeite" e "coma" estão no imperativo, não no indicativo (B, D) nem no subjuntivo com esse sentido (C). E foi considerada incorreta pela banca porque o gerúndio é forma nominal, não "flexão".
+Q: [UNEB 2025 – BM, Q01] Em "Sentiu uma pontada na têmpora, prenúncio de enxaqueca", a forma verbal "sentiu" é:
+A) intransitiva.
+B) de ligação.
+C) transitiva indireta.
+D) transitiva direta e indireta.
+E) transitiva direta, tendo "uma pontada" como objeto direto.
+G: E | Quem sente, sente algo: complemento sem preposição. "Prenúncio de enxaqueca" é aposto de "pontada".
+Q: [Estilo UNEB] Em "Vendem-se fardas usadas", o pronome "se" e a concordância verbal indicam:
+A) partícula apassivadora; o sujeito é "fardas usadas", por isso o verbo fica no plural.
+B) índice de indeterminação do sujeito; verbo no plural por erro.
+C) parte integrante do verbo; sujeito inexistente.
+D) conjunção condicional.
+E) pronome reflexivo; o sujeito é oculto.
+G: A | Voz passiva sintética: "Fardas usadas são vendidas". VTD + se = apassivadora; o verbo concorda com o sujeito paciente.
+Q: [Estilo UNEB] Assinale a frase cujo verbo está no imperativo negativo corretamente flexionado (tratamento "você"):
+A) Não sais do posto sem ordem.
+B) Não saia do posto sem ordem.
+C) Não sai do posto sem ordem.
+D) Não saiu do posto sem ordem.
+E) Não saias do posto sem ordem, você.
+G: B | Imperativo negativo = presente do subjuntivo: (que você) saia → não saia.
+Q: [Estilo UNEB] Em "O policial parecia cansado após o plantão", o verbo destacado é:
+A) intransitivo, com adjunto adverbial "cansado".
+B) transitivo direto, com objeto "cansado".
+C) auxiliar de voz passiva.
+D) transitivo indireto.
+E) de ligação, e "cansado" é predicativo do sujeito.
+G: E | "Parecer" liga o sujeito a uma qualidade (estado) dele: predicativo do sujeito.
+
+@A Advérbios e suas circunstâncias | 5 | PM Q07 e BM Q14 — sempre com classificação aplicada ao texto
+**Advérbio** é a palavra invariável que modifica o verbo, o adjetivo ou outro advérbio, indicando uma circunstância. **Locução adverbial**: duas ou mais palavras com valor de advérbio (às pressas, de repente, sem dúvida).
+T| Circunstância | Exemplos
+T| Tempo | finalmente, hoje, ontem, já, sempre, nunca, logo, enquanto isso
+T| Lugar | aqui, ali, lá, longe, perto, dentro, abaixo
+T| Modo | bem, mal, assim, depressa e a maioria dos terminados em "-mente" (tranquilamente)
+T| Intensidade | muito, pouco, bastante, tão, quase, demais
+T| Afirmação | sim, certamente, realmente, sem dúvida
+T| Negação | não, nunca, jamais, tampouco
+T| Dúvida | talvez, provavelmente, acaso, possivelmente
+T| Meio/instrumento | de carro, a pé, com a faca (locuções)
+@H Pegadinhas clássicas
+- "Ansiosa, a avó tentou acalmá-lo" – "ansiosa" **não é advérbio**: é **adjetivo** (varia: ansioso/ansiosa) com função de predicativo do sujeito.
+- "mas" não é advérbio; é **conjunção adversativa**.
+- "Finalmente" pode indicar **tempo** (marcando o fim de uma sequência de ações) – foi o gabarito da PM 2025.
+- "Sem dúvida alguma" é locução adverbial de **afirmação** (BM 2025).
+- "Meio" é advérbio (invariável) em "Ela estava meio cansada"; é numeral/adjetivo em "meia garrafa".
+Q: [UNEB 2025 – PM, Q07] Assinale a alternativa que identifica corretamente o uso de advérbios e suas circunstâncias:
+A) "Ansiosa, a avó tentou acalmá-lo" contém um advérbio que expressa intensidade.
+B) "A avó tentou alimentá-lo, mas ele rejeitou" utiliza um advérbio que indica circunstância de negação.
+C) "Finalmente, sentou-se, pegou o celular e iniciou uma ruidosa batalha virtual" contém um advérbio que exprime circunstância de tempo, marcando a conclusão de uma sequência de ações.
+D) "Sem responder, ele testava a estabilidade das mesas com empurrões" apresenta dois advérbios que indicam negação e dúvida.
+E) "Enquanto almoçava tranquilamente meu arroz-com-feijão" apresenta dois advérbios que indicam, respectivamente, tempo e intensidade.
+G: C | A: "ansiosa" é adjetivo. B: "mas" é conjunção. E: "enquanto" é conjunção temporal e "tranquilamente" é de modo, não de intensidade.
+Q: [Estilo UNEB] Em "Talvez o comandante chegue cedo amanhã", os advérbios exprimem, respectivamente:
+A) negação, tempo e lugar.
+B) dúvida, tempo e tempo.
+C) dúvida, modo e tempo.
+D) dúvida, intensidade e tempo.
+E) afirmação, modo e lugar.
+G: B | Talvez = dúvida; cedo = tempo; amanhã = tempo.
+Q: [Estilo UNEB] Assinale a frase em que a palavra destacada é ADVÉRBIO:
+A) Ele comprou **meia** dúzia de ovos.
+B) A tropa estava **meio** desanimada.
+C) Era um policial **calmo**.
+D) **Muitos** soldados faltaram.
+E) Comeu **bastantes** frutas.
+G: B | "Meio" modifica o adjetivo "desanimada" (intensidade) e é invariável. Em D e E as palavras flexionam: são pronomes/adjetivos.
+Q: [Estilo UNEB] Em "A guarnição agiu rapidamente e com cautela", as expressões destacadas indicam circunstância de:
+A) modo.
+B) tempo.
+C) lugar.
+D) causa.
+E) intensidade.
+G: A | "Rapidamente" e "com cautela" (locução) respondem "como agiu?".
+Q: [Estilo UNEB] "Jamais abandonaria o posto." O advérbio "jamais" exprime:
+A) tempo e afirmação.
+B) negação.
+C) lugar.
+D) dúvida.
+E) intensidade.
+G: B | Jamais, nunca, não, tampouco = negação (jamais e nunca também têm noção de tempo, mas a classificação cobrada é negação).
+
+@A Preposições e conjunções (palavras de relação) | 5 | PM Q06 e Q12; BM Q03 e Q07. Edital item 4
+**Preposição** liga palavras (relação intervocabular): a, ante, até, após, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre, trás. **Conjunção** liga orações ou termos (relação interoracional).
+@H Conjunções coordenativas (orações independentes)
+T| Tipo | Ideia | Exemplos
+T| Aditiva | Soma | e, nem, não só… mas também
+T| Adversativa | Oposição/contraste | mas, porém, contudo, todavia, entretanto, no entanto
+T| Alternativa | Alternância | ou… ou, ora… ora, quer… quer
+T| Conclusiva | Conclusão | logo, portanto, por isso, pois (depois do verbo)
+T| Explicativa | Justificativa | porque, que, pois (antes do verbo)
+@H Conjunções subordinativas adverbiais
+T| Tipo | Exemplos
+T| Causal | porque, como (no início), visto que, já que, uma vez que
+T| Concessiva | embora, ainda que, mesmo que, conquanto, apesar de que
+T| Condicional | se, caso, desde que, contanto que
+T| Temporal | quando, enquanto, logo que, assim que, mal
+T| Final | para que, a fim de que
+T| Consecutiva | (tão/tanto)… que, de modo que
+T| Comparativa | como, (mais)… (do) que, tal qual
+T| Conformativa | conforme, segundo, consoante, como
+T| Proporcional | à medida que, à proporção que, quanto mais… mais
+**Subordinativas integrantes**: "que" e "se" introduzindo oração substantiva ("Demonstrava **o que**…", "Acho **que** não foi boa ideia", "Perguntou **se** ele vinha").
+!> Em "A avó suspirou aliviada, **enquanto** os presentes aplaudiam" a conjunção é **subordinativa temporal** (simultaneidade), não coordenativa adversativa. E "com" em "com empurrões" é **preposição**, não conjunção. A UNEB troca o nome da classe para pegar o candidato.
+Q: [UNEB 2025 – PM, Q12] Com base no trecho "A avó tentou alimentá-lo, mas ele rejeitou", analise a alternativa correta:
+A) O uso da conjunção "mas" caracteriza uma oração coordenada adversativa, pois estabelece uma relação de contraste entre as ações descritas.
+B) A conjunção "mas" estabelece uma relação de causa entre as orações.
+C) "Mas ele rejeitou" é oração subordinada concessiva.
+D) As orações são subordinadas, pois uma depende sintaticamente da outra.
+E) "Mas" é advérbio de negação.
+G: A | "Mas" = coordenativa adversativa. As orações são independentes sintaticamente.
+Q: [Estilo UNEB] Em "Embora estivesse cansado, o sargento concluiu o relatório", a oração destacada expressa:
+A) condição.
+B) concessão.
+C) consequência.
+D) causa.
+E) finalidade.
+G: B | "Embora" = concessiva: fato contrário que não impede a ação principal.
+Q: [Estilo UNEB] Assinale a alternativa em que "pois" tem valor CONCLUSIVO:
+A) Volte cedo, pois amanhã há serviço.
+B) Corra, pois o portão vai fechar.
+C) Ele estudou muito; foi, pois, aprovado.
+D) Pois bem, comecemos.
+E) Não saia, pois está chovendo.
+G: C | "Pois" deslocado, depois do verbo e entre vírgulas = conclusivo (= portanto). Nas demais é explicativo.
+Q: [Estilo UNEB] "Os policiais chegaram tão rápido que o assaltante não fugiu." A oração destacada é:
+A) proporcional.
+B) causal.
+C) consecutiva.
+D) conformativa.
+E) comparativa.
+G: C | Estrutura "tão… que" = consequência.
+Q: [Estilo UNEB] Em "À medida que a noite avançava, o patrulhamento se intensificava", a locução conjuntiva indica:
+A) concessão.
+B) proporção.
+C) finalidade.
+D) condição.
+E) tempo pontual.
+G: B | "À medida que" e "à proporção que" são proporcionais. Cuidado: "na medida em que" é causal.
+
+@A Termos da oração: essenciais, integrantes e acessórios | 4 | PM Q09 (predicativo); BM Q03 (função do "que"). Edital item 5
+@H Termos essenciais
+- **Sujeito**: simples, composto, oculto (desinencial), indeterminado (verbo na 3ª pessoa do plural sem referente, ou VI/VTI/VL + se) e **oração sem sujeito** (verbos impessoais: haver = existir, fazer/haver tempo decorrido, fenômenos da natureza).
+- **Predicado**: verbal (núcleo é verbo significativo), nominal (núcleo é o predicativo, com verbo de ligação) e verbo-nominal (verbo significativo + predicativo: "A avó suspirou **aliviada**").
+@H Termos integrantes
+- **Objeto direto** (sem preposição) e **objeto indireto** (com preposição exigida pelo verbo).
+- **Complemento nominal**: completa nome (substantivo abstrato, adjetivo, advérbio), sempre com preposição: "respeito **à hierarquia**", "favorável **ao réu**".
+- **Agente da passiva**: "foi preso **pelo soldado**".
+@H Termos acessórios
+- **Adjunto adnominal**: acompanha substantivo (artigo, adjetivo, pronome, numeral, locução adjetiva): "atenções **imediatas**".
+- **Adjunto adverbial**: circunstância ligada ao verbo.
+- **Aposto**: explica um termo ("uma pontada na têmpora, **prenúncio de enxaqueca**").
+- **Vocativo**: chamamento, isolado por vírgula ("**Querido**, prefere esta mesa?"). Não pertence nem ao sujeito nem ao predicado.
+!> **Predicativo × adjunto adnominal**: o predicativo atribui uma característica por meio de verbo e pode ser deslocado ("**Assustado**, o garoto desligou o celular" = o garoto, que estava assustado…). O adjunto adnominal fica colado ao substantivo ("atenções **imediatas**"). Na PM 2025, a única alternativa em que o termo NÃO era predicativo era "atenções **imediatas**".
+!> **Complemento nominal × adjunto adnominal** (ambos com preposição): se o termo é **paciente/alvo** da ideia do nome → complemento nominal ("a defesa **da pátria**" – a pátria é defendida). Se é **agente/possuidor** → adjunto adnominal ("a defesa **do advogado**" – o advogado defende).
+Q: [UNEB 2025 – PM, Q09] Assinale a alternativa cuja palavra destacada NÃO está exercendo a função de predicativo.
+A) **Ansiosa**, a avó tentou acalmá-lo.
+B) O pequeno atraiu atenções **imediatas** graças à sua desenvoltura social.
+C) A avó suspirou **aliviada**, enquanto os presentes aplaudiam o improvável herói.
+D) **Assustado**, o garoto desligou o celular, pegou o garfo e começou a comer.
+E) Enquanto almoçava **tranquilamente** meu arroz-com-feijão, a paz foi interrompida.
+G: B | "Imediatas" é adjunto adnominal de "atenções". Observação: E também não é predicativo ("tranquilamente" é adjunto adverbial); a banca manteve B como gabarito oficial.
+Q: [UNEB 2025 – BM, Q03 – adaptada] No trecho "Acho QUE não foi uma boa ideia disparar os convites por WhatsApp", a palavra em destaque é:
+A) pronome relativo, retomando "ideia".
+B) conjunção coordenativa explicativa.
+C) advérbio de intensidade.
+D) conjunção integrante, introduzindo oração subordinada substantiva objetiva direta.
+E) preposição acidental.
+G: D | Acho (o quê?) → "que não foi uma boa ideia…": oração que completa o verbo "achar" sem preposição = objetiva direta.
+Q: [Estilo UNEB] Em "Houve muitas ocorrências no Carnaval", o sujeito é:
+A) indeterminado.
+B) oculto.
+C) composto.
+D) inexistente (oração sem sujeito), e o verbo não vai ao plural.
+E) "muitas ocorrências".
+G: D | Haver = existir é impessoal: "Houve ocorrências" (nunca "houveram"). "Muitas ocorrências" é objeto direto.
+Q: [Estilo UNEB] Em "O respeito à hierarquia é dever do militar", o termo "à hierarquia" é:
+A) agente da passiva.
+B) complemento nominal.
+C) objeto indireto.
+D) adjunto adverbial.
+E) adjunto adnominal.
+G: B | Completa o substantivo abstrato "respeito"; a hierarquia é respeitada (sentido passivo).
+Q: [Estilo UNEB] Em "Soldado, apresente-se ao comandante!", o termo "Soldado" é:
+A) vocativo.
+B) objeto direto.
+C) predicativo.
+D) sujeito simples.
+E) aposto.
+G: A | Termo de chamamento, isolado por vírgula. O sujeito de "apresente-se" é "você" (oculto).
+
+@A Período composto: coordenação e subordinação | 5 | PM Q12 e Q16; BM Q07 e Q16. Caiu 2 vezes em cada prova
+**Período simples** = 1 oração (1 verbo ou locução). **Período composto** = 2 ou mais orações. Por **coordenação**: orações sintaticamente independentes (assindéticas, só com vírgula, ou sindéticas, com conjunção). Por **subordinação**: uma oração exerce função sintática na outra (principal).
+@H Orações subordinadas substantivas (função de substantivo; conectivo: que/se integrante)
+T| Tipo | Função | Exemplo
+T| Subjetiva | Sujeito | É necessário **que todos cheguem cedo**.
+T| Objetiva direta | Objeto direto | Acredito **que poucas pessoas não usem o celular**.
+T| Objetiva indireta | Objeto indireto | Lembrou-se **de que havia serviço**.
+T| Completiva nominal | Complemento nominal | Tinha certeza **de que venceria**.
+T| Predicativa | Predicativo | O problema é **que ninguém respondeu**.
+T| Apositiva | Aposto | Só queria uma coisa: **que o respeitassem**.
+@H Orações subordinadas adjetivas (pronome relativo: que, o qual, quem, cujo, onde)
+- **Restritiva** (sem vírgula): limita o sentido. "Os soldados **que treinaram** passaram no TAF" (só alguns).
+- **Explicativa** (entre vírgulas): generaliza. "Os soldados, **que treinaram**, passaram" (todos treinaram).
+@H Orações subordinadas adverbiais
+Mesmos tipos das conjunções subordinativas (causal, concessiva, condicional, temporal, final, consecutiva, comparativa, conformativa, proporcional). Podem ser **reduzidas** (verbo no infinitivo, gerúndio ou particípio, sem conjunção): "**Ao chegar**, prestou continência" (temporal reduzida de infinitivo).
+*> PM 2025, Q16: a alternativa correta dizia que "Ele gritava, esbarrava nas pessoas, mexia em tudo…" é formado por **orações coordenadas assindéticas** (independentes, ligadas por vírgulas). As erradas trocavam: chamavam de coordenação o que tinha "relação de dependência" e diziam que "a oração principal indica a circunstância" (é o contrário: a subordinada adverbial indica a circunstância).
+Q: [UNEB 2025 – PM, Q16] Analise o trecho "Enquanto almoçava tranquilamente meu arroz-com-feijão no restaurante, a paz foi interrompida. (…) Ele gritava, esbarrava nas pessoas, mexia em tudo, quase derrubando as panelas." Assinale a afirmação correta:
+A) "O pequeno atraiu atenções imediatas graças à sua desenvoltura social" é um período composto por coordenação, pois há uma relação de dependência entre as orações.
+B) "A avó tentou acalmá-lo" é uma oração coordenada sindética, pois está ligada pela conjunção "e".
+C) A oração "Enquanto almoçava…" é subordinada adverbial, pois a oração principal indica a circunstância da ação expressa pela subordinada.
+D) "Ele gritava, esbarrava nas pessoas, mexia em tudo…" é composta por orações coordenadas, pois as ações expressas são independentes, ligadas por vírgulas.
+E) "O pequeno atraiu atenções…" possui uma oração subordinada substantiva objetiva direta.
+G: D | A frase de A e E é período simples (um só verbo). C inverte: quem indica a circunstância é a subordinada.
+Q: [UNEB 2025 – BM, Q07 – adaptada] Em "Acredito que pouquíssimas pessoas no Brasil não façam uso de um desses recursos", a oração "que pouquíssimas pessoas… não façam uso de um desses recursos" classifica-se como:
+A) subordinada adjetiva restritiva.
+B) subordinada substantiva objetiva direta.
+C) subordinada adverbial causal.
+D) coordenada sindética explicativa.
+E) subordinada substantiva subjetiva.
+G: B | Acredito (em quê? / o quê?) – "acreditar que" funciona como VTD: a oração é o objeto direto.
+Q: [Estilo UNEB] "Os candidatos que zeraram Inglês foram eliminados." Se a oração adjetiva for colocada entre vírgulas, o sentido:
+A) passa a indicar que todos os candidatos zeraram Inglês e foram eliminados.
+B) torna a frase agramatical.
+C) passa a indicar causa.
+D) não se altera.
+E) passa a indicar condição.
+G: A | Com vírgulas, a adjetiva passa de restritiva (só alguns) para explicativa (todos).
+Q: [Estilo UNEB] Em "É importante que o candidato leia o edital", a oração destacada é:
+A) subjetiva.
+B) adverbial final.
+C) objetiva direta.
+D) completiva nominal.
+E) predicativa.
+G: A | O que é importante? "Que o candidato leia o edital" = sujeito do verbo "ser". Estrutura "é + adjetivo + que" → subjetiva.
+Q: [Estilo UNEB] "Chegou cedo, prestou continência e assumiu o serviço." O período é composto por:
+A) subordinação substantiva.
+B) coordenação, com orações assindéticas e uma sindética aditiva.
+C) coordenação, com todas as orações sindéticas adversativas.
+D) um período simples.
+E) subordinação, com três orações adverbiais.
+G: B | "Chegou cedo" e "prestou continência" ligam-se por vírgula (assindéticas); "e assumiu o serviço" é sindética aditiva.
+
+@A Concordância verbal e nominal | 4 | PM Q03. Edital item 6
+@H Concordância verbal — regras que mais caem
+- Sujeito posposto: o verbo concorda normalmente ("**Chegaram** os reforços").
+- Sujeito composto antes do verbo: plural. Depois do verbo: plural ou concorda com o mais próximo.
+- Núcleos ligados por "ou" com ideia de exclusão: singular ("Pedro ou João **será** o comandante").
+- "Um dos que": verbo no plural é o mais comum ("um dos soldados que **mais treinaram**").
+- **Haver** (existir/acontecer) e **fazer** (tempo) são impessoais: "**Houve** problemas", "**Faz** dez anos". O auxiliar também fica no singular: "**Deve haver** vagas".
+- "Existir", "ocorrer", "acontecer" **concordam**: "**Existem** vagas".
+- Voz passiva sintética: "**Alugam-se** viaturas". Índice de indeterminação (VTI + se): singular — "**Precisa-se** de soldados".
+- Porcentagem: concorda com o numeral ou com o termo posposto ("**30% das vagas são** reservadas").
+- Coletivo: singular ("A tropa **marchou**").
+@H Concordância nominal
+- Adjetivo posposto a dois substantivos: plural ou concorda com o mais próximo ("farda e boné **novos/novo**").
+- Adjetivo anteposto: concorda com o mais próximo ("**nova** farda e boné").
+- **"É proibido/necessário/bom"**: invariável sem artigo ("**É proibido** entrada"); varia com artigo ("**É proibida a** entrada").
+- **Anexo, obrigado, mesmo, próprio, incluso, quite**: concordam ("As fotos seguem **anexas**"; "Ela disse: **obrigada**"). **Em anexo** é invariável.
+- **Menos** e **alerta** (advérbio) são invariáveis; não existe "menas".
+- **Bastante**: adjetivo/pronome varia ("**bastantes** soldados"); advérbio não varia ("estão **bastante** cansados").
+Q: [UNEB 2025 – PM, Q03] Sobre o trecho "O pequeno atraiu atenções imediatas graças à sua desenvoltura social", assinale a alternativa correta sobre a concordância:
+A) Há erro de concordância verbal, pois o verbo "atraiu" deveria estar no plural para concordar com "atenções imediatas".
+B) O verbo está correto, mas "imediatas" deveria estar no singular.
+C) A concordância está incorreta, pois "atraiu" deveria concordar com "atenções".
+D) Há erro de concordância nominal, pois "imediatas" deveria concordar com "desenvoltura".
+E) A concordância verbal e nominal está correta, pois "atraiu" concorda com o sujeito "o pequeno" no singular, e "imediatas" concorda com "atenções", também no plural.
+G: E | Sujeito = "o pequeno" (singular); "atenções" é objeto direto. O adjetivo concorda com o substantivo que acompanha.
+Q: [Estilo UNEB] Assinale a frase correta quanto à concordância:
+A) Haviam muitos candidatos no portão.
+B) Devem haver vagas remanescentes.
+C) Faz dois anos que ele ingressou na corporação.
+D) Fazem dois anos que ele ingressou na corporação.
+E) Houveram reclamações sobre a prova.
+G: C | "Fazer" indicando tempo decorrido é impessoal (singular). "Haver" = existir também (A, B, E erradas).
+Q: [Estilo UNEB] Assinale a alternativa INCORRETA:
+A) Seguem anexas as certidões.
+B) É proibido entrada de pessoas estranhas.
+C) É proibida a entrada de pessoas estranhas.
+D) Havia menas pessoas no local.
+E) Elas mesmas assinaram o termo.
+G: D | "Menos" é invariável. A, B, C e E estão corretas.
+Q: [Estilo UNEB] Assinale a frase correta:
+A) Precisam-se de voluntários.
+B) Aluga-se salas comerciais.
+C) Precisa-se de voluntários.
+D) Vende-se viaturas apreendidas.
+E) Consertam-se de relógios.
+G: C | VTI + se = índice de indeterminação → singular. B e D: VTD + se = passiva → plural (alugam-se salas; vendem-se viaturas).
+Q: [Estilo UNEB] "A maioria dos candidatos _____ aprovada no TAF." Completa corretamente:
+A) foi / foram (ambas aceitas pela norma).
+B) apenas "foram", obrigatoriamente.
+C) "foram", e "aprovada" deve ir para o plural obrigatoriamente.
+D) nenhuma das formas é aceita.
+E) apenas "foi", obrigatoriamente.
+G: A | Com coletivo partitivo seguido de especificador no plural ("a maioria dos…"), o verbo pode ficar no singular ou no plural.
+
+@A Regência verbal e nominal | 4 | PM Q17 (regência de "atrair")
+**Regência** é a relação entre um termo regente (verbo ou nome) e seu complemento. Verbos que mais caem:
+T| Verbo | Regência correta | Atenção
+T| Assistir | VTI (a) = ver: assistir **ao** jogo. VTD = ajudar: assistir **o** doente | "Assistir o jogo" é coloquial
+T| Aspirar | VTI (a) = desejar: aspirar **ao** oficialato. VTD = respirar | —
+T| Visar | VTI (a) = objetivar: visa **ao** cargo. VTD = mirar/dar visto | —
+T| Obedecer / desobedecer | VTI (a): obedecer **ao** superior, **às** normas | Admite voz passiva
+T| Preferir | VTDI: preferir X **a** Y | Nunca "preferir mais… do que"
+T| Chegar / ir | Preposição **a**: chegou **ao** quartel | "Chegou no quartel" é coloquial
+T| Implicar | VTD = acarretar: implica **eliminação** | Sem preposição "em" na norma tradicional
+T| Esquecer / lembrar | VTD (sem pronome) ou VTI (com pronome: esquecer-se **de**) | "Esqueci de" é coloquial
+T| Atrair | VTD: atraiu **atenções** | Gabarito PM 2025
+T| Responder | VTI (a): responder **ao** e-mail | —
+T| Pagar / perdoar | Coisa = OD; pessoa = OI: pagou **a conta ao** garçom | —
+**Regência nominal**: acessível **a**, ansioso **por/para**, apto **a/para**, avesso **a**, compatível **com**, contrário **a**, favorável **a**, obediência **a**, preferível **a**, respeito **a/por**.
+Q: [UNEB 2025 – PM, Q17] Com base em "O pequeno atraiu atenções imediatas graças à sua desenvoltura social", analise o verbo "atrair":
+A) É intransitivo, sendo "atenções imediatas" um adjunto adverbial.
+B) Exige obrigatoriamente preposição, o que invalida "atenções imediatas" como objeto direto.
+C) Está mal empregado, pois deveria ser seguido de expressão iniciada por preposição.
+D) É transitivo direto, e sua regência exige um objeto direto, como ocorre na frase, em que "atenções imediatas" desempenha essa função.
+E) Admite dupla regência e, na frase, funciona como transitivo indireto.
+G: D | Quem atrai, atrai algo: VTD com objeto direto "atenções imediatas".
+Q: [Estilo UNEB] Assinale a frase de acordo com a norma-padrão:
+A) O candidato aspira o cargo de oficial.
+B) Assisti o desfile de 2 de Julho.
+C) Prefiro estudar Direito a estudar Matemática.
+D) Prefiro mais Português do que Inglês.
+E) Os soldados obedeceram o regulamento.
+G: C | Aspira AO cargo; assisti AO desfile; prefiro X A Y (sem "mais", sem "do que"); obedeceram AO regulamento.
+Q: [Estilo UNEB] "A desobediência _____ ordem legal implica _____ sanção." Completam corretamente:
+A) à – em
+B) a – na
+C) à – (sem preposição)
+D) da – em
+E) com a – a
+G: C | Desobediência A + A ordem = à (crase). "Implicar" no sentido de acarretar é VTD: implica sanção.
+Q: [Estilo UNEB] Assinale a alternativa em que a regência nominal está INCORRETA:
+A) Tinha respeito pelos superiores.
+B) Ele é apto para o serviço.
+C) O réu foi favorável ao acordo.
+D) Ficou ansioso de chegar logo.
+E) Mostrou-se compatível com a função.
+G: D | Ansioso POR ou PARA chegar.
+Q: [Estilo UNEB] "Os policiais chegaram _____ local às 8h e visaram _____ pacificação da área." Completam:
+A) no – a
+B) ao – à
+C) ao – a
+D) no – à
+E) em – a
+G: B | Chegar A + O local = ao; visar (objetivar) A + A pacificação = à.
+
+@A Crase | 5 | PM Q02. Assunto clássico de toda banca
+**Crase = preposição "a" + artigo "a(s)"** (ou + "aquele/aquela/aquilo", "a qual"). Teste: troque a palavra feminina por uma masculina; se aparecer "**ao**", há crase ("Fui **à** escola" → "Fui **ao** colégio").
+@H Crase obrigatória
+- Locuções adverbiais, prepositivas e conjuntivas femininas: **às** vezes, **à** noite, **às** pressas, **à** medida que, **à** custa de, **à** frente de.
+- Horas determinadas: "**às** 8h", "**à** 1h" (mas "desde as 8h", "após as 8h", "entre as 8h e as 9h").
+- Expressões "à moda de" (mesmo implícita): "bife **à** milanesa", "gol **à** Pelé".
+@H Crase proibida
+- Antes de palavra masculina ("a pé", "a cavalo"), verbo ("a partir de"), pronomes pessoais e de tratamento ("a ela", "a Vossa Excelência"), artigo indefinido ("a uma"), palavras repetidas ("cara a cara", "gota a gota"), "a" no singular antes de plural ("a pessoas"), "Casa" (lar) e "terra" (oposto a bordo) sem determinação.
+@H Crase facultativa
+- Antes de **pronome possessivo feminino singular**: "graças **à/a** sua desenvoltura".
+- Antes de **nome próprio feminino** de pessoa: "Entreguei **à/a** Maria".
+- Depois de **até**: "Foi **até à/até a** porta".
+!> PM 2025, Q02: a banca deu como correta a alternativa que dizia que a crase em "graças **à** sua desenvoltura" é **facultativa**, porque antes de possessivo o artigo é opcional. Alternativas erradas diziam que era "obrigatória" ou "proibida antes de possessivo".
+Q: [UNEB 2025 – PM, Q02] Com base no trecho "O pequeno atraiu atenções imediatas graças à sua desenvoltura social", analise o uso da crase:
+A) É inadequado, pois "graças" não exige complemento regido de preposição.
+B) É obrigatório, porque a preposição "a", exigida por "graças", encontra o artigo definido "a".
+C) É facultativo, uma vez que, antes de pronomes possessivos no singular, o uso do artigo definido pode variar conforme a preferência do emissor.
+D) É incorreto, pois não se aplica crase antes de pronomes possessivos.
+E) Não há possibilidade de crase, já que "desenvoltura" não aceita artigo.
+G: C | "Graças a" exige preposição; o artigo antes de possessivo é opcional → crase facultativa.
+Q: [Estilo UNEB] Assinale a frase com uso correto do acento grave:
+A) O policial começou à correr.
+B) Chegamos às 7h em ponto.
+C) Refiro-me à Vossa Senhoria.
+D) Fiquei frente à frente com o suspeito.
+E) Entregou o relatório à um superior.
+G: B | Hora determinada. A: verbo; C: pronome de tratamento; D: palavras repetidas; E: artigo indefinido.
+Q: [Estilo UNEB] Em qual alternativa a crase é FACULTATIVA?
+A) Fui à Bahia.
+B) Dirigiu-se à minha sala.
+C) Saiu às pressas.
+D) Voltou à noite.
+E) Obedeceu às normas.
+G: B | Antes de possessivo feminino singular. A: "Bahia" admite artigo (vou à/volto da Bahia) → obrigatória; C e D: locuções; E: obedecer a + as.
+Q: [Estilo UNEB] Assinale a alternativa INCORRETA:
+A) Ele foi a pé até o batalhão.
+B) Assistiu à cerimônia de formatura.
+C) A partir de hoje, o serviço começa às 6h e vai até às 18h, de segunda à sexta.
+D) Fez referência àquele episódio.
+E) Ficou cara a cara com o perigo.
+G: C | "De segunda a sexta" sem crase (preposição "de" pede só "a"; se fosse "da segunda à sexta", com artigo nos dois). "Até às 18h" é aceito (facultativo após "até").
+Q: [Estilo UNEB] "Volto _____ casa cedo, mas vou _____ casa de meu pai antes." Preenchem:
+A) a – a
+B) à – a
+C) há – a
+D) à – à
+E) a – à
+G: E | "Casa" no sentido de lar sem determinação: sem crase. "Casa de meu pai" (determinada): com crase.
+
+@A Colocação pronominal | 4 | PM Q04 e BM Q09 — uma em cada prova
+Pronomes oblíquos átonos: **me, te, se, o, a, lhe, nos, vos, os, as, lhes**. Posições: **próclise** (antes do verbo), **mesóclise** (no meio) e **ênclise** (depois).
+@H Próclise obrigatória (palavras atrativas)
+- Palavras negativas: não, nunca, ninguém, nada, jamais ("**Não me** chame").
+- Advérbios **sem vírgula**: "**Aqui se** trabalha", "**Finalmente se** sentou".
+- Pronomes relativos, indefinidos e demonstrativos: "O soldado **que me** ajudou", "**Alguém me** chamou", "**Isso me** faz refletir".
+- Conjunções subordinativas: "**Quando se** aproximou", "**se nos** chamarem".
+- Frases exclamativas, interrogativas e optativas: "**Deus o** proteja!", "**Quem te** disse?".
+- Gerúndio precedido de "em": "**Em se** tratando de…".
+@H Ênclise
+- Início de frase/oração (a norma-padrão não começa frase com oblíquo): "**Sentou-se**", "**Diga-me**".
+- Depois de **vírgula** ou pausa (o advérbio isolado por vírgula perde a força atrativa): "Finalmente, **sentou-se**".
+- Imperativo afirmativo e infinitivo impessoal: "**Faça-o**", "É preciso **calá-lo**".
+@H Mesóclise
+- Futuro do presente e futuro do pretérito, sem palavra atrativa: "**Far-se-á**", "**Dir-lhe-ia**". Com atrativa, próclise: "**Não se** fará".
+!> PM 2025, Q04: "Finalmente, **sentou-se**" — a ênclise está correta porque o advérbio vem **seguido de vírgula**. Se fosse "Finalmente **se** sentou" (sem vírgula), a próclise seria a preferida. BM 2025, Q09: em "Isso **me** faz refletir", a próclise ocorre pela atração do **pronome demonstrativo** "isso".
+Q: [UNEB 2025 – PM, Q04] Com base na frase "Finalmente, sentou-se, pegou o celular e iniciou uma ruidosa batalha virtual", assinale a alternativa correta sobre a colocação do pronome "se":
+A) A posição é opcional, já que "Finalmente" não exerce força de atração suficiente.
+B) O pronome deveria estar em mesóclise, pois o verbo está no futuro do presente.
+C) O uso da ênclise em "sentou-se" está correto, pois a colocação pronominal após um advérbio seguido de vírgula permite a posição enclítica do pronome.
+D) A ênclise está correta porque o verbo está no início da oração, condição que faculta a ênclise.
+E) A ênclise está incorreta; após "Finalmente", o pronome deveria vir em próclise.
+G: C | A vírgula neutraliza a atração do advérbio. B: "sentou" está no pretérito perfeito.
+Q: [Estilo UNEB] Assinale a frase correta segundo a norma-padrão:
+A) Me disseram que o edital saiu.
+B) Ninguém avisou-me do horário.
+C) Não se esqueça do documento.
+D) Quando aproximou-se, foi abordado.
+E) Far-se-ia, não, a vistoria.
+G: C | Negação atrai o pronome. A: não se inicia frase com oblíquo; B e D: "ninguém" e "quando" exigem próclise.
+Q: [Estilo UNEB] No futuro do presente, sem palavra atrativa, a colocação correta é:
+A) Realizar-se-á a prova em fevereiro.
+B) Realizar-á-se a prova.
+C) Realizará-se a prova em fevereiro.
+D) Se realizará a prova em fevereiro.
+E) Realizará a prova-se em fevereiro.
+G: A | Mesóclise: o pronome entra entre o radical do infinitivo e a desinência (realizar-se-á).
+Q: [Estilo UNEB] Assinale a alternativa em que a próclise é OBRIGATÓRIA:
+A) O sargento que nos instruiu foi promovido.
+B) Diga-lhe a verdade.
+C) Espero vê-lo amanhã.
+D) Entregaram-me a farda.
+E) Ontem, apresentou-se ao comando.
+G: A | Pronome relativo "que" atrai o oblíquo.
+Q: [Estilo UNEB] Em "Isso me faz refletir sobre o grau de ansiedade", a próclise se justifica:
+A) por se tratar de frase interrogativa.
+B) pela presença do pronome demonstrativo "isso", palavra atrativa.
+C) pelo verbo no futuro.
+D) pela presença de advérbio seguido de vírgula.
+E) por ser início de período, o que exige próclise.
+G: B | Demonstrativos (isso, isto, aquilo) atraem o pronome.
+
+@A Pontuação | 3 | PM Q15 (dois-pontos). Edital item 9
+@H Vírgula — usos obrigatórios
+- Separar termos de mesma função em enumeração ("gritava, esbarrava, mexia em tudo").
+- Isolar **vocativo**, **aposto explicativo**, **adjunto adverbial deslocado** (opcional se curto), expressões explicativas (isto é, ou seja, por exemplo).
+- Separar orações coordenadas (exceto as aditivas com "e" de mesmo sujeito), orações adjetivas **explicativas** e adverbiais **antepostas**.
+- Marcar **elipse do verbo** (zeugma): "Eu fiquei no posto; ele, na viatura."
+@H Vírgula proibida
+- Entre **sujeito e verbo**, entre **verbo e complemento**, entre nome e complemento nominal ("O candidato, foi aprovado" = erro).
+@H Outros sinais
+- **Dois-pontos**: anunciam explicação, enumeração, citação ou fala ("A situação mudou quando o inesperado aconteceu**:** um avatar emergiu" — introduz o detalhamento de "o inesperado").
+- **Ponto e vírgula**: separa itens de enumeração longa e orações coordenadas extensas ou já com vírgulas.
+- **Travessão**: fala no discurso direto; isolar comentário (como parênteses ou vírgulas duplas).
+- **Aspas**: citação, ironia, estrangeirismo, destaque ("hiperatividade").
+- **Reticências**: interrupção, hesitação, suspense.
+Q: [UNEB 2025 – PM, Q15] No trecho "A situação mudou quando o inesperado aconteceu: um Avatar Prateado emergiu do jogo", a utilização dos dois-pontos tem como objetivo:
+A) Sinalizar uma pausa enfática para provocar suspense na leitura.
+B) Separar dois períodos independentes, reforçando a ideia de causalidade.
+C) Apresentar uma contrariedade para a ação descrita na primeira parte da frase.
+D) Introduzir uma explicação ou detalhamento do elemento descrito como "o inesperado".
+E) Indicar uma citação direta do narrador sobre os acontecimentos.
+G: D | O que veio depois dos dois-pontos especifica qual foi "o inesperado".
+Q: [Estilo UNEB] Assinale a frase corretamente pontuada:
+A) Os candidatos aprovados na objetiva, terão a redação corrigida.
+B) O comandante, determinou o início da operação.
+C) Senhores, o edital foi publicado.
+D) O soldado entregou, o relatório ao sargento.
+E) A prova que, durou cinco horas foi difícil.
+G: C | Vocativo isolado. Nas demais há vírgula entre sujeito e verbo (A, B), entre verbo e objeto (D) ou indevida dentro da oração adjetiva (E).
+Q: [Estilo UNEB] Em "Os policiais, que estavam de folga, foram convocados", as vírgulas indicam que a oração adjetiva é:
+A) restritiva, referindo-se a parte dos policiais.
+B) adverbial causal.
+C) coordenada explicativa.
+D) explicativa, referindo-se a todos os policiais mencionados.
+E) substantiva apositiva.
+G: D | Entre vírgulas = explicativa (todos estavam de folga).
+Q: [Estilo UNEB] "Eu escolhi a PM; meu irmão, o Corpo de Bombeiros." A vírgula após "irmão" marca:
+A) adjunto adverbial deslocado.
+B) aposto.
+C) vocativo.
+D) oração reduzida.
+E) omissão do verbo "escolheu".
+G: E | Zeugma: elipse de verbo já mencionado.
+Q: [Estilo UNEB] O ponto e vírgula é corretamente empregado em:
+A) Os itens exigidos são: documento com foto; cartão de identificação; caneta azul ou preta.
+B) Bom dia; senhores.
+C) O candidato; chegou atrasado.
+D) Ele estudou; e passou.
+E) Aprovado; o candidato comemorou.
+G: A | Separa itens de enumeração. Nas outras, separa sujeito/verbo ou termos sem justificativa.
+
+@A Semântica: sinonímia, antonímia, heteronímia, homonímia e paronímia | 4 | PM Q11; BM Q17 e Q20 — o BM cobrou até a definição de heteronímia
+T| Conceito | Definição | Exemplo
+T| Sinonímia | Sentidos semelhantes | ofegante / arquejante; aliviado / tranquilo
+T| Antonímia | Sentidos opostos | ofegante × tranquila; atrair × repelir
+T| Heteronímia (sentido gramatical) | Gênero expresso por palavras de radicais diferentes | homem/mulher, bode/cabra, genro/nora, boi/vaca
+T| Homônimos | Mesma pronúncia e/ou grafia, sentidos diferentes | cela (prisão) / sela (do cavalo); são (santo/sadio/verbo)
+T| Parônimos | Grafia e pronúncia parecidas, sentidos diferentes | descrição/discrição, eminente/iminente, ratificar/retificar, infringir/infligir, comprimento/cumprimento, flagrante/fragrante
+T| Polissemia | Uma palavra, vários sentidos relacionados | "cabeça" (da pessoa, da tropa, do prego)
+T| Hiperonímia / hiponímia | Termo geral / termo específico | "crime" (hiperônimo) / "furto" (hipônimo)
+@H Denotação × conotação
+**Denotação**: sentido literal, de dicionário. **Conotação**: sentido figurado ("o menino era um **furacão**"). Figuras frequentes: metáfora (comparação implícita), metonímia (parte pelo todo, autor pela obra), hipérbole (exagero), ironia, eufemismo, personificação/prosopopeia (o avatar "repreendeu"), antítese (ideias opostas), paradoxo.
+!> "**Heteronímia**" na língua portuguesa escolar é o fenômeno de gênero por radicais diferentes (homem/mulher). Não confunda com "heterônimo" de Fernando Pessoa (outra personalidade literária). A BM 2025 cobrou exatamente a definição desses três conceitos.
+Q: [UNEB 2025 – PM, Q11 – adaptada] No trecho "Um menino entrou correndo, seguido pela avó ofegante. (…) uma refeição finalmente tranquila", os termos que apresentam relação de ANTONÍMIA são:
+A) Atraiu e retraiu.
+B) Paz e perspicácia.
+C) Ofegante e tranquila, uma vez que a tranquilidade está relacionada à calma, enquanto ofegante remete à agitação.
+D) Imediatas e iminentes.
+E) Interrompida e recuperada.
+G: C | Ofegante (agitação, falta de ar) × tranquila (calma). D traz parônimos, não antônimos.
+Q: [Estilo UNEB] Assinale o par de HETERÔNIMOS (no sentido gramatical):
+A) cantor / cantora
+B) o colega / a colega
+C) cavalheiro / dama
+D) leão / leoa
+E) o jacaré macho / o jacaré fêmea
+G: C | Radicais diferentes para os gêneros. A e D: flexão; B: comum de dois gêneros; E: epiceno.
+Q: [Estilo UNEB] "O suspeito foi preso em ______ delito, e o juiz ______ a prisão." Completam corretamente:
+A) flagrante – ratificou
+B) flagrante – ratificou, no sentido de corrigir
+C) flagrante – retificou, no sentido de confirmar
+D) fragrante – retificou
+E) fragrante – ratificou
+G: A | Flagrante = evidente/no ato; fragrante = perfumado. Ratificar = confirmar; retificar = corrigir.
+Q: [Estilo UNEB] Em "A viatura voava pela avenida", há:
+A) sentido denotativo.
+B) metáfora, sentido conotativo.
+C) eufemismo.
+D) antítese.
+E) metonímia.
+G: B | "Voar" sugere velocidade (comparação implícita).
+Q: [Estilo UNEB] "O perigo era ______; o comandante, pessoa ______, ordenou a evacuação." Completam:
+A) eminente – eminente
+B) eminente – iminente
+C) emitente – eminente
+D) iminente – iminente
+E) iminente – eminente
+G: E | Iminente = prestes a acontecer; eminente = ilustre, elevado.
+
+@A Acentuação gráfica e ortografia (Novo Acordo) | 3 | PM Q05 e BM Q05. Edital item 10
+@H Regras de acentuação
+T| Classificação | Acentua quando termina em | Exemplos
+T| Monossílabos tônicos | a(s), e(s), o(s) | pá, fé, nós, já
+T| Oxítonas | a(s), e(s), o(s), em, ens | avó, café, também, parabéns, Paraná
+T| Paroxítonas | l, n, r, x, ps, ã(s), ão(s), i(s), u(s), um, uns, on(s), ditongo oral | imprevisível, hífen, caráter, tórax, bíceps, órfã, órgão, júri, vírus, álbum, próton, história
+T| Proparoxítonas | todas | débito, polícia (aparente), público, hierárquico
+- **Ditongos abertos éi, éu, ói**: acentuados em **oxítonas** e monossílabos (herói, papéis, céu, dói). **Nas paroxítonas perderam o acento** com o Novo Acordo: ideia, assembleia, jiboia, heroico, plateia.
+- **Hiatos i e u tônicos** sozinhos na sílaba (ou com s): saída, saúde, baú, país. Não se acentuam se seguidos de nh (rainha) ou depois de ditongo em paroxítona (feiura, baiuca).
+- **Fim do acento** em "êe" e "ôo": creem, leem, veem, voo, enjoo.
+- **Trema** abolido (linguiça, frequente, cinquenta), exceto em nomes próprios estrangeiros.
+- **Acento diferencial** mantido: pôde (passado) × pode; pôr (verbo) × por; têm/vêm (plural) × tem/vem. Caiu: para (verbo), pelo, pera, polo.
+!> PM 2025, Q05 (INCORRETO): "trás" não é oxítona — é **monossílabo tônico** terminado em -as. A alternativa errada a classificava como oxítona. BM 2025: "ideia" **perdeu o acento** (ditongo aberto em paroxítona).
+@H Ortografia que mais cai
+- **Por que** (pergunta / "pelo qual"), **por quê** (fim de frase), **porque** (explicação/causa), **porquê** (substantivo, com artigo: "o porquê").
+- **Mal** (advérbio, oposto de bem) × **mau** (adjetivo, oposto de bom). **Há** (tempo passado) × **a** (futuro/distância). **Senão** (caso contrário) × **se não** (se + não). **Onde** (lugar fixo) × **aonde** (movimento: ir a).
+- **Hífen** (Novo Acordo): prefixo terminado em vogal + palavra iniciada por vogal diferente → junta (autoescola, infraestrutura); vogais iguais → hífen (micro-ondas, anti-inflamatório); prefixo + r/s → dobra (antissocial, contrarregra); "sub" + r → sub-reitor; "ex", "vice", "pós", "pré", "pró" tônicos → hífen (ex-comandante, vice-governador).
+Q: [UNEB 2025 – PM, Q05] Em relação às palavras acentuadas no trecho "Assustado, o garoto desligou o celular (…) A avó suspirou aliviada (…) o improvável herói (…) cartão de débito (…) deixando para trás", é INCORRETO afirmar que:
+A) "Avó" é acentuada por ser oxítona terminada em "o".
+B) "Trás" é acentuada por ser oxítona terminada em "a" (seguida de s).
+C) "Débito" é acentuada por ser proparoxítona.
+D) "Herói" é acentuada por ser oxítona terminada em ditongo aberto "ói".
+E) "Improvável" é acentuada por ser paroxítona terminada em "l".
+G: B | "Trás" é monossílabo tônico (uma só sílaba), não oxítona.
+Q: [Estilo UNEB] Segundo o Novo Acordo Ortográfico, está corretamente grafada a alternativa:
+A) idéia, heróico, assembléia
+B) idéia, herói, assembleia
+C) ideia, heroico, assembleia
+D) ideia, heróico, assembléia
+E) idêia, heroíco, assembleia
+G: C | Ditongos abertos em paroxítonas perderam o acento. "Herói" (oxítona) mantém.
+Q: [Estilo UNEB] Assinale a frase correta:
+A) Não sei porque ele faltou.
+B) Ele faltou por que estava doente.
+C) Ele faltou, mas ninguém sabe por quê.
+D) Explique-me o por que da falta.
+E) Por quê ele faltou?
+G: C | Fim de frase: "por quê". A: por que (= por qual motivo); B: porque; D: porquê; E: por que.
+Q: [Estilo UNEB] Assinale a palavra corretamente grafada:
+A) microondas
+B) infra-estrutura
+C) auto-escola
+D) anti-inflamatório
+E) antisocial
+G: D | Vogais iguais → hífen. Autoescola, antissocial, micro-ondas, infraestrutura.
+Q: [Estilo UNEB] "O candidato estava ____ preparado; tirou nota ____ e, ____ duas semanas, ainda lamentava." Completam:
+A) mal – mau – a
+B) mau – baixa – a
+C) mal – má – a
+D) mau – má – há
+E) mal – baixa – há
+G: E | Mal (advérbio, modifica "preparado"); "há duas semanas" (tempo decorrido).
+
+@A Redação oficial: técnica × estilística, correspondência oficial, ofício × memorando | 5 | 3 questões na PM (Q18–Q20) e 2 no BM (Q18–Q19) — o "presente" mais fácil da prova
+@H Redação técnica (oficial) × redação estilística (literária)
+T| Redação técnica / oficial | Redação estilística / literária
+T| Objetiva, impessoal, clara, concisa, formal | Subjetiva, expressiva, criativa
+T| Vocabulário técnico e padronizado; norma culta | Liberdade de estilo; pode usar linguagem coloquial
+T| Evita figuras de linguagem e ambiguidade | Usa metáforas, adjetivação, figuras de linguagem
+T| Finalidade: comunicar/informar com precisão | Finalidade: expressar, emocionar, causar efeito estético
+T| Exemplos: ofício, relatório, parecer, ata, requerimento | Exemplos: crônica, conto, poema, romance
+@H Princípios da redação oficial (Manual de Redação da Presidência da República, 3ª ed., 2018)
+- **Clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, uso da norma-padrão.**
+- **Pronomes de tratamento**: Vossa Excelência (chefes de Poder, ministros, governadores, deputados, juízes, generais/oficiais-generais); Vossa Senhoria (demais autoridades e particulares); Vossa Magnificência (reitores). O verbo e os pronomes ficam na **3ª pessoa** ("Vossa Excelência **sabe** que **seu** pedido…"). "Vossa" = falar **com**; "Sua" = falar **sobre**.
+- **Fechos**: "**Respeitosamente**" para autoridade de hierarquia superior; "**Atenciosamente**" para mesma hierarquia ou inferior.
+- O Manual de 2018 **aboliu** o "Digníssimo (DD)" e o "Ilustríssimo (Ilmo.)", e adotou o **padrão ofício** para todos os expedientes (ofício, memorando e aviso passaram a ter a mesma diagramação, chamados genericamente de "ofício").
+@H Ofício × memorando (como a banca cobra)
+T| | Ofício | Memorando
+T| Âmbito | **Externo**: entre órgãos diferentes, ou do órgão para particulares | **Interno**: entre unidades/setores do **mesmo órgão**
+T| Hierarquia | Qualquer | Mesmo nível ou níveis diferentes, dentro do órgão
+T| Característica | Mais formal e solene | Mais ágil, simples e direto
+T| Aviso (bônus) | Expedido exclusivamente por **Ministros de Estado** para autoridades de mesma hierarquia | —
+**Correspondência oficial**: comunicação escrita emitida no âmbito do serviço público para tratar de assuntos de interesse público. Principais tipos: ofício, memorando, circular, aviso, e-mail institucional, requerimento, ata, relatório, parecer, portaria.
+!> A UNEB monta as alternativas erradas **invertendo** ofício e memorando ("o ofício é interno, o memorando é externo") ou trocando redação técnica e estilística. Sabendo a tabela acima, são 3 pontos garantidos.
+Q: [UNEB 2025 – PM, Q18] Sobre ofício e memorando, assinale a correta:
+A) O memorando é um documento formal para informações sigilosas, enquanto o ofício é menos formal.
+B) O ofício trata exclusivamente de assuntos internos; o memorando, de solicitações externas.
+C) O ofício é utilizado para comunicações internas; o memorando, para comunicações externas.
+D) O ofício é um documento formal utilizado para comunicações externas, geralmente enviado a órgãos ou entidades diferentes, enquanto o memorando é utilizado para comunicações internas e de caráter mais informal dentro de uma mesma instituição.
+E) O ofício e o memorando são utilizados indistintamente.
+G: D | Ofício = externo; memorando = interno.
+Q: [UNEB 2025 – PM, Q19] Assinale a alternativa diretamente relacionada à redação técnica (oficial):
+A) Caracteriza-se por linguagem subjetiva e criativa, enquanto a estilística se baseia em normas rígidas.
+B) Possui linguagem formal, mas não exige termos técnicos; a estilística segue regras rigorosas de objetividade.
+C) Foca na transmissão clara de informações; a estilística utiliza linguagem informal e expressiva.
+D) É marcada por um vocabulário especializado e impessoal, com foco em transmitir informações de maneira clara e objetiva. Já a redação estilística privilegia a expressão artística, buscando mais originalidade e subjetividade.
+E) Pode fazer uso de figuras de linguagem, enquanto a estilística deve ser impessoal.
+G: D | C quase acerta, mas afirma que a técnica usa "linguagem simples" e que a estilística é necessariamente "informal"; D é a definição completa.
+Q: [UNEB 2025 – PM, Q20] Sobre a correspondência oficial, assinale a correta:
+A) Refere-se à comunicação entre órgãos privados; tipos: ofício, relatório e cartão-postal.
+B) Refere-se a documento para assuntos pessoais; tipos: bilhetes, convites e telegramas.
+C) É definida como qualquer comunicação escrita emitida no âmbito de órgãos públicos, com o objetivo de transmitir informações de interesse público, sendo seus principais tipos: ofício, circular, memorando e e-mail institucional.
+D) É toda comunicação entre empresas privadas, com caráter pessoal.
+E) É qualquer comunicação entre pessoas físicas ou jurídicas, independente de formalidade.
+G: C | Âmbito público + interesse público + tipos oficiais.
+Q: [Estilo UNEB] Em um ofício dirigido ao Governador do Estado, o pronome de tratamento e o fecho adequados são:
+A) Vossa Excelência – Respeitosamente.
+B) Vossa Magnificência – Cordialmente.
+C) Vossa Excelência – Atenciosamente, por ser autoridade de mesma hierarquia.
+D) Sua Excelência – Atenciosamente.
+E) Vossa Senhoria – Atenciosamente.
+G: A | Governador = Vossa Excelência; autoridade superior = Respeitosamente.
+Q: [Estilo UNEB] De acordo com o Manual de Redação da Presidência da República (2018), assinale a correta:
+A) Ao usar "Vossa Excelência", o verbo vai para a 2ª pessoa do plural.
+B) Impessoalidade significa que o texto deve expressar a opinião pessoal do servidor.
+C) O memorando, o ofício e o aviso passaram a seguir uma diagramação única, o padrão ofício.
+D) A redação oficial admite gírias quando o destinatário for jovem.
+E) O vocativo "Digníssimo Senhor" é obrigatório para autoridades.
+G: C | O "DD" foi abolido; o verbo vai para a 3ª pessoa; impessoalidade = o texto fala em nome do órgão.

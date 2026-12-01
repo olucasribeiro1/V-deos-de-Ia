@@ -1,0 +1,562 @@
+@D Processo Penal e Legislação Especial | #2d4a6b | PM 2025: flagrante próprio, exame de corpo de delito e abuso de autoridade · o edital lista 13 itens nesta parte
+
+@A Princípios do processo penal | 3 | Item 1 do edital
+T| Princípio | Conteúdo
+T| Devido processo legal | Ninguém será privado da liberdade ou de seus bens sem o devido processo legal (art. 5º, LIV, CF)
+T| Contraditório e ampla defesa | Direito de ser informado e de reagir; defesa técnica (advogado) e autodefesa (art. 5º, LV)
+T| Presunção de inocência (não culpabilidade) | Ninguém será considerado culpado até o trânsito em julgado (art. 5º, LVII); o ônus da prova é da acusação
+T| In dubio pro reo | Na dúvida, absolve-se o réu
+T| Nemo tenetur se detegere | Ninguém é obrigado a produzir prova contra si mesmo (direito ao silêncio, a não soprar o bafômetro)
+T| Juiz natural | Juiz competente previamente definido; vedado tribunal de exceção
+T| Vedação das provas ilícitas | Inadmissíveis as provas obtidas por meios ilícitos e as delas derivadas (frutos da árvore envenenada), salvo fonte independente ou descoberta inevitável (art. 157 CPP)
+T| Publicidade | Atos públicos, salvo defesa da intimidade ou interesse social
+T| Verdade real (busca da verdade) | O juiz pode determinar diligências para dirimir dúvida relevante
+T| Obrigatoriedade e indisponibilidade da ação penal pública | O MP deve oferecer denúncia havendo justa causa e não pode desistir da ação
+T| Duração razoável do processo | Art. 5º, LXXVIII
+T| Sistema acusatório | Funções de acusar, defender e julgar separadas; vedada a iniciativa do juiz na fase de investigação (art. 3º-A CPP)
+Q: [Estilo UNEB] O direito do preso de permanecer em silêncio, sem que isso seja interpretado em seu prejuízo, decorre do princípio:
+A) do juiz natural.
+B) da verdade real.
+C) da publicidade.
+D) da não autoincriminação (nemo tenetur se detegere).
+E) da obrigatoriedade.
+G: D | Art. 5º, LXIII, CF e art. 186 do CPP.
+Q: [Estilo UNEB] A prova obtida por meio de tortura e as provas que dela derivam são:
+A) sempre admitidas a favor da acusação.
+B) inadmissíveis (provas ilícitas e ilícitas por derivação).
+C) válidas apenas para crimes hediondos.
+D) válidas, se confirmarem a autoria.
+E) válidas se o juiz autorizar depois.
+G: B | Art. 157 do CPP.
+Q: [Estilo UNEB] Segundo o princípio da presunção de inocência, o acusado:
+A) só pode ser considerado culpado após o trânsito em julgado da sentença condenatória.
+B) é culpado desde a prisão em flagrante.
+C) deve provar sua inocência.
+D) não tem direito a defesa técnica.
+E) é culpado após o indiciamento.
+G: A | Art. 5º, LVII.
+Q: [Estilo UNEB] É vedado ao juiz, pelo sistema acusatório adotado pelo CPP:
+A) julgar.
+B) presidir a instrução.
+C) substituir a atuação probatória do órgão de acusação e ter iniciativa na fase de investigação.
+D) proferir sentença.
+E) decidir sobre prisões.
+G: C | Art. 3º-A do CPP (Pacote Anticrime).
+Q: [Estilo UNEB] O princípio que impede a criação de tribunais de exceção após o fato é o do:
+A) publicidade.
+B) duplo grau de jurisdição.
+C) in dubio pro reo.
+D) contraditório.
+E) juiz natural.
+G: E | Art. 5º, XXXVII e LIII.
+
+@A Inquérito policial | 4 | Item 2 do edital
+- **Conceito**: procedimento **administrativo**, preparatório, presidido pelo **delegado de polícia**, para apurar a **autoria e a materialidade** de infração penal e subsidiar a ação penal.
+- **Características**: **escrito**; **sigiloso** (o advogado tem acesso aos elementos já documentados – Súmula Vinculante 14); **inquisitivo** (não há contraditório pleno); **dispensável** (o MP pode oferecer denúncia com outras provas); **oficial** e **oficioso** (instaurado de ofício nos crimes de ação pública incondicionada); **indisponível** (**a autoridade policial não pode mandar arquivar** – art. 17).
+- **Instauração**: de ofício (portaria), por requisição do MP ou do juiz (este, na visão do sistema acusatório, com ressalvas), por requerimento do ofendido, por **auto de prisão em flagrante**. Na ação **pública condicionada**, depende de **representação**; na **privada**, de **requerimento** do ofendido.
+- **Art. 6º – Providências do delegado**: dirigir-se ao local e **preservar o estado das coisas** até a chegada dos peritos (a PM, como primeira a chegar, faz o **isolamento do local**); apreender objetos; colher provas; ouvir o ofendido e o indiciado; proceder a reconhecimento e acareações; determinar exame de corpo de delito; identificar o indiciado; averiguar a vida pregressa.
+- **Prazos** (art. 10): **10 dias** se o indiciado estiver **preso** (improrrogável, em regra); **30 dias** se **solto** (prorrogável pelo juiz). Na Justiça Federal: 15 + 15 (preso). Lei de Drogas: 30 (preso) e 90 (solto), duplicáveis.
+- **Encerramento**: **relatório** do delegado; autos enviados ao MP, que pode oferecer **denúncia**, requisitar diligências ou promover o **arquivamento**.
+- **Termo circunstanciado** (Lei 9.099/95): substitui o inquérito nas infrações de **menor potencial ofensivo** (contravenções e crimes com pena máxima até 2 anos). O STF admite a lavratura do TCO pela **Polícia Militar**.
+Q: [Estilo UNEB] Sobre o inquérito policial, é correto afirmar:
+A) Tem contraditório e ampla defesa plenos.
+B) É indispensável para o oferecimento da denúncia.
+C) A autoridade policial pode mandar arquivar os autos se não houver provas.
+D) É presidido pelo Ministério Público.
+E) É procedimento administrativo, inquisitivo, sigiloso e dispensável, e a autoridade policial não pode arquivá-lo.
+G: E | Art. 17 do CPP.
+Q: [Estilo UNEB] Estando o indiciado preso, o inquérito deve ser concluído, em regra, em:
+A) 60 dias.
+B) 90 dias.
+C) 30 dias.
+D) 5 dias.
+E) 10 dias.
+G: E | Art. 10 do CPP (solto: 30 dias).
+Q: [Estilo UNEB] Ao chegar primeiro ao local de um homicídio, a guarnição da PM deve, prioritariamente:
+A) remover o corpo para o IML.
+B) recolher a arma e limpar a cena.
+C) prestar socorro se houver vítima com vida e isolar e preservar o local até a chegada da perícia e da autoridade policial.
+D) liberar a área para o trânsito.
+E) entrevistar a imprensa.
+G: C | Art. 6º, I, do CPP e cadeia de custódia (art. 158-A e seguintes).
+Q: [Estilo UNEB] O acesso do advogado aos elementos de prova já documentados no inquérito:
+A) é direito do defensor, no interesse do representado (Súmula Vinculante 14).
+B) só é permitido ao Defensor Público.
+C) só é permitido após a denúncia.
+D) depende de autorização do MP.
+E) é proibido, pois o inquérito é sigiloso.
+G: A | O sigilo não alcança o que já foi documentado.
+Q: [Estilo UNEB] Nas infrações de menor potencial ofensivo, em vez de inquérito, lavra-se:
+A) termo circunstanciado de ocorrência (TCO).
+B) sindicância.
+C) auto de prisão em flagrante obrigatório.
+D) denúncia.
+E) IPM.
+G: A | Lei 9.099/95, art. 69.
+
+@A Prova e exame de corpo de delito | 4 | PM 2025, Q63 (exame de corpo de delito)
+- **Conceito e finalidade**: prova é o conjunto de elementos que buscam formar a **convicção do juiz** sobre os fatos. **Livre convencimento motivado** (art. 155): o juiz não pode fundamentar a decisão **exclusivamente** nos elementos do inquérito, ressalvadas as provas **cautelares, não repetíveis e antecipadas**. **Ônus** (art. 156): a prova da alegação incumbe a quem a fizer.
+- **Art. 158**: "Quando a infração **deixar vestígios**, será **indispensável** o exame de corpo de delito, **direto ou indireto**, **não podendo supri-lo a confissão** do acusado." Prioridade (par. único) para crimes de **violência doméstica contra a mulher**, contra **criança, adolescente, idoso ou pessoa com deficiência**.
+- **Exame direto**: perito examina os vestígios. **Indireto**: baseado em outros elementos (prontuário, fotos, testemunhas). **Art. 167**: desaparecidos os vestígios, a **prova testemunhal** pode suprir a falta.
+- **Art. 159**: realizado por **perito oficial** portador de diploma de curso superior; na falta, por **2 pessoas idôneas** com diploma superior, preferencialmente na área.
+- **Cadeia de custódia** (arts. 158-A a 158-F, Pacote Anticrime): conjunto de procedimentos para manter e documentar a história cronológica do vestígio, do reconhecimento até o descarte (reconhecimento, **isolamento**, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento, descarte). O agente público que reconhecer um elemento como de potencial interesse fica **responsável por sua preservação**.
+- Outros meios de prova: interrogatório (meio de defesa), confissão (divisível e retratável), testemunhas (compromisso de dizer a verdade; não prestam compromisso os parentes próximos do acusado e menores de 14), reconhecimento de pessoas e coisas (art. 226), acareação, documentos, indícios, busca e apreensão.
+Q: [UNEB 2025 – PM, Q63] O Soldado Paulo atendeu vítima de agressão com sinais visíveis de lesão. De acordo com o CPP, o exame de corpo de delito é:
+A) Facultativo, dependendo do pedido da vítima.
+B) Obrigatório, salvo se não houver vestígios.
+C) Realizado apenas em casos de morte.
+D) Dispensável se houver testemunhas.
+E) Opcional, a critério da autoridade policial.
+G: B | Infração que deixa vestígios exige o exame (art. 158).
+Q: [Estilo UNEB] O acusado confessa o crime de lesão corporal, mas não foi feito exame de corpo de delito, embora os vestígios existissem. Segundo o CPP:
+A) o exame é facultativo.
+B) basta o boletim de ocorrência.
+C) a confissão não pode suprir o exame de corpo de delito.
+D) a confissão supre o exame.
+E) a prova testemunhal sempre supre o exame, mesmo com vestígios.
+G: C | Art. 158 (a prova testemunhal só supre quando os vestígios desapareceram – art. 167).
+Q: [Estilo UNEB] Na falta de perito oficial, o exame de corpo de delito será realizado por:
+A) uma testemunha presencial.
+B) duas pessoas idôneas, portadoras de diploma de curso superior, preferencialmente na área específica.
+C) o delegado de polícia.
+D) o advogado do acusado.
+E) qualquer policial militar.
+G: B | Art. 159, §1º.
+Q: [Estilo UNEB] A cadeia de custódia tem por finalidade:
+A) acelerar o processo.
+B) documentar a história cronológica do vestígio, garantindo sua autenticidade e integridade.
+C) substituir a perícia.
+D) permitir o arquivamento do inquérito.
+E) dispensar o exame de corpo de delito.
+G: B | Art. 158-A do CPP.
+Q: [Estilo UNEB] Pelo CPP, o juiz:
+A) pode condenar com base exclusivamente nos depoimentos do inquérito.
+B) está vinculado a provas tarifadas.
+C) não precisa fundamentar.
+D) deve aceitar a confissão como prova absoluta.
+E) forma sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar-se exclusivamente nos elementos do inquérito, ressalvadas provas cautelares, não repetíveis e antecipadas.
+G: E | Art. 155.
+
+@A Prisão (arts. 283 a 310 do CPP): flagrante, mandado, uso da força e audiência de custódia | 5 | PM 2025, Q65 (flagrante próprio) — e PM Q79 (prisão em flagrante de militar)
+- **Art. 283**: ninguém poderá ser preso senão em **flagrante delito** ou por **ordem escrita e fundamentada da autoridade judiciária** competente, em decorrência de **prisão cautelar** (preventiva ou temporária) ou de **condenação criminal transitada em julgado**. A prisão pode ser efetuada **em qualquer dia e hora**, respeitada a **inviolabilidade do domicílio**.
+- **Art. 284**: não será permitido o **emprego de força**, salvo a **indispensável** no caso de resistência ou tentativa de fuga. **Algemas**: só em caso de resistência, fundado receio de fuga ou perigo à integridade física, justificada por escrito (**Súmula Vinculante 11**); vedadas em mulheres durante o parto.
+- **Art. 287**: se a infração for inafiançável, a falta de exibição do mandado não obsta a prisão; o preso será **imediatamente apresentado ao juiz**.
+- **Art. 290**: perseguição — o executor pode prender em outro município/estado, apresentando o preso à autoridade local.
+- **Art. 293**: entrada em casa para prender com mandado: **de dia**, intima o morador e, se não for atendido, arromba; **à noite**, guarda todas as saídas e, ao amanhecer, arromba e prende.
+- **Art. 295**: **prisão especial** (antes da condenação definitiva) para, entre outros, **oficiais das Forças Armadas e dos Corpos de Bombeiros e Polícias Militares**. **Art. 300, par. único**: o militar preso em flagrante, após a lavratura do auto, será recolhido a **quartel da instituição** a que pertencer.
+@H Prisão em flagrante (arts. 301 a 310)
+- **Art. 301**: **qualquer do povo PODERÁ** (flagrante facultativo) e **as autoridades policiais e seus agentes DEVERÃO** (flagrante obrigatório) prender quem quer que seja encontrado em flagrante delito.
+T| Espécie (art. 302) | Situação | Exemplo
+T| **Próprio/real** (I e II) | **Está cometendo** a infração ou **acaba de cometê-la** | Preso enquanto arromba a porta do comércio
+T| **Impróprio/quase flagrante** (III) | É **perseguido, logo após**, pela autoridade, ofendido ou qualquer pessoa, em situação que faça presumir ser autor | Perseguição ininterrupta após o assalto (pode durar horas, se contínua)
+T| **Presumido/ficto** (IV) | É **encontrado, logo depois**, com instrumentos, armas, objetos ou papéis que façam presumir ser ele o autor | Encontrado horas depois com a bolsa da vítima e a arma
+- **Crimes permanentes** (art. 303): flagrante enquanto não cessar a permanência (ex.: tráfico na modalidade "ter em depósito", sequestro).
+- **Flagrante preparado/provocado**: o agente é induzido a praticar o crime e a polícia impede a consumação → **crime impossível** (Súmula 145 STF). **Forjado**: a polícia "planta" provas → ilegal, o agente público comete crime. **Esperado**: a polícia, sabendo do crime, apenas aguarda e prende no ato → **válido**. **Diferido/retardado (ação controlada)**: retarda-se a intervenção para colher mais provas → válido quando previsto em lei (organização criminosa, drogas).
+- **Auto de prisão em flagrante** (art. 304): ouve-se o **condutor** (quem prendeu e apresentou), as testemunhas e o conduzido. **Art. 306**: a prisão e o local onde o preso se encontra serão comunicados **imediatamente** ao juiz, ao MP e à família ou pessoa indicada; em até **24 horas**, o auto é enviado ao juiz (e à Defensoria, se não houver advogado) e o preso recebe a **nota de culpa**.
+- **Art. 310 – Audiência de custódia**: em até **24 horas** após a prisão, o juiz, ouvido o preso com seu advogado/defensor e o MP, deve: **relaxar** a prisão ilegal; **converter** em **preventiva** (se presentes os requisitos e insuficientes outras medidas); ou conceder **liberdade provisória**, com ou sem fiança.
+- **Preventiva** (arts. 311-316): decretada pelo juiz (vedada de ofício), para garantia da ordem pública, da ordem econômica, conveniência da instrução ou assegurar a aplicação da lei penal, havendo prova do crime e indício de autoria; revisão a cada 90 dias. **Temporária** (Lei 7.960/89): só no inquérito; 5 + 5 dias (hediondos: 30 + 30).
+Q: [UNEB 2025 – PM, Q65] Durante patrulhamento, o Soldado Antônio avistou um indivíduo tentando arrombar a porta de um comércio; o suspeito foi detido no momento da tentativa. Qual tipo de flagrante?
+A) Flagrante próprio.
+B) Flagrante diferido.
+C) Flagrante impróprio.
+D) Flagrante forjado.
+E) Flagrante presumido.
+G: A | "Está cometendo" a infração (art. 302, I).
+Q: [UNEB 2025 – PM, Q69] O Comandante de uma operação determinou a prisão de um suspeito sem flagrante ou ordem judicial, apenas para "averiguações". Essa conduta caracteriza:
+A) Ato regular de poder discricionário.
+B) Prisão disciplinar.
+C) Abuso de autoridade.
+D) Exercício legítimo do poder de polícia.
+E) Detenção preventiva.
+G: C | Não existe "prisão para averiguação" no Brasil (art. 5º, LXI, CF; Lei 13.869/2019).
+Q: [Estilo UNEB] Após roubo, a vítima e policiais perseguem o autor sem interrupção, prendendo-o 40 minutos depois. Trata-se de flagrante:
+A) forjado.
+B) impróprio (quase flagrante).
+C) próprio.
+D) preparado.
+E) presumido.
+G: B | Perseguição logo após o fato (art. 302, III).
+Q: [Estilo UNEB] Sobre a prisão em flagrante, é correto afirmar:
+A) qualquer do povo pode e as autoridades policiais e seus agentes devem prender quem esteja em flagrante delito.
+B) qualquer do povo deve prender quem esteja em flagrante, sob pena de crime.
+C) só o delegado pode prender em flagrante.
+D) policiais de folga nunca podem prender.
+E) a prisão em flagrante exige mandado.
+G: A | Art. 301.
+Q: [Estilo UNEB] Na audiência de custódia, o juiz NÃO pode:
+A) ouvir o preso na presença de defensor.
+B) conceder liberdade provisória com ou sem fiança.
+C) converter a prisão em flagrante em preventiva, presentes os requisitos.
+D) condenar definitivamente o preso.
+E) relaxar a prisão ilegal.
+G: D | Art. 310 — é ato sobre a legalidade e necessidade da prisão, não julgamento do mérito.
+
+@A Lei das Contravenções Penais (Decreto-Lei 3.688/41) e Lei 7.437/85 | 3 | Itens 5 do edital (dois itens com número 5)
+@H Parte geral da LCP
+- **Contravenção** = infração de menor gravidade, punida com **prisão simples** e/ou **multa** (crime: reclusão ou detenção). A prisão simples é cumprida **sem rigor penitenciário**, em regime semiaberto ou aberto, separado dos condenados à reclusão/detenção.
+- **Art. 2º**: a lei brasileira só se aplica à contravenção praticada **no território nacional** (não há extraterritorialidade).
+- **Art. 4º**: **não é punível a tentativa** de contravenção.
+- **Art. 8º**: no caso de **ignorância ou errada compreensão da lei**, quando escusáveis, a pena pode deixar de ser aplicada.
+- **Art. 17**: ação penal **pública incondicionada**. Duração máxima da prisão simples: **5 anos** (art. 10).
+- Competência: **sempre da Justiça Estadual**, mesmo que atinja interesse da União (art. 109, IV, CF; Súmula 38 STJ).
+@H Contravenções mais cobradas
+T| Artigo | Contravenção
+T| 19 | Porte de arma (hoje restrito a **armas brancas** e similares; armas de fogo estão no Estatuto do Desarmamento)
+T| 21 | **Vias de fato** (agressão sem lesão: empurrão, tapa sem marca)
+T| 41 | **Provocar alarma**, anunciando desastre ou perigo inexistente (trotes)
+T| 42 | **Perturbação do trabalho ou do sossego alheio** (gritaria, algazarra, som alto, abuso de instrumentos sonoros)
+T| 50 a 58 | **Jogos de azar** e **jogo do bicho** (art. 58)
+T| 59 | Vadiagem
+T| 62 | Embriaguez pública que cause escândalo ou ponha em perigo a segurança
+T| 65 (revogado) | Perturbação da tranquilidade — substituída pelo crime de **perseguição** (art. 147-A CP)
+T| 68 | Recusar dados sobre a própria identidade à autoridade
+!> A antiga contravenção de **importunação ofensiva ao pudor** (art. 61) foi **revogada** em 2018 e virou o **crime de importunação sexual** (art. 215-A CP). A **mendicância** (art. 60) também foi revogada (2009).
+@H Lei 7.437/1985 (Lei Caó)
+Inclui entre as **contravenções penais** a prática de atos resultantes de **preconceito de raça, de cor, de sexo ou de estado civil**: recusar hospedagem, atendimento em estabelecimento comercial, ingresso em estabelecimento de ensino, emprego no serviço público ou privado etc. Pena: **prisão simples de 3 meses a 1 ano e multa**; servidor público pode perder o cargo. Hoje, os casos de **raça e cor** são enquadrados como **crime** pela **Lei 7.716/89**; a Lei 7.437 permanece relevante para **sexo e estado civil**.
+Q: [Estilo UNEB] Sobre as contravenções penais, é correto afirmar:
+A) são julgadas pela Justiça Federal quando atingem a União.
+B) a tentativa é punível com redução de 1/3 a 2/3.
+C) são de ação privada.
+D) não se pune a tentativa de contravenção.
+E) aplicam-se a fatos praticados no exterior por brasileiros.
+G: D | Art. 4º da LCP.
+Q: [Estilo UNEB] Vizinho que, de madrugada, mantém som em volume altíssimo, impedindo o descanso dos demais, pratica, em tese:
+A) crime de ameaça.
+B) crime de constrangimento ilegal.
+C) fato atípico.
+D) contravenção de perturbação do trabalho ou do sossego alheio.
+E) desacato.
+G: D | Art. 42 da LCP.
+Q: [Estilo UNEB] Um empurrão, sem produzir lesão, configura:
+A) fato atípico.
+B) injúria real necessariamente.
+C) lesão corporal leve.
+D) contravenção de vias de fato.
+E) tentativa de homicídio.
+G: D | Art. 21 da LCP.
+Q: [Estilo UNEB] Recusar emprego a uma mulher por ser casada configura:
+A) crime de racismo.
+B) injúria.
+C) contravenção prevista na Lei 7.437/85 (preconceito de estado civil).
+D) fato atípico.
+E) abuso de autoridade.
+G: C | Lei 7.437/85.
+Q: [Estilo UNEB] A pena prevista para as contravenções penais é:
+A) prisão simples e/ou multa.
+B) restritiva de direitos obrigatória.
+C) reclusão.
+D) somente multa.
+E) detenção.
+G: A | Art. 5º da LCP.
+
+@A Lei de Abuso de Autoridade (Lei 13.869/2019): sanções e crimes | 5 | PM 2025, Q69 (prisão "para averiguação"). Edital: sanções civis e administrativas; crimes e penas
+- **Sujeito ativo** (art. 2º): **qualquer agente público, servidor ou não**, da administração direta, indireta ou fundacional de qualquer dos Poderes — inclui **militares**, membros do Judiciário, MP, Legislativo, tribunais de contas.
+- **Elemento subjetivo especial** (art. 1º, §1º): os crimes só existem se praticados com a **finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou por mero capricho ou satisfação pessoal**. §2º: a **divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso** ("crime de hermenêutica" é vedado).
+- **Ação penal**: **pública incondicionada** (art. 3º), admitida a **ação privada subsidiária** se o MP não agir no prazo.
+- **Efeitos da condenação** (art. 4º): (I) **obrigação de indenizar** o dano; (II) **inabilitação** para cargo, mandato ou função pública **de 1 a 5 anos**; (III) **perda do cargo**, mandato ou função. Os efeitos II e III **só se aplicam em caso de reincidência** em crime de abuso de autoridade e **não são automáticos** (devem ser declarados motivadamente na sentença).
+- **Penas restritivas de direitos** (art. 5º): **prestação de serviços** à comunidade ou a entidades públicas; **suspensão do exercício** do cargo, função ou mandato de **1 a 6 meses**, com perda dos vencimentos e vantagens.
+- **Sanções civis e administrativas** (arts. 6º a 8º): aplicadas **independentemente** das penais; a sentença penal que reconhecer estrito cumprimento do dever legal, legítima defesa, estado de necessidade ou exercício regular de direito faz **coisa julgada** no cível e no administrativo-disciplinar.
+@H Crimes que interessam à atividade policial
+T| Art. | Conduta
+T| 9º | Decretar medida de **privação da liberdade em manifesta desconformidade com as hipóteses legais** ("prisão para averiguação")
+T| 10 | Decretar **condução coercitiva** de testemunha ou investigado manifestamente descabida ou sem prévia intimação
+T| 12 | Deixar **injustificadamente de comunicar prisão** em flagrante ao juiz no prazo; de comunicar à família; de entregar a nota de culpa em 24 h
+T| 13 | **Constranger o preso**, com violência ou grave ameaça, a **exibir-se à curiosidade pública**, a submeter-se a situação vexatória ou a produzir prova contra si
+T| 15 | Constranger a depor quem deve guardar segredo; prosseguir interrogatório de quem **optou pelo silêncio** ou pediu advogado
+T| 16 | **Deixar de identificar-se** ou identificar-se falsamente ao preso por ocasião de sua captura
+T| 18 | Submeter o preso a **interrogatório policial durante o repouso noturno**, salvo flagrante ou se ele, assistido, consentir
+T| 22 | **Invadir ou adentrar imóvel** alheio clandestina ou astuciosamente, ou **à revelia do ocupante**, sem determinação judicial ou fora das condições legais; inclui **cumprir mandado de busca domiciliar após as 21 h ou antes das 5 h**. Não há crime se o ingresso for para **prestar socorro** ou havendo fundados indícios de **flagrante** ou desastre
+T| 24 | Constranger funcionário de hospital a admitir **pessoa já morta** para alterar local ou momento do crime
+T| 25 | Obter **prova por meio manifestamente ilícito**
+T| 33 | Exigir informação ou cumprimento de obrigação **sem expresso amparo legal**
+T| 38 | **Antecipar atribuição de culpa**, por meio de comunicação (inclusive redes sociais), antes de concluídas as apurações e formalizada a acusação
+Q: [Estilo UNEB] Para a configuração dos crimes da Lei 13.869/2019, exige-se:
+A) a culpa do agente.
+B) a condenação prévia por improbidade.
+C) apenas o dolo genérico.
+D) a divergência na interpretação da lei.
+E) a finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou o mero capricho ou satisfação pessoal.
+G: E | Art. 1º, §1º.
+Q: [Estilo UNEB] A perda do cargo, como efeito da condenação por abuso de autoridade:
+A) depende apenas de pedido da vítima.
+B) é automática em qualquer caso.
+C) nunca pode ser aplicada.
+D) depende de reincidência em crime de abuso de autoridade e deve ser declarada motivadamente na sentença.
+E) é aplicada pelo comandante.
+G: D | Art. 4º, parágrafo único.
+Q: [Estilo UNEB] Policiais que, após prender um suspeito, o obrigam a posar para fotos de imprensa em situação vexatória, cometem, em tese:
+A) fato atípico.
+B) exercício regular de direito.
+C) crime de tortura, necessariamente.
+D) apenas infração disciplinar.
+E) crime de abuso de autoridade (art. 13).
+G: E | Exibição do preso à curiosidade pública.
+Q: [Estilo UNEB] Cumprir mandado judicial de busca e apreensão domiciliar às 22 horas, sem situação de flagrante ou socorro, configura:
+A) crime de abuso de autoridade (art. 22, §1º, III).
+B) prevaricação.
+C) contravenção penal.
+D) desobediência.
+E) conduta regular, pois há mandado.
+G: A | Horário permitido: das 5h às 21h.
+Q: [Estilo UNEB] A ação penal nos crimes de abuso de autoridade é:
+A) pública condicionada à representação.
+B) pública condicionada à requisição do comandante.
+C) privada.
+D) pública incondicionada, admitida a ação privada subsidiária.
+E) exclusiva da corregedoria.
+G: D | Art. 3º.
+
+@A Estatuto da Criança e do Adolescente (Lei 8.069/90 – arts. 1º-6º, 15-18-B, 98-130, 225-258) | 4 | Item 7 do edital — abordagem de adolescentes é rotina do oficial
+@H Disposições gerais e direitos
+- **Art. 1º**: **proteção integral**. **Art. 2º**: **criança** = até **12 anos incompletos**; **adolescente** = de **12 a 18 anos**; excepcionalmente, aplica-se o ECA a pessoas de 18 a 21 anos.
+- **Art. 4º**: **prioridade absoluta** (dever da família, comunidade, sociedade e Poder Público): primazia de socorro, precedência no atendimento, preferência em políticas públicas e destinação privilegiada de recursos. **Art. 5º**: nenhuma criança ou adolescente será objeto de negligência, discriminação, exploração, violência, crueldade e opressão. **Art. 6º**: interpretação considerando a **condição peculiar de pessoa em desenvolvimento**.
+- **Arts. 15 a 18-B**: direito à liberdade (ir, vir e estar em logradouros públicos, opinião, crença, brincar, participar da vida familiar e comunitária), ao respeito (integridade física, psíquica e moral, imagem, identidade) e à dignidade. **Art. 18-A** ("Lei Menino Bernardo", 2014): direito de ser educado **sem uso de castigo físico ou tratamento cruel ou degradante**.
+@H Medidas de proteção e ato infracional
+- **Art. 98**: medidas de proteção aplicam-se quando direitos forem ameaçados ou violados por ação/omissão da sociedade ou do Estado, por falta, omissão ou abuso dos pais, ou **em razão da própria conduta**. **Art. 101**: encaminhamento aos pais, orientação e acompanhamento, matrícula escolar obrigatória, tratamento médico, **acolhimento institucional**, família acolhedora, colocação em família substituta.
+- **Art. 103**: **ato infracional** = conduta descrita como **crime ou contravenção**. **Art. 104**: são **penalmente inimputáveis os menores de 18 anos**; considera-se a idade **na data do fato**. **Art. 105**: **criança** que pratica ato infracional recebe **medidas de proteção** (art. 101) — **nunca socioeducativas**.
+- **Art. 106**: nenhum **adolescente** será privado de liberdade senão em **flagrante de ato infracional** ou por **ordem escrita e fundamentada do juiz**; tem direito à identificação dos responsáveis pela apreensão e a ser informado de seus direitos. **Art. 107**: apreensão comunicada **imediatamente ao juiz e à família**. **Art. 108**: **internação provisória** antes da sentença: máximo **45 dias**. **Art. 109**: identificação compulsória só havendo **dúvida fundada**. Transporte (art. 178): **vedado em compartimento fechado de viatura** (camburão) em condições atentatórias à dignidade.
+@H Medidas socioeducativas (art. 112) – só para adolescentes
+T| Medida | Detalhes
+T| Advertência | Admoestação verbal, reduzida a termo
+T| Obrigação de reparar o dano | Restituição, ressarcimento ou compensação
+T| Prestação de serviços à comunidade | Até **6 meses**, máximo de **8 horas semanais**
+T| Liberdade assistida | Mínimo de **6 meses**, com orientador
+T| Semiliberdade | Atividades externas; escolarização obrigatória
+T| **Internação** | Privação de liberdade; **máximo de 3 anos**; reavaliação a cada **6 meses**; liberação compulsória aos **21 anos**. Só cabe (art. 122) em: ato com **violência ou grave ameaça à pessoa**; **reiteração** de infrações graves; **descumprimento reiterado e injustificável** de medida anterior (internação-sanção até 3 meses)
+- **Remissão** (art. 126): pelo MP, antes do processo (exclusão); pelo juiz, depois (suspensão ou extinção).
+@H Crimes do ECA (arts. 225 a 244-B) que mais caem
+- **Art. 230**: privar a criança ou adolescente de liberdade, procedendo à sua **apreensão sem flagrante ou ordem escrita** do juiz. **Art. 231**: deixar a autoridade policial de **comunicar a apreensão** ao juiz e à família. **Art. 232**: submeter criança ou adolescente a **vexame ou constrangimento**. **Art. 234**: deixar de ordenar a **imediata liberação** quando ilegal a apreensão.
+- **Art. 240 a 241-E**: produção, venda, divulgação e posse de **pornografia infantojuvenil**. **Art. 243**: **vender, fornecer ou entregar bebida alcoólica** ou outros produtos que causem dependência a criança ou adolescente — **crime** (detenção de 2 a 4 anos). **Art. 244-A**: submeter à **exploração sexual**. **Art. 244-B**: **corrupção de menores** (praticar infração penal com menor de 18 ou induzi-lo a praticar) — crime **formal**.
+Q: [Estilo UNEB] Uma criança de 11 anos é flagrada furtando um celular. Segundo o ECA, a ela se aplicam:
+A) as penas do Código Penal reduzidas.
+B) nenhuma medida.
+C) somente medidas de proteção (art. 101).
+D) medidas socioeducativas, incluindo internação.
+E) prisão em flagrante e audiência de custódia.
+G: C | Art. 105.
+Q: [Estilo UNEB] A internação de adolescente, como medida socioeducativa:
+A) é aplicável a crianças.
+B) pode ser aplicada a qualquer ato infracional.
+C) tem prazo máximo de 3 anos, com reavaliação a cada 6 meses, e liberação compulsória aos 21 anos.
+D) não exige reavaliação.
+E) pode durar até 5 anos.
+G: C | Art. 121.
+Q: [Estilo UNEB] A internação provisória do adolescente, antes da sentença, não pode exceder:
+A) 45 dias.
+B) 6 meses.
+C) 90 dias.
+D) 30 dias.
+E) 10 dias.
+G: A | Art. 108.
+Q: [Estilo UNEB] O comerciante que vende cerveja a um adolescente de 16 anos comete:
+A) crime previsto no art. 243 do ECA.
+B) contravenção penal.
+C) fato atípico, se o adolescente aparentar ter 18 anos, necessariamente.
+D) mera infração administrativa.
+E) corrupção de menores do art. 218 do CP.
+G: A | Desde 2015, é crime.
+Q: [Estilo UNEB] Pelo ECA, considera-se adolescente a pessoa entre:
+A) 13 e 17 anos.
+B) 10 e 18 anos.
+C) 14 e 18 anos.
+D) 12 e 18 anos.
+E) 12 e 21 anos.
+G: D | Art. 2º.
+
+@A Crimes de racismo (Lei 7.716/89) e Estatuto da Pessoa com Deficiência (Lei 13.146/15) | 3 | Itens 8 e 9 do edital
+@H Lei 7.716/1989 (Lei do Racismo)
+- Pune os crimes resultantes de **discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional**. Crimes **inafiançáveis e imprescritíveis** (art. 5º, XLII, CF).
+- Condutas típicas: impedir ou obstar acesso a cargo público ou emprego; recusar atendimento em estabelecimento comercial, hotel, restaurante, clube, escola; impedir acesso a transportes, elevadores ou entradas sociais.
+- **Art. 2º-A (Lei 14.532/2023)**: **injúria racial** – injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional: reclusão de **2 a 5 anos** e multa. Passou a ser **espécie de racismo** (inafiançável e imprescritível – STF já reconhecia).
+- **Art. 20**: **praticar, induzir ou incitar** a discriminação ou preconceito: reclusão de 1 a 3 anos; **2 a 5 anos** se por meio de comunicação social ou **redes sociais**; fabricar ou divulgar símbolos nazistas para fins de divulgação do nazismo: 2 a 5 anos.
+- **Efeitos**: perda do cargo ou função pública para o servidor (art. 16), declarada motivadamente. O STF (ADO 26/2019) enquadrou a **homotransfobia** nos crimes da Lei 7.716.
+@H Estatuto da Pessoa com Deficiência (arts. 1º a 13 e 88 a 91)
+- **Art. 2º**: pessoa com deficiência = quem tem **impedimento de longo prazo** de natureza física, mental, intelectual ou sensorial, o qual, em **interação com uma ou mais barreiras**, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições.
+- **Art. 4º**: igualdade de oportunidades e vedação de discriminação, inclusive a **recusa de adaptações razoáveis**. **Art. 6º**: a deficiência **não afeta a plena capacidade civil** (casar, ter filhos, exercer guarda e adotar). **Art. 9º**: **atendimento prioritário** (socorro, serviços públicos, tramitação processual etc.).
+T| Crime | Conduta | Pena
+T| Art. 88 | **Praticar, induzir ou incitar discriminação** de pessoa em razão de sua deficiência | Reclusão de 1 a 3 anos e multa (+1/3 se a vítima estiver sob cuidado do agente; 2 a 5 anos por meio de comunicação)
+T| Art. 89 | **Apropriar-se ou desviar** bens, proventos, pensão ou benefício da pessoa com deficiência | Reclusão de 1 a 4 anos e multa
+T| Art. 90 | **Abandonar** pessoa com deficiência em hospitais, casas de saúde ou congêneres, ou não prover suas necessidades básicas | Reclusão de 6 meses a 3 anos e multa
+T| Art. 91 | **Reter ou utilizar cartão magnético** ou documento da pessoa com deficiência para obter vantagem | Detenção de 6 meses a 2 anos e multa
+Q: [Estilo UNEB] Desde a Lei 14.532/2023, a injúria racial:
+A) foi revogada.
+B) passou a integrar a Lei 7.716/89 como espécie de racismo, com pena de reclusão de 2 a 5 anos.
+C) passou a ser contravenção penal.
+D) é crime de ação privada.
+E) prescreve em 2 anos.
+G: B | Art. 2º-A da Lei 7.716/89.
+Q: [Estilo UNEB] Incitar, em rede social, a discriminação por raça ou religião configura:
+A) crime de difamação.
+B) apenas infração civil.
+C) fato atípico, pela liberdade de expressão.
+D) crime da Lei 7.716/89 (art. 20), com pena aumentada por ter sido praticado em rede social.
+E) contravenção da Lei 7.437/85.
+G: D | Art. 20, §2º.
+Q: [Estilo UNEB] Segundo o Estatuto da Pessoa com Deficiência, a deficiência:
+A) não afeta a plena capacidade civil da pessoa.
+B) impede a adoção.
+C) impede o casamento.
+D) torna a pessoa absolutamente incapaz.
+E) exige curatela em todos os casos.
+G: A | Art. 6º.
+Q: [Estilo UNEB] O filho que se apropria da aposentadoria do pai com deficiência comete crime previsto no:
+A) Estatuto do Idoso, exclusivamente.
+B) art. 21 da LCP.
+C) art. 89 do Estatuto da Pessoa com Deficiência.
+D) art. 155 do CP (furto) apenas.
+E) art. 243 do ECA.
+G: C | Apropriação ou desvio de benefício da pessoa com deficiência.
+Q: [Estilo UNEB] Os crimes de racismo são, segundo a CF:
+A) de ação privada.
+B) inafiançáveis e imprescritíveis.
+C) contravenções penais.
+D) afiançáveis e prescritíveis.
+E) insuscetíveis de graça, mas prescritíveis.
+G: B | Art. 5º, XLII.
+
+@A Tortura (Lei 9.455/97) e Estatuto da Pessoa Idosa (Lei 10.741/03 – arts. 1º a 10) | 4 | Itens 10 e 11 do edital
+@H Lei de Tortura
+T| Espécie | Conduta (art. 1º) | Pena
+T| Tortura-prova | Constranger alguém com violência ou grave ameaça, causando sofrimento físico ou mental, **para obter informação, declaração ou confissão** | Reclusão de 2 a 8 anos
+T| Tortura-crime | ... **para provocar ação ou omissão de natureza criminosa** | 2 a 8 anos
+T| Tortura-discriminação | ... **em razão de discriminação racial ou religiosa** | 2 a 8 anos
+T| Tortura-castigo | **Submeter alguém sob sua guarda, poder ou autoridade**, com violência ou grave ameaça, a **intenso sofrimento** físico ou mental, **como forma de aplicar castigo pessoal ou medida preventiva** | 2 a 8 anos
+T| Tortura do preso (§1º) | Submeter **pessoa presa** ou sujeita a medida de segurança a sofrimento físico ou mental por ato **não previsto em lei** | 2 a 8 anos
+T| **Omissão** (§2º) | Quem **se omite** diante dessas condutas, **quando tinha o dever de evitá-las ou apurá-las** | **Detenção de 1 a 4 anos**
+- Qualificadoras (§3º): lesão grave ou gravíssima – 4 a 10 anos; **morte** – 8 a 16 anos. **Aumento de 1/6 a 1/3** (§4º): crime cometido **por agente público**; contra criança, gestante, pessoa com deficiência, adolescente ou maior de 60; mediante sequestro.
+- **§5º**: a condenação acarreta a **perda do cargo, função ou emprego público** e a **interdição para seu exercício pelo dobro do prazo da pena** — efeito **automático**. **§6º**: crime **inafiançável e insuscetível de graça ou anistia**. **§7º**: regime **inicial fechado** (salvo na omissão). **Art. 2º**: aplica-se a lei brasileira ainda que o crime não tenha ocorrido no Brasil, se a vítima é brasileira ou o agente está sob jurisdição brasileira.
+@H Estatuto da Pessoa Idosa (arts. 1º a 10)
+- **Art. 1º**: pessoas com idade **igual ou superior a 60 anos**. **Art. 2º**: gozo de todos os direitos fundamentais. **Art. 3º**: obrigação da família, comunidade, sociedade e Poder Público de assegurar, **com absoluta prioridade**, a efetivação dos direitos. A prioridade inclui **atendimento preferencial imediato e individualizado**, preferência em políticas públicas e destinação privilegiada de recursos; **entre os idosos, prioridade especial aos maiores de 80 anos** (§2º).
+- **Art. 4º**: nenhuma pessoa idosa será objeto de negligência, discriminação, violência, crueldade ou opressão. **Art. 6º**: **todo cidadão tem o dever de comunicar** à autoridade competente qualquer violação que tenha testemunhado. **Art. 8º**: o envelhecimento é **direito personalíssimo**. **Art. 10**: liberdade, respeito e dignidade (inclusive faculdade de ir e vir, opinião, crença, participação na vida familiar e política).
+- O nome oficial passou a ser **Estatuto da Pessoa Idosa** (Lei 14.423/2022).
+Q: [Estilo UNEB] Policiais que agridem um preso para obter sua confissão cometem:
+A) tortura-prova, com aumento de pena por serem agentes públicos.
+B) abuso de autoridade apenas.
+C) constrangimento ilegal.
+D) lesão corporal simples.
+E) exercício regular de direito.
+G: A | Art. 1º, I, "a", e §4º, I.
+Q: [Estilo UNEB] O oficial que presencia a tortura de um preso por subordinados e nada faz, tendo o dever de evitá-la:
+A) comete apenas transgressão disciplinar.
+B) responde como autor da tortura com pena de 2 a 8 anos, obrigatoriamente.
+C) comete prevaricação, exclusivamente.
+D) não responde por nada.
+E) responde pela omissão prevista no art. 1º, §2º (detenção de 1 a 4 anos).
+G: E | Omissão imprópria tipificada de forma autônoma.
+Q: [Estilo UNEB] A condenação por crime de tortura acarreta:
+A) perda do cargo e interdição para seu exercício pelo dobro do prazo da pena aplicada, como efeito automático.
+B) nenhuma consequência administrativa.
+C) suspensão do cargo por 6 meses.
+D) perda do cargo apenas se houver reincidência.
+E) transferência para a reserva remunerada.
+G: A | Art. 1º, §5º.
+Q: [Estilo UNEB] O Estatuto da Pessoa Idosa considera pessoa idosa aquela com idade:
+A) igual ou superior a 80 anos.
+B) igual ou superior a 65 anos.
+C) superior a 70 anos.
+D) igual ou superior a 60 anos.
+E) acima de 55 anos.
+G: D | Art. 1º (com prioridade especial aos maiores de 80).
+Q: [Estilo UNEB] O crime de tortura é, segundo a lei:
+A) afiançável e passível de anistia.
+B) de menor potencial ofensivo.
+C) inafiançável e insuscetível de graça ou anistia.
+D) de ação privada.
+E) imprescritível e afiançável.
+G: C | Art. 1º, §6º; art. 5º, XLIII, CF.
+
+@A Lei Maria da Penha (Lei 11.340/06) | 4 | Item 12 do edital — ocorrência mais comum da rotina policial
+- **Art. 5º**: violência doméstica e familiar contra a mulher = qualquer ação ou omissão **baseada no gênero** que cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial: **I – no âmbito da unidade doméstica** (inclusive pessoas esporadicamente agregadas); **II – no âmbito da família**; **III – em qualquer relação íntima de afeto**, **independentemente de coabitação**. Parágrafo único: **independem de orientação sexual** (protege também mulheres em relações homoafetivas; o STJ admite mulheres trans).
+- **Art. 7º – Formas**: **física**, **psicológica**, **sexual**, **patrimonial** (reter, subtrair, destruir objetos, documentos, recursos) e **moral** (calúnia, difamação, injúria).
+- **Atendimento policial**: atendimento preferencialmente por **servidoras do sexo feminino** (art. 10-A); a autoridade deve garantir proteção, encaminhar a ofendida a hospital/IML, fornecer transporte para abrigo, acompanhá-la para retirar pertences, informá-la de seus direitos (art. 11).
+- **Art. 12-C – Afastamento imediato do agressor** do lar, havendo risco atual à vida ou à integridade: pela **autoridade judicial**; pelo **delegado**, quando o município não for sede de comarca; ou pelo **policial**, quando o município não for sede de comarca e **não houver delegado disponível** — o juiz deve ser comunicado em **24 horas**.
+- **Medidas protetivas que obrigam o agressor** (art. 22): suspensão da posse ou restrição do **porte de armas**; **afastamento do lar**; proibição de aproximação e de contato com a ofendida, familiares e testemunhas; restrição de visitas aos filhos; alimentos provisórios; comparecimento a programas de reeducação. Podem ser concedidas **independentemente de tipificação penal, de inquérito ou de registro de ocorrência**.
+- **Art. 24-A**: **descumprir medida protetiva** é **crime**: reclusão de **2 a 5 anos** e multa (Lei 14.994/2024); só o juiz pode conceder fiança.
+- **Art. 17**: vedada a aplicação de **pena de cesta básica**, prestação pecuniária ou **multa isolada**. **Art. 41**: **não se aplica a Lei 9.099/95** (sem transação penal ou suspensão condicional do processo).
+- Súmulas do STJ: **542** (lesão corporal em violência doméstica = ação **pública incondicionada**); **589** (inaplicável o princípio da insignificância); **600** (não exige coabitação); **536** (sem suspensão condicional do processo e transação penal).
+Q: [Estilo UNEB] Para a Lei Maria da Penha, a violência praticada pelo ex-namorado, que nunca morou com a vítima:
+A) aplica-se apenas se houver filhos.
+B) aplica-se apenas se o namoro durou mais de 2 anos.
+C) não se aplica, pois exige coabitação.
+D) aplica-se, pois basta a relação íntima de afeto, independentemente de coabitação.
+E) aplica-se apenas à violência física.
+G: D | Art. 5º, III, e Súmula 600 STJ.
+Q: [Estilo UNEB] Destruir documentos pessoais e o celular da companheira configura violência:
+A) sexual.
+B) psicológica.
+C) patrimonial.
+D) física.
+E) moral.
+G: C | Art. 7º, IV.
+Q: [Estilo UNEB] Em município que não é sede de comarca, sem delegado disponível, verificado risco atual à vida da mulher, o agressor pode ser afastado do lar:
+A) somente pelo juiz.
+B) pelo policial, com comunicação ao juiz em 24 horas.
+C) pelo Conselho Tutelar.
+D) pelo prefeito.
+E) não pode ser afastado.
+G: B | Art. 12-C, III.
+Q: [Estilo UNEB] Nos crimes praticados com violência doméstica e familiar contra a mulher:
+A) a lesão leve depende de representação.
+B) a pena é sempre de multa.
+C) é vedada a aplicação de pena de cesta básica ou multa isolada, e não se aplica a Lei 9.099/95.
+D) aplica-se o princípio da insignificância.
+E) aplica-se a transação penal da Lei 9.099/95.
+G: C | Arts. 17 e 41.
+Q: [Estilo UNEB] Descumprir medida protetiva de urgência deferida com base na Lei Maria da Penha é:
+A) fato atípico.
+B) crime, punido com reclusão de 2 a 5 anos e multa.
+C) contravenção penal.
+D) infração administrativa.
+E) crime de desobediência do art. 330 do CP.
+G: B | Art. 24-A (redação da Lei 14.994/2024).
+
+@A Lei de Drogas (Lei 11.343/06 – arts. 1º a 4º e 33 a 39) | 4 | Item 13 do edital
+- **Art. 1º**: institui o **SISNAD** (Sistema Nacional de Políticas Públicas sobre Drogas); prescreve medidas de **prevenção** do uso indevido, **atenção e reinserção social** de usuários, e **repressão** à produção e ao tráfico. Parágrafo único: **drogas** são as substâncias ou produtos capazes de causar dependência, **especificados em lei ou relacionados em listas** atualizadas pelo Poder Executivo da União (Portaria SVS/MS 344/98) — **norma penal em branco**.
+- **Art. 2º**: proibidos em todo o território o plantio, cultura, colheita e exploração de vegetais dos quais possam ser extraídas drogas, ressalvada autorização legal e o **uso estritamente ritualístico-religioso** (ex.: ayahuasca). **Art. 3º e 4º**: finalidades e princípios do SISNAD (respeito aos direitos fundamentais, diversidade, intersetorialidade, responsabilidade compartilhada).
+- (Contexto) **Art. 28 – porte para consumo pessoal**: não prevê prisão (advertência, prestação de serviços, medida educativa). O STF (RE 635.659, 2024) fixou que portar até **40 g de maconha** (ou 6 plantas fêmeas) presume uso pessoal, sendo ilícito **administrativo** e não penal.
+T| Art. | Crime | Pena
+T| **33, caput** | **Tráfico**: importar, exportar, remeter, preparar, produzir, fabricar, adquirir, vender, expor à venda, oferecer, **ter em depósito**, transportar, **trazer consigo**, guardar, prescrever, ministrar, entregar a consumo ou **fornecer drogas, ainda que gratuitamente**, sem autorização (18 verbos) | Reclusão de **5 a 15 anos** e 500 a 1.500 dias-multa. Equiparado a **hediondo**
+T| 33, §2º | **Induzir, instigar ou auxiliar** alguém ao uso indevido | Detenção de 1 a 3 anos
+T| 33, §3º | **Oferecer droga eventualmente e sem objetivo de lucro** a pessoa de seu relacionamento, **para juntos a consumirem** | Detenção de 6 meses a 1 ano (menor potencial ofensivo)
+T| 33, §4º | **Tráfico privilegiado**: agente **primário, de bons antecedentes**, que não se dedica a atividades criminosas nem integra organização criminosa | Redução de **1/6 a 2/3**; **não é hediondo**
+T| 34 | Fabricar, adquirir, possuir maquinário, aparelho ou instrumento destinado à produção de drogas | Reclusão de 3 a 10 anos
+T| 35 | **Associação para o tráfico**: associarem-se **2 ou mais pessoas** para praticar, reiteradamente ou não, os crimes dos arts. 33 e 34 | Reclusão de 3 a 10 anos (não é hediondo; exige estabilidade e permanência)
+T| 36 | **Financiar ou custear** o tráfico | Reclusão de 8 a 20 anos
+T| 37 | **Colaborar como informante** de grupo ou associação de tráfico | Reclusão de 2 a 6 anos
+T| 38 | **Prescrever ou ministrar culposamente** drogas em dose excessiva ou sem necessidade | Detenção de 6 meses a 2 anos
+T| 39 | **Conduzir embarcação ou aeronave** após consumo de drogas, expondo a dano potencial | Detenção de 6 meses a 3 anos + apreensão do veículo e cassação da habilitação
+Q: [Estilo UNEB] O conceito de "drogas" na Lei 11.343/06 depende de listas elaboradas pelo Poder Executivo da União. Por isso, o tipo penal do tráfico é classificado como:
+A) crime de mão própria.
+B) contravenção penal.
+C) tipo aberto culposo.
+D) norma penal em branco.
+E) norma penal incompleta inconstitucional.
+G: D | Complementada pela Portaria SVS/MS 344/98.
+Q: [Estilo UNEB] Entregar droga gratuitamente a terceiro, sem autorização, configura:
+A) tráfico de drogas (art. 33), pois a lei pune o fornecimento "ainda que gratuitamente".
+B) uso compartilhado sempre.
+C) fato atípico, pois não houve venda.
+D) associação para o tráfico.
+E) contravenção penal.
+G: A | Ressalvada a hipótese do §3º (oferta eventual a pessoa do relacionamento para consumo conjunto).
+Q: [Estilo UNEB] Para a associação para o tráfico (art. 35), exige-se a reunião de, no mínimo:
+A) 5 pessoas.
+B) 3 pessoas.
+C) 4 pessoas.
+D) 1 pessoa.
+E) 2 pessoas, com estabilidade e permanência.
+G: E | Diferente da associação criminosa do CP (3) e da organização criminosa (4).
+Q: [Estilo UNEB] O tráfico privilegiado (art. 33, §4º):
+A) é sinônimo de porte para consumo.
+B) permite redução de 1/6 a 2/3 para agente primário, de bons antecedentes, que não se dedique a atividades criminosas nem integre organização criminosa, e não é considerado hediondo.
+C) é hediondo.
+D) se aplica a qualquer reincidente.
+E) transforma o crime em contravenção.
+G: B | Entendimento do STF e art. 112, §5º, da LEP.
+Q: [Estilo UNEB] O agente que atua como "olheiro", informando a chegada da polícia a um grupo de traficantes, comete o crime de:
+A) colaboração como informante (art. 37).
+B) favorecimento pessoal.
+C) fato atípico.
+D) tráfico (art. 33).
+E) financiamento (art. 36).
+G: A | Reclusão de 2 a 6 anos (desde que não integre a associação).

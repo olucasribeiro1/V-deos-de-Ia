@@ -1,0 +1,458 @@
+@D Direito Penal (Código Penal) | #5c1a1a | 3 questões na PM 2025 e 2 no BM 2025 · sempre em forma de caso: "o soldado X fez Y — qual crime?"
+
+@A Aplicação da lei penal: no tempo e no espaço | 4 | BM 2025, Q71 (irretroatividade da lei mais severa)
+@H Princípios
+- **Legalidade/reserva legal e anterioridade** (art. 1º CP e art. 5º, XXXIX, CF): não há crime sem lei **anterior** que o defina, nem pena sem prévia cominação legal.
+- **Irretroatividade da lei mais grave** e **retroatividade da lei mais benéfica** (art. 5º, XL, CF; art. 2º CP).
+@H Lei penal no tempo
+T| Situação | Nome | Consequência
+T| Lei nova deixa de considerar o fato crime | **Abolitio criminis** (art. 2º, caput) | Cessam a execução e os efeitos **penais** da sentença (os efeitos civis permanecem); retroage mesmo após o trânsito em julgado
+T| Lei nova mais benéfica | **Novatio legis in mellius** (art. 2º, par. único) | **Retroage** sempre, mesmo após condenação definitiva
+T| Lei nova mais grave | **Novatio legis in pejus** | **Não retroage** (irretroatividade)
+T| Lei nova cria crime | **Novatio legis incriminadora** | Não retroage
+T| Lei excepcional ou temporária | Art. 3º | **Ultra-atividade**: aplica-se aos fatos praticados durante sua vigência, mesmo depois de revogada
+- **Tempo do crime** (art. 4º): **teoria da atividade** – considera-se praticado o crime no **momento da ação ou omissão**, ainda que outro seja o momento do resultado. (Mnemônico **LUTA**: **L**ugar = **U**biquidade; **T**empo = **A**tividade.)
+- Crime **permanente ou continuado**: aplica-se a lei mais grave se sua vigência é anterior à cessação da permanência ou da continuidade (**Súmula 711 STF**).
+@H Lei penal no espaço
+- **Territorialidade temperada** (art. 5º): aplica-se a lei brasileira ao crime cometido no território nacional, sem prejuízo de tratados. **Território por extensão**: embarcações e aeronaves **públicas** brasileiras onde quer que estejam; **privadas** brasileiras em alto-mar ou no espaço aéreo correspondente.
+- **Lugar do crime** (art. 6º): **ubiquidade** – onde ocorreu a ação/omissão **ou** onde se produziu ou deveria produzir-se o resultado.
+- **Extraterritorialidade** (art. 7º): **incondicionada** – crimes contra a **vida ou a liberdade do Presidente**; contra o patrimônio ou a fé pública da União, Estados, DF, Municípios, empresas públicas, autarquias etc.; contra a **administração pública por quem está a seu serviço**; **genocídio** por brasileiro ou domiciliado no Brasil. **Condicionada** – crimes que por tratado o Brasil se obrigou a reprimir; praticados **por brasileiro**; em aeronaves/embarcações brasileiras privadas no estrangeiro e lá não julgados; e por estrangeiro contra brasileiro fora do Brasil (com requisitos extras).
+Q: [UNEB 2025 – BM, Q71] Um bombeiro militar cometeu um crime em 2022, mas foi julgado em 2024, quando uma nova lei mais severa entrou em vigor. Qual princípio deve ser aplicado?
+A) Territorialidade.
+B) Retroatividade da lei penal mais benéfica.
+C) Irretroatividade da lei penal.
+D) Legalidade absoluta.
+E) Anterioridade.
+G: C | A lei mais grave não alcança fatos anteriores; aplica-se a lei da época do fato.
+Q: [Estilo UNEB] Uma lei nova deixa de considerar crime determinada conduta. Quem já foi condenado definitivamente por ela:
+A) perde também os efeitos civis da condenação, como o dever de indenizar.
+B) só é beneficiado se ainda não houver trânsito em julgado.
+C) terá apenas a pena reduzida.
+D) é beneficiado pela abolitio criminis: cessam a execução e os efeitos penais da sentença.
+E) continua cumprindo a pena.
+G: D | Art. 2º do CP; os efeitos civis permanecem.
+Q: [Estilo UNEB] Quanto ao tempo do crime, o Código Penal adotou a teoria:
+A) da ubiquidade.
+B) da consumação.
+C) da atividade.
+D) do resultado.
+E) mista.
+G: C | Art. 4º. Ubiquidade é para o lugar (art. 6º).
+Q: [Estilo UNEB] A lei temporária, após o fim de sua vigência:
+A) continua a ser aplicada aos fatos praticados durante sua vigência (ultra-atividade).
+B) retroage para fatos anteriores.
+C) não pode mais ser aplicada.
+D) depende de nova lei para ser aplicada.
+E) é considerada abolitio criminis.
+G: A | Art. 3º.
+Q: [Estilo UNEB] Um crime contra a vida do Presidente da República cometido no exterior:
+A) depende de requisição do Ministro da Justiça.
+B) sujeita-se à lei brasileira de forma incondicionada (extraterritorialidade incondicionada).
+C) não pode ser julgado no Brasil.
+D) é julgado apenas pelo país onde ocorreu.
+E) só será julgado se o agente entrar no Brasil.
+G: B | Art. 7º, I, "a".
+
+@A Teoria do crime: elementos, consumação, tentativa, desistência, arrependimentos e crime impossível | 4 | Itens 2.1 a 2.5 do edital
+- **Conceito analítico** (teoria tripartida): crime é fato **típico**, **ilícito** (antijurídico) e **culpável**.
+- **Fato típico**: conduta (dolosa ou culposa; ação ou omissão) + resultado + nexo causal + tipicidade. **Dolo direto** (quer o resultado) e **eventual** (assume o risco). **Culpa**: imprudência, negligência ou imperícia; consciente (prevê e acredita que não acontecerá) × inconsciente.
+- **Iter criminis**: cogitação → preparação → **execução** → consumação (→ exaurimento). Cogitação e, em regra, preparação **não são puníveis**.
+@H Consumação e tentativa (art. 14)
+- **Consumado**: reúnem-se todos os elementos da definição legal. **Tentado**: **iniciada a execução**, não se consuma **por circunstâncias alheias à vontade do agente**. Pena da tentativa: a do crime consumado **diminuída de 1/3 a 2/3** (quanto mais perto da consumação, menor a redução).
+- **Não admitem tentativa**: culposos, preterdolosos, **contravenções** (art. 4º LCP), omissivos próprios, habituais, unissubsistentes (ex.: injúria verbal).
+@H "Pontes" (arts. 15 a 17)
+T| Instituto | O que acontece | Consequência
+T| **Desistência voluntária** (art. 15) | O agente, **podendo prosseguir**, **desiste** de continuar a execução | Responde só pelos atos já praticados ("ponte de ouro")
+T| **Arrependimento eficaz** (art. 15) | O agente **esgota** a execução, mas **age para impedir o resultado** e consegue | Responde só pelos atos já praticados
+T| **Arrependimento posterior** (art. 16) | Crime **sem violência ou grave ameaça**; o agente **repara o dano ou restitui a coisa** voluntariamente **até o recebimento da denúncia ou queixa** | Pena **reduzida de 1/3 a 2/3** ("ponte de prata")
+T| **Crime impossível** (art. 17) | **Ineficácia absoluta do meio** (arma de brinquedo para matar; veneno inócuo) ou **absoluta impropriedade do objeto** (matar quem já está morto) | **Não se pune** a tentativa (fato atípico)
+- Fórmula de Frank: "posso prosseguir, mas não quero" = **desistência**; "quero prosseguir, mas não posso" = **tentativa**.
+- **Súmula 145 STF**: não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação (flagrante preparado = crime impossível). **Súmula 567 STJ**: sistema de vigilância ou segurança no estabelecimento **não torna impossível** o furto.
+Q: [Estilo UNEB] João dispara contra Pedro com intenção de matar, mas, arrependido, leva-o imediatamente ao hospital, e Pedro sobrevive com lesões leves. João:
+A) responde por tentativa de homicídio.
+B) tem a pena reduzida de 1/3 a 2/3 pelo arrependimento posterior.
+C) responde apenas pela lesão corporal, por arrependimento eficaz.
+D) não responde por nada.
+E) responde por homicídio consumado.
+G: C | Esgotou a execução e impediu o resultado: responde pelos atos praticados.
+Q: [Estilo UNEB] O ladrão começa a arrombar uma casa, mas foge ao ouvir a sirene da viatura. Há:
+A) crime impossível.
+B) tentativa, pois a interrupção ocorreu por circunstância alheia à sua vontade.
+C) desistência voluntária.
+D) fato atípico.
+E) arrependimento eficaz.
+G: B | "Queria prosseguir, mas não pôde."
+Q: [Estilo UNEB] Após furtar um celular, o agente devolve-o voluntariamente à vítima antes do recebimento da denúncia. Aplica-se:
+A) arrependimento eficaz.
+B) perdão judicial obrigatório.
+C) desistência voluntária, com extinção da punibilidade.
+D) arrependimento posterior, com redução da pena de 1/3 a 2/3.
+E) crime impossível.
+G: D | Crime sem violência, reparação até o recebimento da denúncia.
+Q: [Estilo UNEB] Alguém tenta matar outra pessoa com uma arma de brinquedo, acreditando ser verdadeira. Trata-se de:
+A) homicídio culposo.
+B) tentativa de homicídio.
+C) arrependimento eficaz.
+D) desistência voluntária.
+E) crime impossível por absoluta ineficácia do meio.
+G: E | Art. 17.
+Q: [Estilo UNEB] A pena da tentativa, em regra, é:
+A) inexistente.
+B) a do crime consumado, diminuída de 1/3 a 2/3.
+C) igual à do crime consumado.
+D) aumentada de 1/3.
+E) a metade da do crime consumado, sempre.
+G: B | Art. 14, parágrafo único.
+
+@A Excludentes de ilicitude e de culpabilidade | 5 | Item 2.6 do edital — essencial para a atuação policial
+@H Excludentes de ilicitude (art. 23)
+T| Excludente | Requisitos | Exemplo
+T| **Estado de necessidade** (art. 24) | Perigo **atual**, não provocado voluntariamente pelo agente, a direito próprio ou alheio, cujo sacrifício não era razoável exigir; inevitável de outro modo. **Não pode alegar quem tem o dever legal de enfrentar o perigo** (bombeiro, policial) | Arrombar porta para salvar pessoa de incêndio
+T| **Legítima defesa** (art. 25) | Repelir **injusta agressão, atual ou iminente**, a direito seu ou de outrem, usando **moderadamente** os **meios necessários**. Parágrafo único: também em legítima defesa o **agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém** durante a prática de crimes | Policial atira em quem aponta arma contra refém
+T| **Estrito cumprimento do dever legal** | Agente público cumpre dever imposto por **lei**, sem excessos | Policial cumpre mandado de prisão com uso moderado de força
+T| **Exercício regular de direito** | Conduta autorizada pelo ordenamento | Prisão em flagrante por particular; lutas esportivas; intervenções médicas
+- **Excesso** (doloso ou culposo) é punível em todas as excludentes (art. 23, parágrafo único).
+@H Excludentes de culpabilidade (isentam de pena)
+- **Inimputabilidade**: doença mental ou desenvolvimento mental incompleto/retardado que torne o agente **inteiramente incapaz** de entender o caráter ilícito (art. 26; se parcialmente incapaz, pena reduzida de 1/3 a 2/3); **menores de 18 anos** (art. 27 – ficam sujeitos ao ECA); **embriaguez completa, proveniente de caso fortuito ou força maior** (art. 28, §1º).
+- **Não excluem** a imputabilidade: **emoção e paixão** (art. 28, I) e a **embriaguez voluntária ou culposa** (actio libera in causa).
+- **Erro de proibição inevitável** (art. 21): o agente não conhecia a ilicitude e não tinha como conhecer → isento; se evitável, pena reduzida de 1/6 a 1/3.
+- **Coação moral irresistível** e **obediência hierárquica a ordem não manifestamente ilegal** de superior (art. 22): só é punível o **autor da coação ou da ordem**. Se a ordem for **manifestamente ilegal**, subordinado e superior respondem.
+!> **Coação física** irresistível exclui a **conduta** (fato atípico); **coação moral** irresistível exclui a **culpabilidade**. E o **bombeiro não pode invocar estado de necessidade** para se recusar a enfrentar o perigo inerente à função.
+Q: [Estilo UNEB] Um policial, durante assalto com refém, atinge o criminoso que apontava a arma para a cabeça da vítima. Pelo Código Penal, o policial agiu em:
+A) obediência hierárquica.
+B) estado de necessidade.
+C) crime de homicídio doloso sem excludente.
+D) exercício regular de direito.
+E) legítima defesa, conforme previsão expressa para agentes de segurança pública que repelem agressão a vítima mantida refém.
+G: E | Art. 25, parágrafo único (Pacote Anticrime).
+Q: [Estilo UNEB] Um soldado cumpre ordem de superior que não era manifestamente ilegal e, assim, comete um crime. Pelo CP:
+A) só o soldado responde.
+B) nenhum responde.
+C) a pena de ambos é reduzida de metade.
+D) só é punível o autor da ordem.
+E) ambos respondem igualmente.
+G: D | Art. 22.
+Q: [Estilo UNEB] NÃO exclui a imputabilidade penal:
+A) a embriaguez completa por força maior.
+B) a doença mental que torne o agente inteiramente incapaz.
+C) a emoção ou a paixão.
+D) a embriaguez completa por caso fortuito.
+E) a menoridade (menos de 18 anos).
+G: C | Art. 28, I.
+Q: [Estilo UNEB] São requisitos da legítima defesa:
+A) qualquer agressão, mesmo justa.
+B) agressão futura e certa.
+C) perigo atual não provocado e inevitabilidade.
+D) apenas agressão a direito próprio.
+E) injusta agressão, atual ou iminente, a direito próprio ou alheio, repelida com uso moderado dos meios necessários.
+G: E | Art. 25.
+Q: [Estilo UNEB] Bombeiro que se recusa a entrar em prédio em chamas para salvar vítima, alegando estado de necessidade:
+A) não pode alegar estado de necessidade, pois tem o dever legal de enfrentar o perigo.
+B) age em exercício regular de direito.
+C) está sempre isento de responsabilidade.
+D) age em legítima defesa.
+E) está amparado pela excludente.
+G: A | Art. 24, §1º (risco inerente à função — o que não significa exigir ato suicida).
+
+@A Crimes contra a pessoa: homicídio, feminicídio, lesão corporal e crimes contra a honra | 4 | Item 3 do edital
+@H Homicídio (art. 121) e feminicídio (art. 121-A)
+- **Simples**: matar alguém – reclusão de **6 a 20 anos**.
+- **Privilegiado** (§1º): relevante valor social ou moral, ou **sob domínio de violenta emoção, logo em seguida a injusta provocação da vítima** – redução de 1/6 a 1/3.
+- **Qualificado** (§2º, reclusão de **12 a 30 anos**, hediondo): motivo **torpe** ou **fútil**; meio cruel (veneno, fogo, explosivo, asfixia, tortura) ou de perigo comum; traição, emboscada, dissimulação ou recurso que dificulte a defesa; para assegurar a execução, ocultação ou impunidade de outro crime; **contra autoridade ou agente das Forças Armadas, polícias e bombeiros, no exercício da função ou em decorrência dela, ou contra seu cônjuge ou parente até o 3º grau** (inciso VII); com emprego de arma de uso restrito ou proibido; contra menor de 14 anos.
+- **Culposo** (§3º): detenção de 1 a 3 anos. **Perdão judicial** (§5º) se as consequências atingirem o agente de forma tão grave que a pena se torne desnecessária.
+- **Feminicídio** (art. 121-A, incluído pela **Lei 14.994/2024**, o "pacote antifeminicídio"): **matar mulher por razões da condição do sexo feminino** – reclusão de **20 a 40 anos** (a maior pena do CP). Há razões da condição do sexo feminino quando envolve **violência doméstica e familiar** ou **menosprezo ou discriminação à condição de mulher**. É crime **hediondo**.
+@H Lesão corporal (art. 129)
+T| Espécie | Hipóteses | Pena
+T| Leve (caput) | Ofender a integridade corporal ou a saúde de outrem | Detenção de 3 meses a 1 ano
+T| Grave (§1º) | **Incapacidade para ocupações habituais por mais de 30 dias**; perigo de vida; debilidade permanente de membro, sentido ou função; aceleração de parto | Reclusão de 1 a 5 anos
+T| Gravíssima (§2º) | Incapacidade **permanente** para o trabalho; enfermidade incurável; **perda ou inutilização** de membro, sentido ou função; deformidade permanente; aborto | Reclusão de 2 a 8 anos
+T| Seguida de morte (§3º) | Morte não querida nem assumida (preterdolo) | Reclusão de 4 a 12 anos
+- §9º: violência doméstica (geral). §12: lesão contra **agentes de segurança pública, militares** e seus parentes, no exercício ou em razão da função → pena **aumentada de 1/3 a 2/3**. §13: lesão contra a **mulher por razões da condição do sexo feminino** → reclusão de 2 a 5 anos (Lei 14.994/2024).
+@H Crimes contra a honra
+T| Crime | Conduta | Honra | Exceção da verdade
+T| **Calúnia** (art. 138) | Imputar falsamente a alguém **fato definido como crime** | Objetiva (reputação) | **Admitida** (em regra)
+T| **Difamação** (art. 139) | Imputar **fato ofensivo à reputação** (não criminoso) | Objetiva | Só se o ofendido é **funcionário público** e a ofensa é relativa às suas funções
+T| **Injúria** (art. 140) | Ofender a **dignidade ou o decoro** (xingamento, qualidade negativa – não é fato) | Subjetiva (autoestima) | Não admitida
+- Calúnia e difamação consumam-se quando **terceiro** toma conhecimento; injúria, quando **a vítima** toma conhecimento. Injúria qualificada por **religião, condição de idoso ou deficiência**: reclusão de 1 a 3 anos (§3º). A injúria **racial** passou a ser crime de **racismo** (Lei 7.716/89, art. 2º-A, pela Lei 14.532/2023).
+- **Aumento de 1/3** (art. 141): contra o Presidente ou chefe de governo estrangeiro; contra **funcionário público em razão das funções**; na presença de várias pessoas ou por meio que facilite a divulgação; contra criança, adolescente, idoso ou pessoa com deficiência (exceto na injúria). Redes sociais: pena **triplicada** (§2º).
+- **Retratação** antes da sentença isenta de pena na calúnia e na difamação (art. 143). Ação penal: em regra **privada**; **pública condicionada à representação** quando contra funcionário público em razão das funções (Súmula 714 STF: legitimidade concorrente).
+Q: [Estilo UNEB] Um morador afirma falsamente, em uma reunião, que o sargento do bairro "recebeu propina do tráfico na semana passada". O crime é:
+A) desacato.
+B) difamação.
+C) ameaça.
+D) injúria.
+E) calúnia.
+G: E | Imputação falsa de fato definido como crime (corrupção passiva).
+Q: [Estilo UNEB] Chamar alguém de "incompetente" e "vagabundo" configura, em tese:
+A) ameaça.
+B) calúnia.
+C) constrangimento ilegal.
+D) injúria.
+E) difamação.
+G: D | Qualidades negativas, sem imputar fato — ofende a honra subjetiva.
+Q: [Estilo UNEB] A lesão corporal que resulta incapacidade para as ocupações habituais por mais de 30 dias é:
+A) culposa.
+B) gravíssima.
+C) leve.
+D) grave.
+E) seguida de morte.
+G: D | Art. 129, §1º, I. Incapacidade permanente para o trabalho = gravíssima.
+Q: [Estilo UNEB] O homicídio praticado contra policial militar em razão da sua função é:
+A) qualificado e hediondo.
+B) simples.
+C) contravenção.
+D) culposo.
+E) privilegiado.
+G: A | Art. 121, §2º, VII.
+Q: [Estilo UNEB] Desde a Lei 14.994/2024, o feminicídio:
+A) deixou de ser crime.
+B) passou a ser crime autônomo (art. 121-A), com pena de reclusão de 20 a 40 anos.
+C) passou a ser contravenção penal.
+D) tem pena de 6 a 20 anos.
+E) só ocorre se houver coabitação.
+G: B | Pacote antifeminicídio.
+
+@A Crimes contra a liberdade pessoal: constrangimento ilegal, ameaça, sequestro e cárcere privado | 4 | PM 2025, Q67 (ameaça)
+T| Crime | Conduta | Pena / ação penal
+T| **Constrangimento ilegal** (art. 146) | Constranger alguém, mediante **violência ou grave ameaça**, ou reduzindo sua capacidade de resistência, **a não fazer o que a lei permite, ou a fazer o que ela não manda** | Detenção de 3 meses a 1 ano, ou multa. Não é crime: intervenção médica em iminente perigo de vida; coação para impedir suicídio
+T| **Ameaça** (art. 147) | Ameaçar alguém, por **palavra, escrito ou gesto**, ou qualquer meio simbólico, de causar-lhe **mal injusto e grave** | Detenção de 1 a 6 meses, ou multa. Ação **pública condicionada à representação** (incondicionada e pena em dobro se contra mulher por razões da condição do sexo feminino – Lei 14.994/2024)
+T| Perseguição – stalking (art. 147-A) | Perseguir alguém reiteradamente, ameaçando sua integridade ou invadindo sua liberdade/privacidade | Reclusão de 6 meses a 2 anos e multa
+T| Violência psicológica contra a mulher (art. 147-B) | Causar dano emocional à mulher (humilhação, manipulação, isolamento etc.) | Reclusão de 6 meses a 2 anos e multa
+T| **Sequestro e cárcere privado** (art. 148) | **Privar alguém de sua liberdade**, mediante sequestro (liberdade de locomoção restrita, mas ampla) ou cárcere privado (confinamento em recinto fechado) | Reclusão de 1 a 3 anos; **2 a 5 anos** se a vítima é ascendente, descendente, cônjuge, **maior de 60**, **menor de 18**, se a privação dura **mais de 15 dias**, se há internação fraudulenta ou **fins libidinosos**; **2 a 8 anos** se resulta grave sofrimento físico ou moral
+- A ameaça é crime **formal** (consuma quando a vítima toma conhecimento, mesmo que não se intimide); o mal deve ser **futuro, injusto e grave**.
+- Se o sequestro tem o fim de **obter vantagem como preço do resgate** → **extorsão mediante sequestro** (art. 159), crime contra o patrimônio e hediondo.
+Q: [UNEB 2025 – PM, Q67] O Soldado Roberto, durante discussão com um cidadão que questionava uma abordagem, afirmou que "quebraria todos os dentes" do indivíduo se ele continuasse a reclamar. O cidadão, temendo pela integridade física, cessou os questionamentos. Qual crime foi cometido?
+A) Ameaça.
+B) Injúria.
+C) Difamação.
+D) Calúnia.
+E) Constrangimento ilegal.
+G: A | Gabarito oficial: ameaça (promessa de mal injusto e grave). Atenção: como o objetivo foi fazer o cidadão deixar de reclamar (o que a lei permite), há quem veja constrangimento ilegal — mas a banca ficou com A.
+Q: [Estilo UNEB] Um homem mantém a ex-companheira trancada em um quarto por 20 dias. Responde por:
+A) sequestro simples.
+B) ameaça.
+C) cárcere privado qualificado (mais de 15 dias).
+D) extorsão mediante sequestro.
+E) constrangimento ilegal.
+G: C | Art. 148, §1º, III (além das regras da Lei Maria da Penha).
+Q: [Estilo UNEB] Constranger alguém, mediante grave ameaça, a não votar em determinado candidato (conduta que a lei permite) configura, em tese:
+A) ameaça.
+B) desacato.
+C) injúria.
+D) constrangimento ilegal.
+E) sequestro.
+G: D | Forçar a não fazer o que a lei permite (ressalvada a lei eleitoral específica).
+Q: [Estilo UNEB] Sobre o crime de ameaça, é correto afirmar:
+A) exige que o mal prometido seja efetivamente causado.
+B) é crime formal, consumando-se quando a vítima toma conhecimento da ameaça de mal injusto e grave.
+C) a ação é sempre privada.
+D) só pode ser praticado por escrito.
+E) exige violência física.
+G: B | Ação, em regra, pública condicionada à representação.
+Q: [Estilo UNEB] Privar alguém da liberdade para exigir dinheiro como condição para soltá-lo configura:
+A) ameaça.
+B) constrangimento ilegal.
+C) cárcere privado.
+D) extorsão mediante sequestro.
+E) roubo.
+G: D | Art. 159 — hediondo.
+
+@A Crimes contra o patrimônio: furto, roubo, extorsão, apropriação indébita e receptação | 5 | BM 2025, Q75 (furto praticado por bombeiro durante atendimento)
+T| Crime | Núcleo | Diferencial | Pena base
+T| **Furto** (art. 155) | **Subtrair** coisa alheia móvel | **Sem violência ou grave ameaça** | Reclusão 1 a 4 anos
+T| **Roubo** (art. 157) | **Subtrair** coisa alheia móvel | **Mediante grave ameaça ou violência à pessoa**, ou reduzindo a vítima à impossibilidade de resistência | Reclusão 4 a 10 anos
+T| **Extorsão** (art. 158) | **Constranger** alguém, com violência ou grave ameaça, a fazer, tolerar ou deixar de fazer algo, para obter **vantagem econômica** | A **colaboração da vítima é indispensável** | Reclusão 4 a 10 anos
+T| **Apropriação indébita** (art. 168) | **Apropriar-se** de coisa alheia móvel de que **já tem a posse ou detenção** (recebeu licitamente e "inverte" a posse) | Não há subtração | Reclusão 1 a 4 anos (+1/3 se em razão de ofício, emprego ou profissão)
+T| **Receptação** (art. 180) | **Adquirir, receber, transportar, conduzir ou ocultar** coisa que **sabe** ser produto de crime | Crime acessório | Reclusão 1 a 4 anos; qualificada (atividade comercial, "deve saber") 3 a 8; culposa 1 mês a 1 ano
+@H Detalhes que caem
+- **Furto**: aumento de 1/3 no **repouso noturno**; **privilegiado** (primário + coisa de pequeno valor – até 1 salário mínimo): pode substituir reclusão por detenção, diminuir 1/3 a 2/3 ou aplicar só multa; **equipara-se a coisa móvel a energia elétrica**; **qualificado** (2 a 8 anos): destruição ou rompimento de obstáculo, **abuso de confiança, fraude, escalada ou destreza**, chave falsa, **concurso de duas ou mais pessoas**; com explosivo (4 a 10); **fraude eletrônica** (4 a 8); veículo levado a outro Estado ou ao exterior (3 a 8).
+- **Roubo**: **próprio** (violência antes/durante a subtração) × **impróprio** (§1º – violência **logo depois** da subtração para assegurar a impunidade ou a detenção da coisa). Aumentos: concurso de pessoas, **arma branca**, vítima em serviço de transporte de valores, restrição da liberdade da vítima (1/3 até metade); **arma de fogo** (2/3); arma de uso restrito/proibido (dobro). **Latrocínio** (roubo com morte): reclusão de **20 a 30 anos**, hediondo, competência do **juiz singular** (não do júri – Súmula 603 STF); consuma-se com a morte, ainda que não haja subtração (Súmula 610 STF).
+- **Extorsão**: crime **formal** – consuma-se com o constrangimento, independentemente da obtenção da vantagem (Súmula 96 STJ). "Sequestro relâmpago" (restrição da liberdade como condição para a vantagem): 6 a 12 anos.
+- **Receptação**: é punível ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa.
+- **Escusa absolutória** (art. 181): isento de pena quem comete crime patrimonial **sem violência ou grave ameaça** contra cônjuge (na constância), ascendente ou descendente — **não** se aplica a vítima com 60 anos ou mais (art. 183).
+!> **Furto × peculato**: se o funcionário público se apropria de bem que tem **em razão do cargo**, ou subtrai **valendo-se da facilidade do cargo**, há **peculato**. Na BM 2025, a banca considerou **furto** a subtração do celular de uma vítima pelo bombeiro durante o resgate (bem particular que não estava sob a guarda da Administração).
+Q: [UNEB 2025 – BM, Q75] Em resgate durante incêndio residencial, um bombeiro militar teria subtraído o celular de uma vítima enquanto realizava o atendimento. De acordo com o Código Penal, essa conduta configura:
+A) Roubo.
+B) Furto.
+C) Receptação.
+D) Extorsão.
+E) Peculato.
+G: B | Subtração sem violência ou grave ameaça. (Se o fato for analisado como crime militar, há furto também no CPM.)
+Q: [Estilo UNEB] O agente subtrai uma bolsa e, ao ser perseguido pela vítima logo em seguida, agride-a para garantir a posse do objeto. Configura-se:
+A) furto qualificado.
+B) roubo impróprio.
+C) extorsão.
+D) furto seguido de lesão corporal, em concurso.
+E) apropriação indébita.
+G: B | Violência logo depois da subtração (art. 157, §1º).
+Q: [Estilo UNEB] O criminoso obriga a vítima, sob ameaça de arma, a sacar dinheiro no caixa eletrônico e entregá-lo. Como a participação da vítima é indispensável, o crime é:
+A) furto.
+B) roubo simples.
+C) receptação.
+D) estelionato.
+E) extorsão (com restrição da liberdade, "sequestro relâmpago").
+G: E | Sem a ação da vítima (senha, saque), o agente não obteria a vantagem.
+Q: [Estilo UNEB] O funcionário de uma oficina recebe um carro para conserto e o vende como se fosse seu. Comete:
+A) estelionato contra si mesmo.
+B) roubo.
+C) receptação.
+D) apropriação indébita, com aumento por ser em razão de profissão.
+E) furto.
+G: D | Tinha a posse lícita e a inverteu (art. 168, §1º, III).
+Q: [Estilo UNEB] Comerciante que compra, para revenda em sua loja, peças de moto que deveria saber serem roubadas responde por:
+A) favorecimento real.
+B) receptação simples.
+C) furto.
+D) receptação qualificada (atividade comercial).
+E) fato atípico.
+G: D | Art. 180, §1º.
+
+@A Crimes contra a dignidade sexual | 4 | PM 2025, Q76 (assédio sexual). Edital: estupro, importunação, assédio, estupro de vulnerável, corrupção de menores
+T| Crime | Conduta | Pena
+T| **Estupro** (art. 213) | **Constranger alguém**, mediante **violência ou grave ameaça**, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique **outro ato libidinoso** | Reclusão de 6 a 10 anos; 8 a 12 se lesão grave ou vítima de 14 a 18 anos; 12 a 30 se morte. **Hediondo**
+T| **Importunação sexual** (art. 215-A – Lei 13.718/2018) | **Praticar contra alguém e sem a sua anuência ato libidinoso** com o objetivo de satisfazer a própria lascívia ou a de terceiro (sem violência ou grave ameaça) | Reclusão de 1 a 5 anos, se o ato não constitui crime mais grave. Ex.: ejacular ou se esfregar em passageira de ônibus
+T| **Assédio sexual** (art. 216-A) | **Constranger alguém** com o intuito de obter **vantagem ou favorecimento sexual**, **prevalecendo-se o agente de sua condição de superior hierárquico ou ascendência** inerentes ao exercício de emprego, cargo ou função | Detenção de 1 a 2 anos; aumento de até 1/3 se a vítima é menor de 18
+T| **Estupro de vulnerável** (art. 217-A) | Ter conjunção carnal ou praticar outro ato libidinoso com **menor de 14 anos**, ou com quem, por enfermidade ou deficiência mental, não tem discernimento, ou que, por qualquer causa, **não pode oferecer resistência** (ex.: embriaguez completa) | Reclusão de 8 a 15 anos. **Independe do consentimento ou de experiência sexual anterior** (§5º e Súmula 593 STJ). Hediondo
+T| **Corrupção de menores** (art. 218) | **Induzir alguém menor de 14 anos a satisfazer a lascívia de outrem** | Reclusão de 2 a 5 anos
+- Não confunda com a **corrupção de menores do ECA** (art. 244-B): corromper ou facilitar a corrupção de **menor de 18**, praticando com ele infração penal ou induzindo-o a praticá-la (crime **formal** – Súmula 500 STJ).
+- Desde a Lei 13.718/2018, **todos os crimes contra a dignidade sexual** são de **ação penal pública incondicionada**.
+!> **Estupro × importunação**: com **violência ou grave ameaça** = estupro; **sem** violência/ameaça e sem consentimento = importunação. **Assédio** exige **relação de hierarquia ou ascendência funcional** — por isso caiu em prova de concurso militar (superior × subordinada).
+Q: [UNEB 2025 – PM, Q76] Durante uma reunião de trabalho, um superior hierárquico fez comentários de cunho sexual direcionados a uma subordinada, constrangendo-a. Essa conduta configura:
+A) Ameaça.
+B) Constrangimento ilegal.
+C) Injúria.
+D) Corrupção passiva.
+E) Assédio sexual.
+G: E | Prevalecimento da condição de superior para constranger com conotação sexual (art. 216-A).
+Q: [Estilo UNEB] Um homem, em ônibus lotado, esfrega-se intencionalmente em uma passageira sem o consentimento dela, sem violência ou grave ameaça. Comete:
+A) estupro.
+B) assédio sexual.
+C) importunação sexual.
+D) ato obsceno, apenas.
+E) contravenção de importunação ofensiva ao pudor.
+G: C | Art. 215-A (a antiga contravenção do art. 61 da LCP foi revogada).
+Q: [Estilo UNEB] No estupro de vulnerável praticado contra menor de 14 anos:
+A) o consentimento da vítima afasta o crime.
+B) o crime se configura independentemente do consentimento ou da experiência sexual anterior da vítima.
+C) a pena é de detenção.
+D) a ação é privada.
+E) só há crime se houver violência.
+G: B | Art. 217-A, §5º; Súmula 593 STJ.
+Q: [Estilo UNEB] Desde 2018, a ação penal nos crimes contra a dignidade sexual é:
+A) privada.
+B) pública condicionada à representação.
+C) pública incondicionada.
+D) privada subsidiária obrigatória.
+E) pública condicionada à requisição do Ministro da Justiça.
+G: C | Lei 13.718/2018.
+Q: [Estilo UNEB] Induzir uma pessoa de 13 anos a satisfazer a lascívia de outrem configura:
+A) importunação sexual.
+B) corrupção de menores (art. 218 do CP).
+C) assédio sexual.
+D) fato atípico.
+E) favorecimento da prostituição de maior.
+G: B | Crime do CP; distinto do art. 244-B do ECA.
+
+@A Crimes contra a paz pública: incitação ao crime e apologia | 3 | PM 2025, Q68 (incitação)
+- **Incitação ao crime** (art. 286): **incitar, publicamente, a prática de crime** (estimular crime **futuro**) – detenção de 3 a 6 meses, ou multa. Parágrafo único (Lei 14.197/2021): incorre na mesma pena quem incita, publicamente, **animosidade entre as Forças Armadas, ou delas contra os poderes constitucionais**, as instituições civis ou a sociedade.
+- **Apologia de crime ou criminoso** (art. 287): **fazer, publicamente, apologia de fato criminoso ou de autor de crime** (elogiar crime **já praticado** ou seu autor) – detenção de 3 a 6 meses, ou multa. O STF decidiu que a "Marcha da Maconha" (defesa da legalização) **não** é apologia (liberdade de expressão).
+- Ambos exigem **publicidade** (número indeterminado de pessoas). Bônus: **associação criminosa** (art. 288): associarem-se **3 ou mais pessoas** para cometer crimes – reclusão de 1 a 3 anos (aumenta até a metade se armada ou com criança/adolescente); **milícia privada** (art. 288-A).
+Q: [UNEB 2025 – PM, Q68] Durante protesto, um manifestante usou um megafone para conclamar os participantes a incendiar prédios do governo local. A conduta configura:
+A) Apologia de crime.
+B) Constrangimento ilegal.
+C) Incitação ao crime.
+D) Ameaça.
+E) Desacato.
+G: C | Estímulo público a crime futuro (incêndio).
+Q: [Estilo UNEB] Em rede social aberta, um homem publica elogios a um assaltante que matou um policial na semana anterior, chamando-o de "herói". Configura-se, em tese:
+A) fato atípico em qualquer hipótese.
+B) associação criminosa.
+C) calúnia.
+D) incitação ao crime.
+E) apologia de crime ou criminoso.
+G: E | Exaltação pública de crime já praticado e de seu autor.
+Q: [Estilo UNEB] A associação criminosa (art. 288) exige a reunião de, no mínimo:
+A) 4 pessoas.
+B) 10 pessoas.
+C) 2 pessoas.
+D) 3 pessoas.
+E) 5 pessoas.
+G: D | Organização criminosa (Lei 12.850/13) exige 4 ou mais.
+Q: [Estilo UNEB] A diferença entre incitação ao crime e apologia de crime é que:
+A) a incitação refere-se a crime futuro; a apologia, a crime já praticado ou a seu autor.
+B) a apologia exige violência.
+C) a apologia é contravenção.
+D) a incitação é sempre privada.
+E) ambas são idênticas.
+G: A | Ambas exigem publicidade.
+Q: [Estilo UNEB] Incitar publicamente animosidade das Forças Armadas contra os poderes constitucionais é:
+A) fato atípico.
+B) contravenção penal.
+C) apologia de crime.
+D) crime militar de motim.
+E) crime previsto no parágrafo único do art. 286 do CP.
+G: E | Incluído pela Lei 14.197/2021 (que revogou a Lei de Segurança Nacional).
+
+@A Crimes contra a Administração Pública | 5 | Item 8 do edital — o maior grupo de crimes da atividade policial
+**Funcionário público** para fins penais (art. 327): quem, **embora transitoriamente ou sem remuneração**, exerce cargo, emprego ou função pública. **Equipara-se** quem trabalha em entidade paraestatal e em empresa prestadora de serviço contratada ou conveniada para executar atividade típica da Administração. Pena aumentada de 1/3 para ocupantes de cargos em comissão ou de direção.
+@H Praticados por funcionário público
+T| Crime | Conduta (verbo) | Pena
+T| **Peculato** (art. 312) | **Apropriar-se** de dinheiro, valor ou bem móvel, **público ou particular**, de que tem a **posse em razão do cargo** (peculato-apropriação), ou **desviá-lo** (peculato-desvio) | Reclusão de 2 a 12 anos
+T| Peculato-furto (§1º) | **Subtrair** ou concorrer para que seja subtraído, **valendo-se da facilidade** que lhe proporciona a qualidade de funcionário, mesmo sem ter a posse | Reclusão de 2 a 12 anos
+T| Peculato culposo (§2º) | Concorrer culposamente para o crime de outrem | Detenção de 3 meses a 1 ano. **Reparação do dano antes da sentença irrecorrível extingue a punibilidade**; depois, reduz a pena de metade (§3º)
+T| Peculato mediante erro de outrem (art. 313) | Apropriar-se de dinheiro que recebeu **por erro de outrem** | Reclusão de 1 a 4 anos
+T| **Concussão** (art. 316) | **Exigir**, para si ou para outrem, vantagem indevida, em razão da função | Reclusão de 2 a 12 anos
+T| **Corrupção passiva** (art. 317) | **Solicitar ou receber** vantagem indevida, ou **aceitar promessa**, em razão da função | Reclusão de 2 a 12 anos (+1/3 se retarda/deixa de praticar ato de ofício ou o pratica infringindo dever); privilegiada (§2º – cede a pedido ou influência de outrem): detenção de 3 meses a 1 ano
+T| **Prevaricação** (art. 319) | **Retardar ou deixar de praticar**, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, **para satisfazer interesse ou sentimento pessoal** | Detenção de 3 meses a 1 ano e multa
+T| **Condescendência criminosa** (art. 320) | Deixar, **por indulgência**, de responsabilizar **subordinado** que cometeu infração no exercício do cargo, ou não levar o fato ao conhecimento da autoridade competente | Detenção de 15 dias a 1 mês, ou multa
+@H Praticados por particular contra a Administração
+T| Crime | Conduta | Pena
+T| **Resistência** (art. 329) | **Opor-se à execução de ato legal**, mediante **violência ou ameaça** ao funcionário competente ou a quem o auxilia | Detenção de 2 meses a 2 anos; reclusão de 1 a 3 anos se o ato não se executa
+T| **Desobediência** (art. 330) | **Desobedecer a ordem legal** de funcionário público (sem violência) | Detenção de 15 dias a 6 meses e multa
+T| **Desacato** (art. 331) | **Desacatar** (ofender, humilhar, desprestigiar) funcionário público **no exercício da função ou em razão dela** | Detenção de 6 meses a 2 anos, ou multa (STF: constitucional – ADPF 496)
+T| **Corrupção ativa** (art. 333) | **Oferecer ou prometer** vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício | Reclusão de 2 a 12 anos (+1/3 se o funcionário cede)
+T| **Contrabando** (art. 334-A) | Importar ou exportar **mercadoria proibida** | Reclusão de 2 a 5 anos
+T| Descaminho (art. 334) | Iludir o pagamento de **tributo** devido pela entrada/saída de mercadoria **permitida** | Reclusão de 1 a 4 anos
+$> Verbos-chave: **exigir** = concussão; **solicitar/receber/aceitar promessa** = corrupção **passiva**; **oferecer/prometer** = corrupção **ativa**; **interesse ou sentimento pessoal** = prevaricação; **indulgência com subordinado** = condescendência; **ordem legal sem violência** = desobediência; **com violência ou ameaça** = resistência; **ofensa ao funcionário** = desacato. Proibida = contrabando; permitida sem imposto = descaminho.
+Q: [Estilo UNEB] Um policial aborda um motorista sem CNH e diz: "Ou você me paga R$ 500, ou levo o carro". Comete:
+A) corrupção passiva.
+B) prevaricação.
+C) extorsão do CP comum, apenas.
+D) corrupção ativa.
+E) concussão.
+G: E | "Exigir" vantagem em razão da função (há também previsão no CPM se crime militar).
+Q: [Estilo UNEB] O motorista que, sem ser exigido, oferece dinheiro ao policial para não ser multado comete:
+A) desacato.
+B) corrupção ativa.
+C) concussão.
+D) corrupção passiva.
+E) fato atípico.
+G: B | Art. 333.
+Q: [Estilo UNEB] Um delegado deixa de instaurar inquérito contra um amigo para protegê-lo. Configura-se:
+A) corrupção passiva.
+B) prevaricação.
+C) condescendência criminosa.
+D) concussão.
+E) peculato.
+G: B | Deixar de praticar ato de ofício para satisfazer sentimento pessoal.
+Q: [Estilo UNEB] Um cidadão, ao receber ordem legal de parada em blitz, foge sem violência. Em tese, comete:
+A) desacato.
+B) desobediência.
+C) resistência.
+D) peculato.
+E) corrupção ativa.
+G: B | Sem violência ou ameaça; com violência seria resistência.
+Q: [Estilo UNEB] O sargento que se apropria de munição que estava sob sua guarda em razão do cargo comete:
+A) peculato-apropriação (no CPM também há peculato, se crime militar).
+B) prevaricação.
+C) apropriação indébita comum.
+D) furto simples.
+E) receptação.
+G: A | Tinha a posse em razão do cargo.
+Q: [Estilo UNEB] Sobre o peculato culposo, é correto afirmar:
+A) só pode ser praticado por particular.
+B) não existe no Código Penal.
+C) a pena é de reclusão de 2 a 12 anos.
+D) a reparação do dano nunca produz efeitos.
+E) a reparação do dano antes da sentença irrecorrível extingue a punibilidade.
+G: E | Art. 312, §3º.

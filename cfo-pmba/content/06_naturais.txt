@@ -1,0 +1,299 @@
+@D Ciências da Natureza (só CFOBM) | #0e6e8c | Parte "Naturais" da disciplina Ciências Humanas e Naturais (25 questões no BM) · 1º critério de desempate do Bombeiro · Biologia ≈ 9, Química ≈ 5, Física ≈ 1 em 2025
+
+@A Ecologia: níveis de organização, teias alimentares, relações e ciclos | 5 | BM 2025: Q31 (predação), Q34 (serviços ambientais), Q46 (ecótono), Q49 (tipos de teias), Q50 (ciclo da água). A UNEB usou o livro "A Economia da Natureza" (Ricklefs)
+@H Níveis de organização
+Indivíduo → **população** (mesma espécie, mesmo local e tempo) → **comunidade/biocenose** (todas as populações de um local) → **ecossistema** (comunidade + fatores abióticos) → **bioma** (grande conjunto de ecossistemas com clima e vegetação típicos) → **biosfera**.
+- **Habitat**: "endereço" da espécie. **Nicho ecológico**: "profissão" (o que come, quando, como vive).
+- **Ecótono**: **zona de transição entre duas comunidades**, onde muitas espécies atingem o limite de distribuição; costuma ter alta biodiversidade (efeito de borda). Ex.: transição Cerrado–Caatinga, manguezal (terra–mar), mata ciliar.
+@H Cadeias e teias alimentares
+- **Produtores** (autótrofos: plantas, algas, cianobactérias) → **consumidores** primários (herbívoros), secundários, terciários → **decompositores** (fungos e bactérias, reciclam a matéria).
+- A **energia** flui em **um só sentido** e diminui a cada nível trófico (≈ 10% passa adiante); a **matéria** é **reciclada**. Pirâmide de energia **nunca é invertida**.
+- Tipos de teia (Ricklefs): **teias de conectividade** (relações de alimentação, quem come quem); **teias de fluxo de energia** (conexões quantificadas pelo fluxo de energia entre recurso e consumidor – visão ecossistêmica); **teias funcionais** (importância de cada população refletida em sua influência sobre o crescimento de outras).
+- **Magnificação trófica (bioacumulação)**: substâncias não biodegradáveis (mercúrio, DDT) acumulam-se mais nos níveis tróficos mais altos.
+@H Relações ecológicas
+T| Relação | Tipo | Efeito | Exemplo
+T| Predação | Interespecífica desarmônica | + / − | Leão e zebra (leões caçam em grupo e dominam presas maiores)
+T| Parasitismo | Interespecífica desarmônica | + / − | Carrapato e boi; **parasitoides** (larvas de vespa que se desenvolvem dentro de outros insetos e os matam)
+T| Herbivoria | Interespecífica desarmônica | + / − | Gado e capim
+T| Competição | Inter ou intraespecífica | − / − | Disputa por alimento/território
+T| Amensalismo (antibiose) | Interespecífica desarmônica | 0 / − | Fungo Penicillium inibe bactérias
+T| Mutualismo | Interespecífica harmônica, obrigatória | + / + | Líquen (alga + fungo); cupim e protozoário
+T| Protocooperação | Harmônica, não obrigatória | + / + | Anu e boi; paguro e anêmona
+T| Comensalismo | Harmônica | + / 0 | Rêmora e tubarão; urubu e restos
+T| Inquilinismo | Harmônica | + / 0 | Orquídea (epífita) sobre árvore
+T| Colônia e sociedade | Intraespecíficas harmônicas | — | Corais (colônia); abelhas e formigas (sociedade)
+!> Em 2025 (BM), o item que dizia que **herbívoros** têm dentes para **imobilizar presas** estava errado — essa é uma adaptação de **predadores carnívoros**. Herbívoros têm dentes largos para **triturar** vegetais.
+@H Ciclos biogeoquímicos
+- **Água**: evaporação, transpiração (evapotranspiração), condensação, precipitação, infiltração, escoamento superficial. **Desmatamento e urbanização** diminuem a **evapotranspiração** e a **infiltração** e aumentam o **escoamento superficial** → enchentes e erosão.
+- **Carbono**: fotossíntese retira CO2; respiração, decomposição e queima de combustíveis fósseis devolvem CO2 → efeito estufa.
+- **Nitrogênio**: fixação por bactérias (Rhizobium, em leguminosas) → amonificação → **nitrificação** (Nitrosomonas e Nitrobacter) → **desnitrificação** (devolve N2 à atmosfera).
+@H Sucessão e serviços ambientais
+- **Sucessão ecológica**: espécies **pioneiras** (liquens, gramíneas) → estágios intermediários → **comunidade clímax** (maior biomassa e diversidade). Primária (área nunca habitada, ex.: rocha nua) × secundária (área já habitada, ex.: após queimada).
+- **Serviços ambientais/ecossistêmicos**: de **provisão** (alimentos, água, madeira), de **regulação** (clima, controle de erosão, polinização, armazenamento de carbono), **culturais** (recreação, beleza cênica, valor espiritual) e de **suporte** (formação do solo, ciclagem de nutrientes).
+Q: [UNEB 2025 – BM, Q46] "Lugares onde muitas espécies atingem os limites de sua distribuição, representando fronteiras entre comunidades diferentes; ocorrem na interface entre ambientes terrestres e aquáticos ou onde o solo muda repentinamente." O texto refere-se ao conceito de:
+A) bioma.
+B) ecossistema.
+C) ecótono.
+D) biosfera.
+E) biocenose.
+G: C | Zona de transição entre comunidades.
+Q: [UNEB 2025 – BM, Q31 – adaptada] Sobre adaptações de predadores: I. Os herbívoros têm dentes cortantes que imobilizam a presa. II. Leões, como poucas espécies, caçam cooperativamente e capturam presas maiores que eles. III. Larvas de vespas parasitoides desenvolvem-se dentro de larvas ou pupas de outros insetos, matando-as após alimentarem-se de seus tecidos vivos. É correto o que se afirma em:
+A) II e III, apenas.
+B) III, apenas.
+C) II, apenas.
+D) I, apenas.
+E) I e III, apenas.
+G: A | I descreve carnívoros, não herbívoros.
+Q: [UNEB 2025 – BM, Q50 – adaptada] "A urbanização e o desmatamento podem modificar o ciclo da água ao diminuírem a (I). Com o desmatamento, a capacidade de infiltração diminui; há maior tendência de aumento do (II) durante as chuvas, o que aumenta a frequência das cheias." Substituem I e II:
+A) precipitação – lençol freático.
+B) evapotranspiração – escoamento superficial.
+C) condensação – infiltração.
+D) infiltração – evaporação.
+E) escoamento – evapotranspiração.
+G: B | Menos vegetação = menos transpiração; menos infiltração = mais água correndo na superfície.
+Q: [Estilo UNEB] Em uma cadeia alimentar, a quantidade de energia disponível:
+A) aumenta a cada nível trófico.
+B) é constante em todos os níveis.
+C) diminui a cada nível trófico, pois grande parte é perdida como calor.
+D) é reciclada pelos decompositores e volta aos produtores.
+E) é maior nos consumidores terciários.
+G: C | A energia não é reciclada; a matéria é.
+Q: [Estilo UNEB] A relação entre fungos e algas nos liquens, em que ambos se beneficiam e não vivem separados, é:
+A) mutualismo.
+B) parasitismo.
+C) protocooperação.
+D) comensalismo.
+E) inquilinismo.
+G: A | Benefício mútuo e obrigatório.
+
+@A Saúde: endemias, epidemias e doenças no Brasil | 4 | BM 2025: Q26 (qual NÃO é endemia) e Q27 (surto, epidemia, pandemia, endemia)
+T| Conceito | Definição
+T| Surto | Aumento **localizado** de casos (um bairro, uma escola, um quartel)
+T| Epidemia | Aumento de casos acima do esperado em **várias regiões, estados ou cidades**, sem alcance global
+T| Pandemia | Disseminação por **vários países e continentes**, afetando grande número de pessoas (covid-19, declarada pela OMS em 2020)
+T| Endemia | Doença **recorrente e constante** em uma região, sem aumento significativo; a população "convive" com ela (malária na Amazônia, esquistossomose no Nordeste)
+@H Principais doenças (agente e transmissão)
+T| Doença | Agente | Transmissão / prevenção
+T| Dengue, zika, chikungunya | Vírus | Mosquito **Aedes aegypti** – eliminar água parada
+T| Febre amarela | Vírus | Mosquitos **Haemagogus/Sabethes** (silvestre) e Aedes (urbana) – **vacina**
+T| Malária | Protozoário **Plasmodium** | Mosquito **Anopheles** (Amazônia)
+T| Doença de Chagas | Protozoário **Trypanosoma cruzi** | Fezes do **barbeiro**; também alimentos (açaí, caldo de cana) contaminados
+T| Leishmaniose | Protozoário **Leishmania** | Mosquito-palha (flebotomíneo); cão é reservatório
+T| Esquistossomose ("barriga-d'água") | Verme **Schistosoma mansoni** | Larvas (cercárias) em água doce com caramujo **Biomphalaria** – saneamento
+T| Tuberculose | Bactéria (bacilo de Koch) | Ar – vacina BCG
+T| Leptospirose | Bactéria Leptospira | Urina de rato em enchentes – risco para bombeiros!
+T| Tétano | Bactéria Clostridium tetani | Ferimentos – vacina
+T| Raiva | Vírus | Mordida de mamíferos (cão, morcego) – vacina
+- **Vacina** = imunização **ativa** (o corpo produz anticorpos e memória; prevenção). **Soro** = imunização **passiva** (anticorpos prontos; tratamento imediato, ex.: picada de cobra).
+- **Asma**, diabetes, hipertensão são doenças **crônicas não transmissíveis** — não são endemias infecciosas (gabarito BM 2025).
+Q: [UNEB 2025 – BM, Q26] Dentre as doenças abaixo, identifique aquela que NÃO pode ser classificada como uma endemia.
+A) Esquistossomose.
+B) Leishmaniose.
+C) Malária.
+D) Asma.
+E) Febre amarela.
+G: D | Asma é doença crônica não infecciosa.
+Q: [UNEB 2025 – BM, Q27] Correlacione: 1. Surto 2. Pandemia 3. Epidemia 4. Endemia // a. aumento localizado de casos; b. aumento em diversas regiões, sem nível global; c. doença recorrente na região, sem aumento significativo; d. agente disseminado em vários países ou continentes.
+A) 1.d, 2.c, 3.a, 4.b.
+B) 1.a, 2.c, 3.b, 4.d.
+C) 1.a, 2.d, 3.b, 4.c.
+D) 1.c, 2.b, 3.d, 4.a.
+E) 1.b, 2.a, 3.d, 4.c.
+G: C | Surto = localizado; pandemia = global; epidemia = várias regiões; endemia = constante.
+Q: [Estilo UNEB] Após enchentes em Salvador, bombeiros que atuaram em resgates devem ser alertados especialmente para o risco de:
+A) febre amarela urbana.
+B) malária.
+C) tétano neonatal.
+D) leptospirose.
+E) doença de Chagas.
+G: D | Contato com água contaminada por urina de roedores.
+Q: [Estilo UNEB] O soro antiofídico, aplicado após picada de cobra, confere imunidade:
+A) ativa artificial, por meio de antígenos.
+B) ativa e duradoura.
+C) permanente, com células de memória.
+D) natural, adquirida pela amamentação.
+E) passiva, com anticorpos prontos e ação imediata.
+G: E | Soro = anticorpos prontos.
+Q: [Estilo UNEB] A esquistossomose é controlada principalmente por:
+A) controle de ratos.
+B) eliminação do barbeiro.
+C) uso de mosquiteiros.
+D) saneamento básico e combate ao caramujo hospedeiro.
+E) vacinação em massa.
+G: D | O ciclo depende de esgoto em água doce e do caramujo Biomphalaria.
+
+@A Biologia: célula, fotossíntese, genética, mutação e biodiversidade | 3 | BM 2025: Q33 (fotossíntese) e Q45 (mutações); itens 13 e 19 do Anexo III
+@H Célula e energia
+- **Procariontes** (sem núcleo: bactérias, cianobactérias) × **eucariontes** (com núcleo: protistas, fungos, plantas, animais).
+- **Fotossíntese** (cloroplastos): 6 CO<sub>2</sub> + 6 H<sub>2</sub>O + luz → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6 O<sub>2</sub>. Fase clara (tilacoides: fotólise da água, libera O<sub>2</sub>, produz ATP e NADPH) e fase escura/ciclo de Calvin (estroma: fixa o CO<sub>2</sub>). Depende de fatores **físicos** (luz, temperatura) e **químicos** (CO<sub>2</sub>, água) — integra Física, Química e Biologia.
+- **Respiração celular** (mitocôndrias): glicose + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O + energia (ATP). **Fermentação**: sem O<sub>2</sub>, menor rendimento (lática, alcoólica).
+@H Genética básica
+- DNA (dupla hélice; bases A-T e C-G; desoxirribose) → **transcrição** (RNA mensageiro) → **tradução** (ribossomos produzem proteínas). Código genético: trincas de bases (códons) correspondem a aminoácidos.
+- **1ª Lei de Mendel**: cada característica é determinada por um par de fatores que se separam na formação dos gametas. Cruzamento Aa × Aa → 1 AA : 2 Aa : 1 aa (fenótipo 3:1).
+- **Mutação**: alteração na sequência do DNA (substituição, deleção, adição, rearranjo), causada por erros de replicação ou **agentes mutagênicos** (radiação ionizante, UV, substâncias químicas). Pode ser benéfica, maléfica ou **neutra**; a taxa por nucleotídeo é **muito baixa**. É a fonte primária da variabilidade genética.
+- **Recombinação gênica** (crossing-over na meiose) **não é mutação**: apenas mistura genes já existentes (gabarito BM 2025).
+- **Evolução**: Darwin (seleção natural), Lamarck (uso e desuso — refutado). Neodarwinismo = seleção natural + mutação + recombinação.
+@H Classificação dos seres vivos
+Reinos: Monera (bactérias), Protista (protozoários e algas), Fungi, Plantae (briófitas, pteridófitas, gimnospermas, angiospermas – as únicas com flor e fruto) e Animalia. Vírus: acelulares, parasitas intracelulares obrigatórios.
+Q: [UNEB 2025 – BM, Q45] São características das mutações, EXCETO:
+A) A mutação também pode ocorrer durante a meiose, quando o material genético herdado da mãe e do pai se recombina.
+B) Os erros mais comuns ocorrem por substituições, mas também por deleções, adições e rearranjos.
+C) A taxa de mutação é extremamente baixa para qualquer nucleotídeo específico.
+D) Podem ser benéficas ou maléficas as alterações nas proteínas resultantes.
+E) Agentes químicos reativos ou radiação ionizante podem causar erros nas cópias.
+G: A | A recombinação (crossing-over) não é mutação.
+Q: [Estilo UNEB] Na fotossíntese, o oxigênio liberado para a atmosfera provém:
+A) da clorofila.
+B) da glicose.
+C) do gás carbônico.
+D) do amido.
+E) da quebra (fotólise) da água.
+G: E | Experimento com isótopos (O-18) comprovou que o O<sub>2</sub> vem da H<sub>2</sub>O.
+Q: [Estilo UNEB] Do cruzamento de dois heterozigotos (Aa × Aa) para uma característica com dominância completa, espera-se a proporção fenotípica de:
+A) 1:1
+B) 100% dominante
+C) 3:1
+D) 1:2:1
+E) 9:3:3:1
+G: C | 3 dominantes : 1 recessivo (genótipos 1:2:1).
+Q: [Estilo UNEB] São organismos procariontes:
+A) fungos.
+B) algas verdes.
+C) protozoários.
+D) bactérias e cianobactérias.
+E) vírus.
+G: D | Sem núcleo organizado; vírus nem são células.
+Q: [Estilo UNEB] A organela responsável pela respiração celular aeróbica é:
+A) o cloroplasto.
+B) o complexo golgiense.
+C) a mitocôndria.
+D) o ribossomo.
+E) o lisossomo.
+G: C | Produz a maior parte do ATP.
+
+@A Química: ligações, compostos, propriedades, análise e cálculos | 4 | BM 2025: Q32 (ligação covalente), Q35 (espectrometria de massas), Q37 (infravermelho), Q40 (propriedades × estrutura), Q47 (concentração – anulada), Q48 (identificação de compostos)
+@H Ligações químicas
+T| Ligação | Entre | Características | Exemplos
+T| Iônica | Metal + ametal (transferência de elétrons) | Sólidos cristalinos, altos PF/PE, conduzem eletricidade fundidos ou em solução | NaCl, CaO
+T| Covalente (molecular) | Ametal + ametal/H (compartilhamento de pares) | Moléculas; PF/PE geralmente baixos | H<sub>2</sub>O, CO<sub>2</sub>, CH<sub>4</sub>
+T| Covalente (rede/macromolecular) | Rede tridimensional de ligações covalentes | **Dureza e PF altíssimos** | **Quartzo (SiO<sub>2</sub>)**, diamante, grafite
+T| Metálica | Metais ("mar de elétrons") | Brilho, condutividade, maleabilidade | Fe, Cu, Al
+**Forças intermoleculares** (da mais forte para a mais fraca): ligação de hidrogênio (H ligado a F, O ou N) > dipolo-dipolo > dipolo induzido (London/Van der Waals). Quanto mais fortes, maior o ponto de ebulição.
+@H Propriedades × estrutura (BM 2025, Q40)
+- **Maior massa molecular** → maior PE, **menor volatilidade**, menor difusão.
+- **Ramificação** → molécula mais compacta, menor superfície de contato → **menor PE, maior volatilidade** que a cadeia linear de mesma massa.
+- **Solubilidade**: "semelhante dissolve semelhante" (polar dissolve polar; apolar dissolve apolar). Cadeias carbônicas longas são apolares e pouco solúveis em água.
+- **Funções orgânicas**: hidrocarboneto (C e H), álcool (–OH em carbono saturado), fenol (–OH no anel aromático), aldeído (–CHO), **cetona (C=O entre carbonos)**, ácido carboxílico (–COOH), éster, éter, amina, amida. O grupo **carbonila (C=O)** está em aldeídos, cetonas, ácidos, ésteres e amidas.
+@H Técnicas de identificação (análise instrumental)
+T| Técnica | Para que serve
+T| **Espectroscopia no infravermelho (IV)** | Identificar **grupos funcionais** pelas vibrações das ligações (ex.: banda forte da carbonila C=O perto de 1700 cm<super>-1</super>, O–H larga perto de 3300 cm<super>-1</super>)
+T| **Espectrometria de massas (EM)** | Determinar a **massa molecular** exata e o padrão de **fragmentação**
+T| Ressonância magnética nuclear (RMN de <super>1</super>H e <super>13</super>C) | Estrutura detalhada: ambiente dos hidrogênios e carbonos
+T| Cromatografia (gasosa – CG; líquida – HPLC) | **Separar** componentes de misturas (acoplada à EM para identificar)
+T| UV-Vis | Compostos com ligações duplas conjugadas e cor; quantificação
+T| Difração de raios X | Estrutura cristalina de sólidos
+T| Titulação ácido-base | Determinar concentração (quantitativa)
+@H Soluções e cálculos
+- **Concentração comum**: C = m<sub>soluto</sub> / V<sub>solução</sub> (g/L). **Molaridade**: M = n / V (mol/L). **Diluição**: C<sub>1</sub>·V<sub>1</sub> = C<sub>2</sub>·V<sub>2</sub>.
+- **Porcentagem em massa/volume**: 30% m/V = 30 g de soluto em 100 mL.
+- **pH**: < 7 ácido, = 7 neutro, > 7 básico (a 25 °C). **Chuva ácida**: SO<sub>2</sub> e NO<sub>x</sub> (queima de combustíveis) reagem com a água da atmosfera formando H<sub>2</sub>SO<sub>4</sub> e HNO<sub>3</sub>.
+@H Combustão e incêndios (química aplicada ao bombeiro)
+- **Tetraedro do fogo**: **combustível + comburente (O<sub>2</sub>) + calor + reação em cadeia**. Retirar um elemento apaga o fogo: **resfriamento** (água tira calor), **abafamento** (retira O<sub>2</sub>: espuma, CO<sub>2</sub>), **isolamento** (retira o combustível) e **quebra da reação em cadeia** (pó químico).
+- **Classes de incêndio**: **A** (sólidos que deixam brasa: madeira, papel – água), **B** (líquidos e gases inflamáveis – espuma, pó, CO<sub>2</sub>), **C** (equipamentos elétricos energizados – CO<sub>2</sub> e pó; **nunca água**), **D** (metais pirofóricos: magnésio, sódio – pó especial), **K** (óleos e gorduras de cozinha).
+- Combustão completa produz CO<sub>2</sub> + H<sub>2</sub>O; **incompleta** produz **monóxido de carbono (CO)**, gás tóxico que se liga à hemoglobina.
+Q: [UNEB 2025 – BM, Q32] O quartzo é formado por um arranjo tridimensional em que cada silício compartilha pares de elétrons com quatro oxigênios, formando uma rede cristalina de elevada dureza e alto ponto de fusão. A ligação predominante é:
+A) Metálica.
+B) Van der Waals.
+C) Ligações de hidrogênio.
+D) Iônica.
+E) Covalente.
+G: E | Compartilhamento de pares = covalente (rede covalente).
+Q: [UNEB 2025 – BM, Q37] Para detectar de forma rápida e direta a presença de um grupo carbonila (C=O) em um novo composto orgânico, a técnica mais indicada é:
+A) RMN de <super>1</super>H.
+B) Espectroscopia no Infravermelho (IV).
+C) Cromatografia gasosa.
+D) Análise elementar (CHN).
+E) Difração de raios X.
+G: B | O IV identifica grupos funcionais.
+Q: [UNEB 2025 – BM, Q35] Para determinar com precisão a massa molecular exata de um fármaco e investigar seus fragmentos, a técnica mais adequada é:
+A) HPLC sem detecção acoplada.
+B) Espectrometria de Massas.
+C) RMN de <super>13</super>C.
+D) Titulação ácido-base.
+E) UV-Vis.
+G: B | Massa molecular e fragmentação.
+Q: [UNEB 2025 – BM, Q40] Sobre a influência da massa molecular e do formato da cadeia nas propriedades, assinale a correta:
+A) Compostos lineares de menor massa são mais voláteis; cadeias ramificadas diminuem a volatilidade.
+B) Quanto maior a massa, maiores a volatilidade e a solubilidade.
+C) Cadeias lineares curtas ou ramificadas costumam ser mais voláteis e solúveis que as lineares muito longas; compostos cíclicos podem ter reatividade diferente devido ao anel, mas não necessariamente maior solubilidade.
+D) Maior massa = maior solubilidade em água.
+E) Cadeias longas são mais voláteis.
+G: C | Ramificação aumenta a volatilidade (A errada).
+Q: [Estilo UNEB] Um equipamento elétrico energizado pega fogo em um quartel. O agente extintor INADEQUADO é:
+A) CO<sub>2</sub>.
+B) pó químico seco.
+C) água em jato.
+D) desligar a energia e usar CO<sub>2</sub>.
+E) pó BC.
+G: C | Classe C: água conduz eletricidade.
+Q: [Estilo UNEB] Quantos gramas de soluto há em 500 mL de uma solução de concentração 40 g/L?
+A) 8 g
+B) 20 g
+C) 40 g
+D) 80 g
+E) 200 g
+G: B | m = C · V = 40 × 0,5 = 20 g.
+
+@A Física: leis fundamentais aplicadas à vida prática | 3 | BM 2025: Q36 (Newton, Coulomb, Arquimedes, termodinâmica). Item 9 do Anexo III
+T| Lei | Enunciado | Fórmula / aplicação
+T| 1ª Lei de Newton (inércia) | Corpo em repouso ou em MRU permanece assim se a resultante das forças for nula | Cinto de segurança; o corpo só desacelera se houver força (atrito, resistência)
+T| 2ª Lei de Newton | A resultante é proporcional à aceleração | F = m·a; peso P = m·g
+T| 3ª Lei de Newton | Ação e reação: mesma intensidade, sentidos opostos, corpos diferentes | Recuo da arma; reação da mangueira de incêndio
+T| Gravitação universal | Atração proporcional ao produto das massas e inversamente ao quadrado da distância | F = G·M·m / d<super>2</super>
+T| Lei de Coulomb | Força elétrica proporcional ao produto das cargas e inversamente ao quadrado da distância | F = k·Q·q / d<super>2</super>
+T| Princípio de Arquimedes | Todo corpo imerso em fluido recebe **empuxo** vertical para cima igual ao **peso do fluido deslocado** | E = d<sub>líquido</sub>·V<sub>deslocado</sub>·g; navios, boias, salvamento aquático
+T| Princípio de Pascal | Pressão aplicada a um fluido em equilíbrio transmite-se integralmente | Macaco e freio hidráulicos
+T| Pressão hidrostática (Stevin) | p = p<sub>atm</sub> + d·g·h | A cada 10 m de água, +1 atm (mergulho de resgate)
+T| 1ª Lei da Termodinâmica | Conservação da energia: Q = τ + ΔU | —
+T| 2ª Lei da Termodinâmica | O calor flui do quente para o frio; **nenhuma máquina térmica converte todo calor em trabalho** (rendimento < 100%); a entropia tende a aumentar | Motores, geladeiras
+T| Lei de Ohm | U = R·i; potência P = U·i | Choque elétrico, curto-circuito
+@H Calor e propagação (incêndios)
+- **Condução** (contato, sólidos – metal aquece de ponta a ponta), **convecção** (correntes em fluidos – fumaça quente sobe, propaga incêndio para andares superiores), **irradiação** (ondas eletromagnéticas, sem meio – calor do sol ou das chamas à distância).
+- **Calor sensível** (Q = m·c·ΔT, muda temperatura) × **calor latente** (Q = m·L, muda estado). A água é ótima extintora porque tem **alto calor específico** e **alto calor latente de vaporização**.
+@H Cinemática básica
+MRU: v = Δs/Δt. MRUV: v = v<sub>0</sub> + a·t; s = s<sub>0</sub> + v<sub>0</sub>·t + a·t<super>2</super>/2; Torricelli: v<super>2</super> = v<sub>0</sub><super>2</super> + 2·a·Δs. Conversão: km/h ÷ 3,6 = m/s.
+Q: [UNEB 2025 – BM, Q36] Assinale a correta:
+A) A Gravitação Universal diz que a força depende apenas da massa do maior corpo e independe da distância.
+B) A Lei de Coulomb diz que a força elétrica é inversamente proporcional ao produto das cargas e diretamente proporcional à distância.
+C) O Princípio de Arquimedes estabelece que todo corpo imerso em um fluido recebe empuxo equivalente ao peso do fluido deslocado.
+D) A Segunda Lei da Termodinâmica diz que a energia pode ser convertida sem perdas, explicando máquinas ideais.
+E) A Primeira Lei de Newton afirma que um corpo em movimento uniforme desacelera mesmo sem forças externas.
+G: C | Todas as outras invertem as leis.
+Q: [Estilo UNEB] Um incêndio no 3º andar atinge rapidamente os andares de cima por meio da fumaça quente que sobe pelas escadas. O processo predominante de propagação do calor é:
+A) condução.
+B) convecção.
+C) reflexão.
+D) indução.
+E) irradiação.
+G: B | Movimento de massas de fluido (ar quente).
+Q: [Estilo UNEB] Uma viatura a 72 km/h freia uniformemente até parar em 5 s. Sua aceleração tem módulo:
+A) 20 m/s<super>2</super>
+B) 4 m/s<super>2</super>
+C) 14,4 m/s<super>2</super>
+D) 10 m/s<super>2</super>
+E) 2 m/s<super>2</super>
+G: B | 72 km/h = 20 m/s; a = 20/5 = 4 m/s<super>2</super>.
+Q: [Estilo UNEB] Um mergulhador de resgate a 20 m de profundidade no mar está submetido a uma pressão total de aproximadamente:
+A) 21 atm
+B) 1 atm
+C) 3 atm
+D) 20 atm
+E) 2 atm
+G: C | 1 atm da atmosfera + 2 atm da coluna de água (1 atm a cada 10 m).
+Q: [Estilo UNEB] O recuo de uma mangueira de alta pressão quando o jato de água é lançado exemplifica:
+A) o Princípio de Pascal.
+B) a 1ª Lei de Newton.
+C) a Lei de Ohm.
+D) a 3ª Lei de Newton (ação e reação).
+E) a Lei de Coulomb.
+G: D | O jato é empurrado para frente; a mangueira, para trás.

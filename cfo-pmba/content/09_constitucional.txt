@@ -1,0 +1,336 @@
+@D Direito Constitucional e Constituição da Bahia | #8a1c1c | Parte da disciplina Direito (20 questões na PM, 10 no BM) · 3º critério de desempate · em 2025: Forças Armadas, princípios fundamentais, competência da União, domicílio e Justiça Militar estadual
+
+@A Princípios fundamentais (arts. 1º a 4º da CF) | 4 | PM 2025, Q73 ("soberania nacional")
+**Art. 1º** – A República Federativa do Brasil, formada pela **união indissolúvel** dos Estados, Municípios e DF, constitui-se em **Estado Democrático de Direito** e tem como **fundamentos** (mnemônico **SO-CI-DI-VA-PLU**):
+- **SO**berania; **CI**dadania; **DI**gnidade da pessoa humana; **VA**lores sociais do trabalho e da livre iniciativa; **PLU**ralismo político.
+- Parágrafo único: "**Todo o poder emana do povo**, que o exerce por meio de representantes eleitos ou diretamente".
+**Art. 2º** – São **Poderes** da União, **independentes e harmônicos** entre si, o Legislativo, o Executivo e o Judiciário.
+**Art. 3º** – **Objetivos fundamentais** (verbos de ação – mnemônico **CON-GA-ER-PRO**):
+- **CON**struir uma sociedade livre, justa e solidária; **GA**rantir o desenvolvimento nacional; **ER**radicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; **PRO**mover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.
+**Art. 4º** – Princípios nas **relações internacionais**: independência nacional; prevalência dos direitos humanos; autodeterminação dos povos; não intervenção; igualdade entre os Estados; defesa da paz; solução pacífica dos conflitos; **repúdio ao terrorismo e ao racismo**; cooperação entre os povos para o progresso da humanidade; concessão de asilo político. Parágrafo único: integração econômica, política, social e cultural dos povos da **América Latina**.
+!> **Fundamento** é substantivo (soberania, cidadania…); **objetivo** começa com verbo (construir, garantir…). A UNEB misturou isso em 2025 com alternativas absurdas ("extinção da diversidade cultural", "subordinação dos Estados ao governo central").
+Q: [UNEB 2025 – PM, Q73] Qual dos itens representa corretamente um princípio fundamental da CF/88?
+A) Extinção da diversidade cultural.
+B) Centralização do poder em nível federal.
+C) Soberania nacional.
+D) Separação absoluta entre Estado e sociedade.
+E) Subordinação dos Estados ao governo central.
+G: C | Soberania é fundamento (art. 1º, I).
+Q: [Estilo UNEB] É objetivo fundamental da República (art. 3º):
+A) a dignidade da pessoa humana.
+B) o pluralismo político.
+C) erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.
+D) a soberania.
+E) a concessão de asilo político.
+G: C | A, B e D são fundamentos; E é princípio das relações internacionais.
+Q: [Estilo UNEB] Rege as relações internacionais do Brasil:
+A) o repúdio ao terrorismo e ao racismo.
+B) a intervenção nos Estados que violem direitos humanos.
+C) a livre iniciativa.
+D) a cidadania.
+E) a valorização do trabalho.
+G: A | Art. 4º, VIII.
+Q: [Estilo UNEB] Segundo o art. 1º, parágrafo único, o poder:
+A) emana do povo, exercido por representantes eleitos ou diretamente.
+B) pertence às Forças Armadas em caso de crise.
+C) emana da Constituição, e não do povo.
+D) é exercido exclusivamente pelo Congresso.
+E) emana do Estado.
+G: A | Soberania popular (democracia semidireta: plebiscito, referendo, iniciativa popular).
+Q: [Estilo UNEB] A forma de Estado, a forma de governo e o regime adotados pela CF/88 são, respectivamente:
+A) federação, monarquia e parlamentarismo.
+B) confederação, república e presidencialismo.
+C) unitário, república e autocracia.
+D) federação, república e democracia (Estado Democrático de Direito).
+E) unitário, monarquia e democracia.
+G: D | Sistema de governo: presidencialismo.
+
+@A Direitos e deveres individuais e coletivos (art. 5º) e remédios constitucionais | 5 | BM 2025, Q80 (inviolabilidade do domicílio). O artigo mais cobrado da CF em concursos policiais
+@H Incisos que mais caem na atividade policial e de bombeiro
+- **II** – ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei (**legalidade**).
+- **III** – ninguém será submetido a **tortura** nem a tratamento desumano ou degradante.
+- **IV** – é livre a manifestação do pensamento, **sendo vedado o anonimato**.
+- **X** – são invioláveis a intimidade, a vida privada, a honra e a imagem.
+- **XI** – a **casa é asilo inviolável** do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, **salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial**. (Flagrante, desastre e socorro: **a qualquer hora**; ordem judicial: **só de dia**.)
+- **XII** – sigilo da correspondência, das comunicações telegráficas, de dados e telefônicas (interceptação telefônica só por ordem judicial, para investigação criminal ou instrução processual penal).
+- **XVI** – reunião pacífica, **sem armas**, em locais abertos ao público, **independentemente de autorização**, exigido apenas **prévio aviso** à autoridade.
+- **XVII a XX** – liberdade de associação para fins lícitos, **vedada a de caráter paramilitar**; ninguém é obrigado a associar-se.
+- **XXXVII e LIII** – não haverá juízo ou tribunal de exceção; ninguém será processado nem sentenciado senão pela autoridade competente (juiz natural).
+- **XXXVIII** – **júri**: julga os crimes **dolosos contra a vida**; plenitude de defesa, sigilo das votações, soberania dos veredictos.
+- **XXXIX** – não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal (**legalidade e anterioridade penal**). **XL** – a lei penal **não retroagirá, salvo para beneficiar o réu**.
+- **XLII** – **racismo**: crime **inafiançável e imprescritível**, sujeito à pena de reclusão.
+- **XLIII** – **inafiançáveis e insuscetíveis de graça ou anistia**: **tortura, tráfico** de drogas, **terrorismo** e **hediondos** (mnemônico **3TH**).
+- **XLIV** – **inafiançável e imprescritível**: ação de **grupos armados**, civis ou militares, contra a ordem constitucional e o Estado Democrático (mnemônico **RAÇÃO** = Racismo + Ação de grupos armados).
+- **XLVII** – não haverá penas: de morte (salvo guerra declarada), de caráter perpétuo, de trabalhos forçados, de banimento, cruéis.
+- **XLIX** – é assegurado aos presos o respeito à integridade física e moral.
+- **LVII** – ninguém será considerado culpado até o **trânsito em julgado** de sentença penal condenatória (presunção de inocência).
+- **LXI** – ninguém será preso senão em **flagrante delito** ou por **ordem escrita e fundamentada de autoridade judiciária** competente, **salvo nos casos de transgressão militar ou crime propriamente militar**, definidos em lei.
+- **LXII a LXIV** – a prisão será comunicada imediatamente ao juiz e à família; o preso será informado de seus direitos, entre os quais o de **permanecer calado**; tem direito à identificação dos responsáveis por sua prisão.
+- **LXV** – a prisão ilegal será imediatamente **relaxada** pela autoridade judiciária.
+@H Remédios constitucionais
+T| Remédio | Protege | Observações
+T| Habeas corpus (LXVIII) | Liberdade de locomoção | Gratuito; qualquer pessoa pode impetrar, sem advogado. **Não cabe HC em relação a punições disciplinares militares** (art. 142, §2º) — mas cabe para discutir legalidade (competência, previsão legal)
+T| Habeas data (LXXII) | Acesso ou retificação de informações pessoais em bancos de dados públicos ou de caráter público | Gratuito
+T| Mandado de segurança (LXIX) | Direito líquido e certo não amparado por HC ou HD, contra ilegalidade ou abuso de autoridade | Coletivo: partido político com representação no CN, sindicato, entidade de classe ou associação (1 ano de funcionamento)
+T| Mandado de injunção (LXXI) | Falta de norma regulamentadora que torne inviável o exercício de direitos | Ex.: greve de servidores civis (STF aplicou a lei de greve privada)
+T| Ação popular (LXXIII) | Anular ato lesivo ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico-cultural | Qualquer **cidadão** (eleitor); isento de custas, salvo má-fé
+!> **Inviolabilidade do domicílio** é a pegadinha preferida da banca para bombeiros e policiais: entrar em casa **sem autorização** para **salvar vítimas de desabamento** (desastre/socorro) é **legal a qualquer hora**. Também é legal o ingresso em **flagrante delito**, mesmo à noite (STF: desde que amparado em fundadas razões, justificadas posteriormente).
+Q: [UNEB 2025 – BM, Q80] Em resgate em área de risco, o Tenente João ordenou a entrada da equipe em uma residência para salvar vítimas de desabamento iminente, sem autorização do proprietário. Em relação à inviolabilidade domiciliar (art. 5º):
+A) A ação foi ilegal, pois deveria haver consentimento formalizado.
+B) A ação foi legal, pois ocorreu em caso de emergência para proteger a vida, conforme a Constituição permite.
+C) A ação foi ilegal, pois só pode ocorrer com autorização judicial.
+D) A ação foi ilegal, pois só forças federais podem agir.
+E) A inviolabilidade domiciliar não comporta exceções.
+G: B | Desastre e prestação de socorro autorizam o ingresso a qualquer hora.
+Q: [Estilo UNEB] São inafiançáveis e insuscetíveis de graça ou anistia:
+A) racismo e ação de grupos armados.
+B) tortura, tráfico ilícito de drogas, terrorismo e crimes hediondos.
+C) apenas os crimes hediondos.
+D) homicídio simples e roubo.
+E) todos os crimes militares.
+G: B | 3TH. Racismo e ação de grupos armados são imprescritíveis (A).
+Q: [Estilo UNEB] Um oficial, por transgressão disciplinar prevista em regulamento, determina a detenção de um subordinado. Segundo a CF:
+A) a prisão só pode ocorrer à noite.
+B) cabe habeas corpus para discutir o mérito da punição disciplinar.
+C) a prisão é inconstitucional, pois só o juiz pode prender.
+D) a CF admite a prisão sem flagrante ou ordem judicial nos casos de transgressão militar ou crime propriamente militar definidos em lei.
+E) a prisão depende de autorização do Ministério Público.
+G: D | Art. 5º, LXI. Não cabe HC quanto ao mérito da punição disciplinar (art. 142, §2º).
+Q: [Estilo UNEB] Policiais cumprem mandado judicial de busca e apreensão domiciliar. Esse mandado pode ser cumprido:
+A) apenas com a presença do juiz.
+B) a qualquer hora do dia ou da noite.
+C) somente à noite.
+D) somente durante o dia.
+E) somente com autorização do síndico.
+G: D | Determinação judicial: durante o dia (art. 5º, XI).
+Q: [Estilo UNEB] Para garantir o acesso a informações pessoais constantes em banco de dados de órgão público, o remédio adequado é:
+A) habeas corpus.
+B) habeas data.
+C) mandado de segurança coletivo.
+D) mandado de injunção.
+E) ação popular.
+G: B | Informações relativas à pessoa do impetrante.
+
+@A Nacionalidade e direitos políticos (arts. 12 a 16) | 3 | Itens 2.2 e 2.3 do edital; elegibilidade do militar
+@H Nacionalidade
+- **Brasileiro nato** (art. 12, I): a) nascidos no Brasil, ainda que de pais estrangeiros, **desde que estes não estejam a serviço de seu país**; b) nascidos no estrangeiro, de pai ou mãe brasileiro, **a serviço do Brasil**; c) nascidos no estrangeiro de pai ou mãe brasileiro, desde que **registrados em repartição brasileira competente** ou venham a residir no Brasil e optem, a qualquer tempo após a maioridade, pela nacionalidade brasileira.
+- **Naturalizado**: estrangeiros de países de língua portuguesa — 1 ano ininterrupto de residência e idoneidade moral; demais — 15 anos ininterruptos e sem condenação penal (naturalização extraordinária).
+- **Cargos privativos de brasileiro nato** (mnemônico **MP3.COM**): **M**inistro do STF; **P**residente e Vice da República, **P**residente da Câmara, **P**residente do Senado; **C**arreira diplomática; **O**ficial das Forças Armadas; **M**inistro de Estado da Defesa.
+- Brasileiro **nato nunca será extraditado**; o naturalizado, só por crime comum praticado antes da naturalização ou comprovado envolvimento em tráfico de drogas.
+@H Direitos políticos
+- **Voto obrigatório**: 18 a 70 anos. **Facultativo**: analfabetos, maiores de 70 e de 16 a 18 anos. **Inalistáveis**: estrangeiros e, durante o serviço militar obrigatório, os **conscritos**.
+- **Idades mínimas para concorrer**: **35** – Presidente, Vice e Senador; **30** – Governador e Vice; **21** – Deputado (federal, estadual/distrital), Prefeito, Vice e juiz de paz; **18** – Vereador.
+- **Militar alistável é elegível** (art. 14, §8º): **menos de 10 anos de serviço** → deve **afastar-se** da atividade; **mais de 10 anos** → é **agregado** e, se eleito, passa automaticamente à **inatividade** no ato da diplomação. Militar da ativa **não pode estar filiado a partido** (art. 142, §3º, V).
+- **Vedada a cassação** de direitos políticos. **Perda ou suspensão** (art. 15): cancelamento da naturalização; incapacidade civil absoluta; **condenação criminal transitada em julgado, enquanto durarem seus efeitos**; recusa de cumprir obrigação a todos imposta ou prestação alternativa; improbidade administrativa.
+Q: [Estilo UNEB] É cargo privativo de brasileiro nato:
+A) Ministro do STJ.
+B) Oficial das Forças Armadas.
+C) Governador de Estado.
+D) Deputado Federal.
+E) Senador da República.
+G: B | MP3.COM. Oficial da PM não está na lista.
+Q: [Estilo UNEB] Um capitão PM com 12 anos de serviço quer se candidatar a deputado estadual. Segundo a CF:
+A) precisa de autorização do Governador.
+B) não pode, pois militar é inelegível.
+C) deve afastar-se definitivamente antes do registro.
+D) pode exercer o mandato e continuar na ativa.
+E) será agregado pela autoridade superior e, se eleito, passará automaticamente à inatividade no ato da diplomação.
+G: E | Mais de 10 anos de serviço (art. 14, §8º, II).
+Q: [Estilo UNEB] O voto é facultativo para:
+A) maiores de 18 e menores de 70 anos.
+B) estrangeiros residentes.
+C) analfabetos, maiores de 70 anos e maiores de 16 e menores de 18 anos.
+D) militares da ativa.
+E) servidores públicos.
+G: C | Art. 14, §1º, II.
+Q: [Estilo UNEB] A idade mínima para concorrer a Governador é:
+A) 21 anos.
+B) 30 anos.
+C) 18 anos.
+D) 35 anos.
+E) 25 anos.
+G: B | 35 para Presidente e Senador; 21 para Deputado e Prefeito.
+Q: [Estilo UNEB] É hipótese de suspensão dos direitos políticos:
+A) cassação por decisão do Presidente.
+B) indiciamento em inquérito policial.
+C) mudança de domicílio eleitoral.
+D) prisão em flagrante.
+E) condenação criminal transitada em julgado, enquanto durarem seus efeitos.
+G: E | Não existe cassação de direitos políticos (art. 15).
+
+@A Organização do Estado: entes, competências e Administração Pública (arts. 18 a 41) | 4 | PM 2025, Q75 (competência exclusiva da União)
+@H Federação e competências
+- Entes federativos **autônomos**: União, Estados, DF e Municípios (art. 18). Brasília é a capital federal. Territórios integram a União.
+T| Competência | Artigo | Natureza | Exemplos
+T| **Exclusiva** da União (administrativa) | 21 | Indelegável | **Declarar guerra e celebrar a paz**, manter relações com Estados estrangeiros, assegurar a defesa nacional, emitir moeda, **organizar e manter a PF, PRF e PFF**, decretar estado de sítio, de defesa e intervenção federal
+T| **Privativa** da União (legislar) | 22 | Delegável aos Estados por lei complementar | Direito **civil, penal, processual, eleitoral, militar**, do trabalho; **trânsito e transporte**; normas gerais de organização, efetivos, material bélico, garantias, convocação e mobilização das **polícias militares e corpos de bombeiros**
+T| **Comum** (administrativa) | 23 | Todos os entes | Proteger o meio ambiente, combater a poluição, cuidar da saúde, preservar florestas, combater causas da pobreza
+T| **Concorrente** (legislar) | 24 | União (normas gerais) + Estados/DF | Direito tributário, financeiro, penitenciário, urbanístico; proteção ao meio ambiente; educação; **organização, garantias, direitos e deveres das polícias civis**
+- Estados têm competência **remanescente/residual** (art. 25, §1º); Municípios, assuntos de **interesse local** (art. 30).
+@H Administração Pública (art. 37)
+- Princípios expressos (**LIMPE**): **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade, **E**ficiência.
+- Concurso público: validade **até 2 anos, prorrogável uma vez por igual período**; cargos em comissão (livre nomeação e exoneração) e funções de confiança (só para servidores efetivos) destinam-se a **direção, chefia e assessoramento**. Vedado o **nepotismo** (Súmula Vinculante 13).
+- Acumulação remunerada de cargos é vedada, exceto se houver compatibilidade de horários: 2 de professor; 1 de professor + 1 técnico/científico; 2 privativos de profissionais de saúde. Aos **militares dos Estados** aplica-se a regra, com prevalência da atividade militar (art. 42, §3º).
+- **Responsabilidade objetiva do Estado** (art. 37, §6º): pessoas jurídicas de direito público e privadas prestadoras de serviço público respondem pelos danos que seus agentes causarem a terceiros, assegurado o **direito de regresso** contra o responsável nos casos de **dolo ou culpa**.
+- Improbidade (§4º): suspensão dos direitos políticos, perda da função, indisponibilidade dos bens e ressarcimento ao erário.
+@H Militares dos Estados, do DF e dos Territórios (art. 42)
+- "Os membros das **Polícias Militares e Corpos de Bombeiros Militares**, instituições organizadas com base na **hierarquia e disciplina**, são militares dos Estados, do Distrito Federal e dos Territórios."
+- Aplicam-se a eles o art. 14, §8º (elegibilidade) e o art. 142, §§2º e 3º (vedação de HC em punição disciplinar, **proibição de sindicalização e greve**, vedação de filiação partidária na ativa, patentes conferidas pelo Governador etc.).
+Q: [UNEB 2025 – PM, Q75] Segundo a Constituição Federal, é competência exclusiva da União:
+A) Estabelecer normas gerais de saúde pública.
+B) Legislar sobre trânsito e transporte.
+C) Exercer o poder de polícia ambiental.
+D) Declarar guerra e celebrar a paz.
+E) Organizar e prestar serviços de segurança pública.
+G: D | Art. 21, II. Trânsito é competência privativa de legislar (art. 22), não "exclusiva".
+Q: [Estilo UNEB] Compete privativamente à União legislar sobre:
+A) direito penitenciário.
+B) direito penal, processual e militar.
+C) proteção ao meio ambiente.
+D) assuntos de interesse local.
+E) educação.
+G: B | Art. 22, I. A, C e E são concorrentes (art. 24).
+Q: [Estilo UNEB] O prazo de validade de um concurso público é de:
+A) 6 meses, sempre.
+B) 5 anos.
+C) 4 anos improrrogáveis.
+D) até 2 anos, prorrogável uma vez por igual período.
+E) até 1 ano, prorrogável indefinidamente.
+G: D | Art. 37, III. (O edital do CFO fixou 6 meses, prorrogável por igual período — dentro do limite constitucional.)
+Q: [Estilo UNEB] Uma viatura da PMBA, em serviço, colide com um carro particular por imprudência do motorista policial. Quanto à responsabilidade:
+A) o Estado responde objetivamente perante a vítima, com direito de regresso contra o policial em caso de dolo ou culpa.
+B) só o Comandante-Geral responde.
+C) o policial responde diretamente perante a vítima, e o Estado nunca.
+D) ninguém responde, por se tratar de serviço público.
+E) a vítima precisa provar a culpa do Estado.
+G: A | Art. 37, §6º; o Estatuto da PMBA (art. 50) também prevê a ação regressiva.
+Q: [Estilo UNEB] Aos militares estaduais é vedado(a):
+A) votar.
+B) a estabilidade.
+C) a sindicalização e a greve.
+D) o uso de uniforme fora do serviço.
+E) acumular cargo de professor, havendo compatibilidade de horários.
+G: C | Art. 142, §3º, IV, aplicado pelo art. 42, §1º.
+
+@A Defesa do Estado: estados de exceção, Forças Armadas e segurança pública (arts. 136 a 144) | 5 | PM 2025, Q62 (missão das Forças Armadas). Base de toda a carreira
+@H Estado de defesa × estado de sítio
+T| | Estado de defesa (art. 136) | Estado de sítio (art. 137)
+T| Hipóteses | Preservar ou restabelecer a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza | I – comoção grave de repercussão nacional ou ineficácia do estado de defesa; II – declaração de guerra ou resposta a agressão armada estrangeira
+T| Quem decreta | Presidente, ouvidos os Conselhos da República e de Defesa Nacional | Presidente, após **autorização prévia do Congresso** (maioria absoluta)
+T| Controle do Congresso | Posterior: decreto enviado em 24 h; CN decide em 10 dias | Prévio
+T| Prazo | Até **30 dias**, prorrogável **uma vez** por igual período | Comoção: até 30 dias, prorrogável sucessivamente por igual período; guerra: pelo tempo que durar
+T| Abrangência | Locais restritos e determinados | Pode ser nacional
+@H Forças Armadas (art. 142)
+- **Marinha, Exército e Aeronáutica**: instituições nacionais **permanentes e regulares**, organizadas com base na **hierarquia e na disciplina**, sob a **autoridade suprema do Presidente da República**.
+- Destinam-se à **defesa da Pátria**, à **garantia dos poderes constitucionais** e, por iniciativa de qualquer destes, da **lei e da ordem** (GLO).
+- §2º: **Não caberá habeas corpus em relação a punições disciplinares militares.**
+- §3º: militares não podem se **sindicalizar** nem fazer **greve**; enquanto na ativa, não podem estar **filiados a partidos políticos**; patentes conferidas pelo Presidente (Forças Armadas) — nos Estados, pelo **Governador**; o oficial só perde o posto e a patente se for julgado **indigno do oficialato ou com ele incompatível**, por decisão de tribunal militar (nos Estados, do Tribunal competente); condenado a pena privativa de liberdade **superior a 2 anos** por sentença transitada em julgado, será submetido a esse julgamento.
+@H Segurança pública (art. 144)
+"A segurança pública, **dever do Estado, direito e responsabilidade de todos**, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio", por meio dos órgãos:
+T| Órgão | Atribuição principal
+T| Polícia Federal | Polícia judiciária da União; crimes contra bens, serviços e interesses da União; tráfico internacional; polícia marítima, aeroportuária e de fronteiras
+T| Polícia Rodoviária Federal | Patrulhamento ostensivo das rodovias federais
+T| Polícia Ferroviária Federal | Patrulhamento ostensivo das ferrovias federais
+T| Polícias Civis | Dirigidas por delegados de carreira: **polícia judiciária e apuração de infrações penais, exceto as militares** (e as da União)
+T| **Polícias Militares** | **Polícia ostensiva e preservação da ordem pública**
+T| **Corpos de Bombeiros Militares** | Além das atribuições definidas em lei, a **execução de atividades de defesa civil**
+T| Polícias Penais (EC 104/2019) | Segurança dos estabelecimentos penais
+- §6º: as **PMs e os CBMs, forças auxiliares e reserva do Exército**, subordinam-se, juntamente com as polícias civis e penais, aos **Governadores** dos Estados e do DF.
+- §8º: os Municípios podem constituir **guardas municipais** para proteção de seus bens, serviços e instalações.
+!> A PM **não** faz polícia judiciária comum (isso é da Polícia Civil), mas exerce a **polícia judiciária militar** em relação aos seus integrantes (IPM) — e a Constituição da Bahia diz isso expressamente (art. 148, IV).
+Q: [UNEB 2025 – PM, Q62] Qual é a principal missão das Forças Armadas, segundo a Constituição Federal?
+A) Legislar sobre segurança interna.
+B) Fiscalizar o cumprimento de normas ambientais.
+C) Promover políticas públicas de segurança.
+D) Coordenar as ações das polícias militares.
+E) Garantir a soberania nacional e a lei e a ordem.
+G: E | Defesa da Pátria, garantia dos poderes constitucionais e da lei e da ordem.
+Q: [Estilo UNEB] Às polícias militares cabem:
+A) a polícia judiciária e a apuração de infrações penais comuns.
+B) a polícia ostensiva e a preservação da ordem pública.
+C) a execução de atividades de defesa civil, exclusivamente.
+D) o patrulhamento ostensivo das rodovias federais.
+E) a segurança dos estabelecimentos penais.
+G: B | Art. 144, §5º. C é dos bombeiros; D, da PRF; E, da polícia penal.
+Q: [Estilo UNEB] O estado de sítio, no caso de comoção grave de repercussão nacional:
+A) dispensa a oitiva dos Conselhos.
+B) é decretado pelo Presidente sem consulta ao Congresso.
+C) é decretado pelo Governador.
+D) depende de autorização prévia do Congresso Nacional e não pode ser decretado por mais de 30 dias de cada vez.
+E) dura no máximo 60 dias, sem prorrogação.
+G: D | Art. 137 e 138, §1º.
+Q: [Estilo UNEB] As polícias militares e os corpos de bombeiros militares, segundo a CF:
+A) integram as Forças Armadas.
+B) subordinam-se ao Ministério da Defesa.
+C) subordinam-se ao Presidente da República.
+D) são órgãos federais.
+E) são forças auxiliares e reserva do Exército e subordinam-se aos Governadores.
+G: E | Art. 144, §6º.
+Q: [Estilo UNEB] O estado de defesa:
+A) pode ser decretado em caso de guerra declarada.
+B) não admite qualquer restrição de direitos.
+C) é decretado pelo STF.
+D) exige autorização prévia do Congresso.
+E) pode durar até 30 dias, prorrogável uma vez por igual período, em locais restritos e determinados.
+G: E | Controle do Congresso é posterior (24 h para envio; decisão em 10 dias).
+
+@A Constituição do Estado da Bahia | 4 | PM 2025, Q78 (Justiça Militar estadual). Edital: servidores militares, Poder Executivo, Justiça Militar, Segurança Pública, Família, Mulher, Criança, Idoso, Deficiente, Negro e Índio
+@H Servidores públicos militares (arts. 46 a 48)
+- **Art. 46**: são servidores militares estaduais os integrantes da **PM e do CBM**, cuja disciplina será estabelecida em **estatuto próprio** (Lei 7.990/2001).
+- §2º: os **postos e as patentes** dos oficiais são conferidos pelo **Governador**; a **graduação dos praças**, pelo **Comandante-Geral** (da PM ou do CBM).
+- §3º: o militar da ativa que tomar posse em **cargo civil permanente** será transferido para a reserva, salvo cargo de **professor** ou privativo de **profissional de saúde**, com compatibilidade de horários e até **20 horas semanais**.
+- §4º: o militar que aceitar cargo, emprego ou função pública **temporária, não eletiva**, fica **agregado** (só promovido por antiguidade); depois de 2 anos de afastamento, contínuos ou não, é transferido para a reserva.
+- §5º: o militar condenado a pena privativa de liberdade **superior a 2 anos**, por sentença transitada em julgado, será **excluído** da Corporação.
+- §6º: o **oficial** só perderá o posto e a patente se julgado **indigno do oficialato ou com ele incompatível**, mediante **Conselho de Justificação** e por decisão da Justiça Militar.
+- §8º: sanção disciplinar que importe cerceamento de liberdade será cumprida **em área livre de quartel**.
+- **Art. 47, §1º**: o **soldo nunca será inferior ao salário mínimo**. **Art. 48, §1º**: elegibilidade do militar (menos de 10 anos: afasta-se; mais de 10: agregado e, se eleito, inatividade na diplomação).
+@H Governador (arts. 104 e 105)
+Compete privativamente ao Governador, entre outras: representar o Estado; exercer a direção superior da administração com os Secretários; sancionar, promulgar, vetar leis e expedir decretos; nomear Desembargadores (quinto), Procurador-Geral de Justiça, Defensor Público-Geral e Conselheiros dos Tribunais de Contas; **decretar situação de emergência e estado de calamidade pública**; decretar intervenção em Município; solicitar intervenção federal; e **exercer o comando supremo da Polícia Militar e do Corpo de Bombeiros Militar, promover seus oficiais e nomeá-los para os cargos que lhe são privativos** (art. 105, XX). O Governador e o Vice não podem, sem licença da Assembleia Legislativa, ausentar-se **do País por mais de 15 dias** ou **do Estado por mais de 30 dias**, sob pena de perda do mandato (art. 104).
+@H Justiça Militar (art. 128)
+- Exercida em **1º grau** pelo **Conselho de Justiça Militar** e, em **2º grau**, pelo **Tribunal de Justiça**, a quem cabe decidir sobre a **perda do posto e da patente dos oficiais e da graduação dos praças**. Lei estadual pode criar, por proposta do TJ, o Tribunal de Justiça Militar (a Bahia não tem TJM).
+- Pela CF (art. 125, §4º): compete à Justiça Militar estadual **processar e julgar os militares dos Estados nos crimes militares definidos em lei** e as ações judiciais contra **atos disciplinares** militares, **ressalvada a competência do júri quando a vítima for civil** (crime doloso contra a vida). O **juiz de direito** julga singularmente os crimes militares cometidos **contra civis** e as ações contra atos disciplinares; o **Conselho de Justiça**, presidido pelo juiz de direito, julga os **demais crimes militares** (§5º).
+@H Segurança Pública (arts. 146 a 148-B)
+- **Art. 146**: a segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para preservação da ordem pública e da incolumidade das pessoas e do patrimônio; órgãos concentrados em **Secretaria única** (exceto a Polícia Penal); fiscalização por um **Conselho de Segurança Pública**.
+- **Art. 147**: Polícia Civil, dirigida por **Delegado de carreira**: polícia judiciária e apuração de infrações penais, **exceto as militares**.
+- **Art. 148**: à **Polícia Militar**, força pública estadual, instituição permanente, organizada com base na hierarquia e disciplina, competem: **polícia ostensiva de segurança, de trânsito urbano e rodoviário, de florestas e mananciais**, prevenção criminal, preservação e restauração da ordem pública; **instrução e orientação das guardas municipais**; **polícia judiciária militar** em relação a seus integrantes; garantia ao exercício do poder de polícia dos órgãos públicos (fazendário, sanitário, ambiental, uso do solo e patrimônio cultural). Parágrafo único: a PM, **força auxiliar e reserva do Exército**, será comandada por **oficial da ativa do último posto (Coronel)** do Quadro de Oficiais, **nomeado pelo Governador**.
+- **Art. 148-A**: ao **Corpo de Bombeiros Militar**: **defesa civil**; prevenção e combate a incêndios e a situações de pânico; busca, resgate e salvamento de pessoas e bens; instrução de bombeiros voluntários; polícia judiciária militar sobre seus integrantes. Comandado por Coronel BM da ativa, nomeado pelo Governador.
+@H Ordem social: Mulher, Criança, Idoso, Deficiente, Negro e Índio
+- **Mulher** (arts. 280-282): proteção do mercado de trabalho; política de combate e prevenção à **violência contra a mulher**; imagem social da mulher como mãe, trabalhadora e cidadã em igualdade de condições.
+- **Criança e adolescente** (art. 283): prioridade absoluta (vida, saúde, educação, dignidade). **Idoso** (art. 284): amparo, dignidade e direito ao trabalho; família como espaço preferencial de atendimento. **Pessoa com deficiência** (art. 285): plena inserção na vida econômica e social.
+- **Negro** (arts. 286-290): a sociedade baiana é marcada pela presença afro-brasileira e o **racismo é crime inafiançável e imprescritível**; o Estado não pode licitar nem manter intercâmbio oficial com países de **política oficial de discriminação racial**; a rede estadual de ensino e os **cursos de formação do servidor civil e militar** incluirão disciplina que valorize a participação do negro; **publicidade estadual com mais de duas pessoas deve incluir uma pessoa negra** (art. 289); **20 de novembro – Dia da Consciência Negra** (art. 290).
+- **Índio** (art. 291): o Estado colabora com a União em benefício dos índios; acesso à água sem ônus aos povos em terras escassas em recursos hídricos; estudo da cultura e história do índio nas escolas.
+Q: [UNEB 2025 – PM, Q78] Um policial militar foi acusado de infração no exercício das funções. Considerando a Constituição da Bahia, a principal função da Justiça Militar estadual é:
+A) Julgar crimes comuns cometidos por militares estaduais.
+B) Resolver conflitos administrativos internos.
+C) Coordenar ações de segurança pública.
+D) Proteger a soberania nacional.
+E) Processar e julgar os policiais militares e bombeiros militares nos crimes militares definidos em lei.
+G: E | Crimes comuns vão à Justiça comum.
+Q: [Estilo UNEB] Segundo a Constituição da Bahia, a graduação dos praças da Polícia Militar é conferida:
+A) pelo Tribunal de Justiça.
+B) pelo Secretário da Segurança Pública.
+C) pelo Governador.
+D) pela Assembleia Legislativa.
+E) pelo Comandante-Geral da Polícia Militar.
+G: E | Os postos e patentes dos oficiais, pelo Governador (art. 46, §2º).
+Q: [Estilo UNEB] Pela Constituição baiana, o militar estadual condenado por sentença transitada em julgado a pena privativa de liberdade superior a 2 anos:
+A) é apenas advertido.
+B) mantém o cargo até a aposentadoria.
+C) é transferido para a reserva remunerada.
+D) será excluído da Corporação.
+E) é agregado por 2 anos.
+G: D | Art. 46, §5º (o oficial passa por julgamento de indignidade).
+Q: [Estilo UNEB] É atribuição da Polícia Militar prevista na Constituição da Bahia:
+A) apurar infrações penais comuns como polícia judiciária.
+B) polícia ostensiva de trânsito urbano e rodoviário e de florestas e mananciais.
+C) administrar o sistema penitenciário.
+D) prevenção e combate a incêndios como atividade exclusiva.
+E) julgar transgressões dos guardas municipais.
+G: B | Art. 148, I. Incêndios são do CBM (art. 148-A).
+Q: [Estilo UNEB] A Constituição do Estado da Bahia determina que, na publicidade estadual com mais de duas pessoas:
+A) seja vedada a presença de militares.
+B) seja assegurada a inclusão de uma pessoa da raça negra.
+C) haja tradução em libras.
+D) seja incluída uma pessoa indígena.
+E) não haja distinção de qualquer natureza.
+G: B | Art. 289.

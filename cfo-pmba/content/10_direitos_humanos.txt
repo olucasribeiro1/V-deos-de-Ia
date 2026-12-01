@@ -1,0 +1,188 @@
+@D Direitos Humanos | #a0306b | 2 questões na PM 2025 e 2 no BM 2025 · tratados internacionais e Estatuto da Igualdade Racial da Bahia
+
+@A Declaração Universal dos Direitos Humanos (DUDH – 1948) | 4 | PM 2025, Q80 (limites da liberdade de expressão)
+- Adotada pela **Assembleia Geral da ONU em 10 de dezembro de 1948** (Resolução 217-A), após os horrores da 2ª Guerra. Tem **30 artigos**. Formalmente é uma **resolução (recomendação)**, não um tratado; hoje é considerada parte do costume internacional e fonte de inspiração das Constituições.
+- **Art. 1º**: "Todos os seres humanos nascem **livres e iguais em dignidade e em direitos**. São dotados de razão e consciência e devem agir em relação uns aos outros com **espírito de fraternidade**."
+- **Art. 2º**: não discriminação (raça, cor, sexo, língua, religião, opinião política, origem nacional ou social, riqueza, nascimento).
+- Direitos civis e políticos (arts. 3º a 21): vida, liberdade e segurança pessoal; proibição da **escravidão** e da **tortura**; reconhecimento como pessoa perante a lei; igualdade perante a lei; ninguém será arbitrariamente preso, detido ou exilado; **presunção de inocência**; irretroatividade da lei penal mais severa; vida privada; liberdade de locomoção; **asilo**; nacionalidade; casamento; propriedade; liberdade de **pensamento, consciência e religião**; **liberdade de opinião e expressão**; reunião e associação pacíficas; participação no governo e eleições periódicas.
+- Direitos econômicos, sociais e culturais (arts. 22 a 27): seguridade social, trabalho e salário justo, sindicalização, repouso e lazer, padrão de vida adequado, **educação** (instrução elementar obrigatória e gratuita), vida cultural.
+- **Art. 29**: toda pessoa tem **deveres para com a comunidade**; o exercício dos direitos está sujeito às **limitações determinadas por lei**, exclusivamente para assegurar o reconhecimento e o respeito dos direitos e liberdades de outrem e satisfazer as justas exigências da moral, da ordem pública e do bem-estar de uma sociedade democrática. **Art. 30**: nenhuma disposição pode ser interpretada para destruir os direitos ali previstos.
+@H Características dos direitos humanos (cai em toda prova de DH)
+**Universalidade** (de todos), **indivisibilidade e interdependência** (não há hierarquia entre civis e sociais), **inalienabilidade/indisponibilidade**, **imprescritibilidade**, **historicidade** (construídos ao longo do tempo), **relatividade/limitabilidade** (nenhum é absoluto, salvo exceções como a proibição da tortura e da escravidão), **vedação do retrocesso**.
+**Gerações/dimensões**: 1ª – liberdade (civis e políticos; abstenção do Estado); 2ª – igualdade (sociais, econômicos, culturais; prestação do Estado); 3ª – fraternidade/solidariedade (meio ambiente, paz, desenvolvimento, consumidor).
+!> **Liberdade de expressão não é absoluta**: pode ser limitada para proteger direitos de outrem — por exemplo, discurso que **incita ódio racial e violência** (também vedado pela Convenção Americana, art. 13.5, e criminalizado pela Lei 7.716/89). Críticas ao governo, opiniões contrárias à maioria e manifestações pacíficas são **protegidas**.
+Q: [UNEB 2025 – PM, Q80] De acordo com a Declaração Universal dos Direitos Humanos, qual situação pode justificar a limitação da liberdade de expressão?
+A) Discurso contrário a políticas públicas vigentes.
+B) Divulgação de notícias contrárias ao interesse do governo.
+C) Expressão de opiniões contrárias a um grupo majoritário.
+D) Publicação de materiais que incitem ódio racial e violência.
+E) Crítica ao governo local durante manifestação pública.
+G: D | Limitação para proteger direitos de outrem (art. 29); as demais são expressões legítimas.
+Q: [Estilo UNEB] A Declaração Universal dos Direitos Humanos foi adotada:
+A) pela OEA, em 1969, em San José.
+B) pela Assembleia Geral da ONU, em 10 de dezembro de 1948.
+C) pela Liga das Nações, em 1919.
+D) pelo Conselho de Segurança da ONU, em 1945.
+E) pela Assembleia Nacional francesa, em 1789.
+G: B | 1789 é a Declaração dos Direitos do Homem e do Cidadão.
+Q: [Estilo UNEB] A característica segundo a qual não há hierarquia entre direitos civis e direitos sociais, devendo ser protegidos em conjunto, é a:
+A) relatividade.
+B) indivisibilidade e interdependência.
+C) territorialidade.
+D) historicidade.
+E) prescritibilidade.
+G: B | Conferência de Viena (1993) consagrou a ideia.
+Q: [Estilo UNEB] São direitos de 2ª geração (dimensão):
+A) direitos sociais, como saúde, educação e trabalho.
+B) vida e liberdade de expressão.
+C) direito ao meio ambiente equilibrado.
+D) direito à paz.
+E) direito ao voto.
+G: A | Igualdade material, prestações do Estado.
+Q: [Estilo UNEB] Segundo a DUDH, toda pessoa acusada de um ato delituoso:
+A) é presumida culpada até prova em contrário.
+B) pode ser julgada por tribunal de exceção.
+C) tem o direito de ser presumida inocente até que a culpabilidade tenha sido provada de acordo com a lei, em julgamento público com garantias de defesa.
+D) não tem direito a advogado.
+E) pode receber pena mais grave criada após o fato.
+G: C | Art. 11 da DUDH.
+
+@A Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica – arts. 1º a 32) | 4 | BM 2025, Q72 (direitos suspensíveis em emergência)
+- Assinada em **1969** (San José, Costa Rica), no âmbito da **OEA**; promulgada no Brasil pelo **Decreto 678/1992**. Órgãos: **Comissão** Interamericana (Washington) e **Corte** Interamericana de Direitos Humanos (San José). O STF reconhece status **supralegal** (acima das leis, abaixo da CF) aos tratados de direitos humanos não aprovados com quórum de emenda — daí a **proibição da prisão civil do depositário infiel** (Súmula Vinculante 25); só resta a prisão civil do devedor de **alimentos**.
+@H Artigos que mais caem
+- **Art. 1º**: os Estados comprometem-se a respeitar os direitos e garantir seu livre exercício a toda pessoa, **sem discriminação**. "Pessoa" é **todo ser humano**.
+- **Art. 4º – Direito à vida**: protegido por lei e, **em geral, desde o momento da concepção**; ninguém pode ser privado da vida arbitrariamente. **Pena de morte**: não pode ser restabelecida nos Estados que a aboliram; não se aplica a delitos políticos, a menores de 18 anos, maiores de 70 nem a mulheres grávidas.
+- **Art. 5º – Integridade pessoal**: ninguém será submetido a **torturas** nem a penas ou tratos cruéis, desumanos ou degradantes; a pena não pode passar da pessoa do delinquente; processados separados dos condenados; menores separados dos adultos.
+- **Art. 6º**: proibição da **escravidão e da servidão**.
+- **Art. 7º – Liberdade pessoal**: ninguém pode ser privado da liberdade senão pelas causas e condições fixadas em lei; toda pessoa detida deve ser **conduzida, sem demora, à presença de um juiz** (fundamento da **audiência de custódia**); ninguém será detido por dívidas, **salvo inadimplemento de obrigação alimentar**.
+- **Art. 8º – Garantias judiciais**: juiz competente, independente e imparcial; presunção de inocência; direito de não depor contra si mesmo nem se declarar culpado; direito de recorrer; não ser processado novamente pelos mesmos fatos (ne bis in idem).
+- **Art. 9º**: legalidade e irretroatividade (salvo lei mais benéfica). **Art. 11**: honra e dignidade; **Art. 12**: consciência e religião; **Art. 13**: liberdade de pensamento e expressão — **sem censura prévia**, com responsabilidades ulteriores; **13.5: proibida a propaganda a favor da guerra e a apologia ao ódio nacional, racial ou religioso que incite à discriminação ou violência**.
+- **Art. 15**: direito de reunião pacífica e sem armas. **Art. 16**: associação. **Art. 22**: circulação e residência; **asilo**; não devolução (non-refoulement). **Art. 23**: direitos políticos. **Art. 24**: igualdade perante a lei. **Art. 25**: proteção judicial.
+- **Art. 27 – Suspensão de garantias**: em caso de guerra, perigo público ou emergência que ameace a independência ou segurança do Estado, podem ser suspensas obrigações, **na medida e pelo tempo estritamente necessários**. **NÃO podem ser suspensos**: reconhecimento da personalidade jurídica (art. 3), **vida** (4), **integridade pessoal** (5), **proibição da escravidão** (6), legalidade e retroatividade (9), **consciência e religião** (12), proteção da família (17), nome (18), direitos da criança (19), nacionalidade (20), direitos políticos (23) e as garantias judiciais indispensáveis.
+- **Art. 32**: deveres das pessoas: para com a família, a comunidade e a humanidade; os direitos são limitados pelos direitos dos demais, pela segurança de todos e pelas justas exigências do bem comum.
+Q: [UNEB 2025 – BM, Q72] Em estado de emergência, alguns direitos podem ser restringidos, sem comprometer direitos absolutos. Qual direito previsto no Pacto de São José pode ser limitado nessas circunstâncias?
+A) Direito à integridade pessoal.
+B) Direito à liberdade de expressão.
+C) Proibição da escravidão.
+D) Proibição de tortura.
+E) Direito à vida.
+G: B | A liberdade de expressão (art. 13) não está no rol do art. 27.2 dos direitos insuscetíveis de suspensão.
+Q: [Estilo UNEB] Segundo a Convenção Americana, ninguém deve ser detido por dívidas, exceto:
+A) o fiador de aluguel.
+B) o devedor de financiamento habitacional.
+C) o devedor de tributos.
+D) o depositário infiel.
+E) o inadimplente de obrigação alimentar.
+G: E | Art. 7.7; SV 25 do STF proíbe a prisão do depositário infiel.
+Q: [Estilo UNEB] A audiência de custódia, em que o preso em flagrante é apresentado ao juiz sem demora, tem fundamento na Convenção Americana no direito à:
+A) propriedade privada (art. 21).
+B) liberdade pessoal (art. 7º).
+C) livre circulação (art. 22).
+D) liberdade de associação (art. 16).
+E) nacionalidade (art. 20).
+G: B | Art. 7.5; no CPP, art. 310.
+Q: [Estilo UNEB] Segundo o Pacto de São José, a pena de morte:
+A) pode ser aplicada a crimes políticos.
+B) não pode ser restabelecida nos Estados que a tenham abolido.
+C) pode ser aplicada a mulheres grávidas.
+D) é obrigatória para crimes hediondos.
+E) pode ser aplicada a menores de 18 anos em crimes graves.
+G: B | Art. 4º, itens 3 e 5.
+Q: [Estilo UNEB] O Pacto de São José da Costa Rica foi celebrado no âmbito da:
+A) ONU, em 1948.
+B) OTAN, em 1949.
+C) OIT, em 1919.
+D) União Europeia, em 1950.
+E) OEA, em 1969.
+G: E | Sistema interamericano de direitos humanos.
+
+@A Convenção sobre Discriminação Racial (Decreto 65.810/69) e Convenção sobre Discriminação contra a Mulher – CEDAW (Decreto 4.377/02) | 4 | PM 2025, Q66 (fundamentos da discriminação racial)
+@H Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial (ONU, 1965)
+- **Art. 1º – Conceito**: "discriminação racial" é qualquer distinção, exclusão, restrição ou preferência **baseada em raça, cor, descendência ou origem nacional ou étnica** que tenha por objetivo ou efeito anular ou restringir o reconhecimento, gozo ou exercício, em igualdade de condições, dos direitos humanos e liberdades fundamentais.
+- Não se aplica a distinções entre cidadãos e não cidadãos feitas pelo Estado. **Ações afirmativas** (medidas especiais temporárias para assegurar o progresso de grupos raciais) **não são discriminação**, desde que não levem à manutenção de direitos separados e terminem quando alcançados os objetivos (art. 1º, §4º) — fundamento das **cotas**.
+- **Art. 4º**: os Estados devem declarar **delito punível por lei** toda difusão de ideias de superioridade ou ódio racial e o incitamento à discriminação, e proibir organizações racistas.
+- **Art. 5º**: garantir igualdade perante a lei, inclusive no acesso a tratamento igual perante tribunais, à **segurança pessoal e proteção contra violência**, direitos políticos, civis, econômicos, sociais e culturais, e acesso a locais e serviços públicos.
+- Cria o **Comitê para a Eliminação da Discriminação Racial (CERD)**.
+@H CEDAW – Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (ONU, 1979)
+- **Art. 1º**: discriminação contra a mulher = toda distinção, exclusão ou restrição **baseada no sexo** que tenha por objeto ou resultado prejudicar ou anular o reconhecimento, gozo ou exercício pela mulher, **independentemente de seu estado civil**, dos direitos humanos em igualdade com o homem.
+- **Art. 4º**: **medidas especiais de caráter temporário** para acelerar a igualdade de fato (ações afirmativas) **não são discriminação**; medidas de **proteção à maternidade** também não.
+- **Art. 5º**: modificar padrões socioculturais e estereótipos de papéis de homens e mulheres. **Art. 6º**: suprimir o **tráfico de mulheres** e a **exploração da prostituição**. Garantir participação na vida política (votar, ser votada, exercer cargos), educação, emprego (mesma remuneração), saúde, crédito, igualdade no casamento.
+- Comitê CEDAW monitora; o Protocolo Facultativo (Decreto 4.316/2002) permite petições individuais. A **Lei Maria da Penha** cita a CEDAW e a Convenção de Belém do Pará (1994).
+Q: [UNEB 2025 – PM, Q66] A Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial proíbe práticas discriminatórias baseadas em:
+A) Religião e orientação sexual.
+B) Deficiência física ou mental.
+C) Afiliações políticas.
+D) Condições socioeconômicas.
+E) Origem étnica ou racial.
+G: E | Art. 1º: raça, cor, descendência, origem nacional ou étnica.
+Q: [Estilo UNEB] Segundo a Convenção sobre Discriminação Racial, as ações afirmativas temporárias destinadas a assegurar o progresso de grupos raciais:
+A) constituem discriminação racial vedada.
+B) só podem ser adotadas por empresas privadas.
+C) devem ser permanentes.
+D) não são consideradas discriminação, desde que temporárias e encerradas ao alcançar seus objetivos.
+E) são proibidas no serviço público.
+G: D | Art. 1º, §4º — base das cotas raciais em concursos.
+Q: [Estilo UNEB] Pela CEDAW, discriminação contra a mulher é toda distinção baseada no sexo que prejudique seus direitos:
+A) independentemente de seu estado civil.
+B) apenas no mercado de trabalho.
+C) apenas se ela for casada.
+D) apenas quando praticada pelo Estado.
+E) somente se houver violência física.
+G: A | Art. 1º.
+Q: [Estilo UNEB] Pela CEDAW, as medidas de proteção à maternidade:
+A) foram proibidas.
+B) não são consideradas discriminatórias.
+C) só se aplicam a servidoras públicas.
+D) são discriminatórias.
+E) dependem de lei complementar.
+G: B | Art. 4º, item 2.
+Q: [Estilo UNEB] A Convenção sobre Discriminação Racial obriga os Estados a:
+A) tolerar organizações que difundem superioridade racial, em nome da liberdade de associação.
+B) declarar delito punível por lei a difusão de ideias de superioridade ou ódio racial e o incitamento à discriminação.
+C) impedir qualquer política de cotas.
+D) proibir o uso da palavra "raça".
+E) tratar igualmente nacionais e estrangeiros em todos os direitos políticos.
+G: B | Art. 4º.
+
+@A Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa da Bahia (Lei Estadual 13.182/2014) | 4 | BM 2025, Q79. Base também da reserva de 30% das vagas do CFO
+- **Objetivo** (art. 1º): **garantir à população negra a efetivação da igualdade de oportunidades, a defesa dos direitos individuais, coletivos e difusos e o combate à discriminação e às demais formas de intolerância racial e religiosa**.
+- Conceitos (art. 2º, em linha com o Estatuto federal – Lei 12.288/2010): **discriminação racial** (distinção baseada em raça, cor, descendência ou origem nacional ou étnica); **desigualdade racial**; **população negra** = pessoas que se autodeclaram **pretas e pardas** (quesito cor ou raça do IBGE); **ações afirmativas** = programas e medidas especiais para correção das desigualdades raciais e promoção da igualdade de oportunidades; **intolerância religiosa**.
+- Temas tratados: saúde da população negra, educação (ensino de História e Cultura Afro-Brasileira – Lei federal 10.639/2003), cultura, esporte e lazer, **direito à liberdade de consciência e de crença e ao livre exercício dos cultos religiosos de matriz africana**, acesso à terra e moradia (comunidades **quilombolas**), trabalho (**reserva de vagas**), meios de comunicação, **segurança pública e acesso à justiça** (combate à violência policial com recorte racial, formação dos agentes), e o Sistema Estadual de Promoção da Igualdade Racial.
+- **Reserva de 30% das vagas** nos concursos públicos estaduais para negros (regulamentada pelo Decreto 15.353/2014), com **autodeclaração** e verificação por **comissão de heteroidentificação** (critério fenotípico).
+- Na Bahia, a Secretaria de Promoção da Igualdade Racial e dos Povos e Comunidades Tradicionais (SEPROMI) coordena a política; existe a **Delegacia Especializada de Repressão a Crimes Raciais e de Intolerância Religiosa**.
+!> Em 2025 a banca escreveu a alternativa certa de forma truncada ("A promoção de políticas [contra a] discriminação racial e religiosa"); as erradas falavam em "proteção exclusiva de religiões majoritárias" e "proibição de religiões africanas" — absurdas.
+Q: [UNEB 2025 – BM, Q79] O Estatuto da Igualdade Racial e de Combate à Intolerância Religiosa da Bahia tem como objetivo principal:
+A) A separação entre Estado e religião sem proteção de direitos.
+B) A proteção exclusiva de práticas religiosas majoritárias.
+C) A exclusão de culturas minoritárias do debate público.
+D) A proibição da manifestação de religiões africanas.
+E) A promoção de políticas [de combate à] discriminação racial e religiosa.
+G: E | Igualdade de oportunidades e combate à intolerância racial e religiosa.
+Q: [Estilo UNEB] Para os fins do Estatuto da Igualdade Racial, considera-se população negra:
+A) os moradores de comunidades quilombolas.
+B) apenas descendentes comprovados de africanos escravizados.
+C) o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça do IBGE.
+D) apenas as pessoas que se declaram pretas.
+E) quem tiver ascendência africana até o 3º grau.
+G: C | Critério da autodeclaração (preto + pardo).
+Q: [Estilo UNEB] No concurso do CFO PM/BM, a reserva de vagas para candidatos negros corresponde a:
+A) 30% das vagas.
+B) 50% das vagas.
+C) 10% das vagas.
+D) 20% das vagas.
+E) não há reserva.
+G: A | Lei 13.182/2014 e Decreto 15.353/2014 (100 vagas = 70 + 30).
+Q: [Estilo UNEB] As ações afirmativas, segundo o Estatuto, são:
+A) políticas restritas à iniciativa privada.
+B) privilégios permanentes vedados pela Constituição.
+C) programas e medidas especiais para correção de desigualdades raciais e promoção da igualdade de oportunidades.
+D) penalidades aplicadas a quem pratica racismo.
+E) medidas exclusivamente educacionais.
+G: C | Mesmo conceito do Estatuto federal (Lei 12.288/2010).
+Q: [Estilo UNEB] O Estatuto da Igualdade Racial da Bahia assegura a liberdade de consciência e de crença e o livre exercício dos cultos religiosos, com atenção especial às religiões:
+A) estrangeiras.
+B) de matriz africana.
+C) majoritárias.
+D) oficiais do Estado.
+E) cristãs.
+G: B | Combate à intolerância religiosa contra candomblé, umbanda e outras.

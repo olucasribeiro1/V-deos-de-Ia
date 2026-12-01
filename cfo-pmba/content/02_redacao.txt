@@ -1,0 +1,50 @@
+@D Redação | #6b3fa0 | Vale 100 pontos — o mesmo que a prova objetiva inteira. Nota mínima 50. Texto dissertativo-argumentativo de 20 a 30 linhas
+
+@A Como a UNEB cobra a redação | 5 | Duas propostas, o candidato escolhe UMA. Tema da "realidade histórico-cultural contemporânea", sempre ligado à segurança pública em 2025
+Em 2025 os dois temas (iguais para PM e BM) foram:
+- **Tema A:** "A importância da tecnologia para a garantia da segurança pública na sociedade brasileira" (textos de apoio sobre cidades inteligentes, riscos éticos da IA e do reconhecimento facial, IA no combate a incêndios, localização automática de chamadas de emergência).
+- **Tema B:** "Os impactos das fake news em situações emergenciais relacionadas à segurança pública brasileira" (textos sobre desinformação na tragédia do Rio Grande do Sul em 2024, multa por trote aos serviços de emergência, campanha do Corpo de Bombeiros contra notícias falsas).
+Em 2019 eram **três** temas para escolher um. O padrão se mantém: temas atuais, com **ligação direta com a atividade policial e de bombeiro** e com espaço para discutir direitos fundamentais (privacidade, liberdade de expressão) × segurança.
+*> A banca avalia **estrutura (25), conteúdo (30), expressão (25) e clareza/coesão/concisão (20)**. Conteúdo é o maior critério: argumento consistente, fiel ao tema e com **senso crítico** (mostrar os dois lados e tomar posição).
+@H Estrutura recomendada (25 a 28 linhas)
+T| Parágrafo | Linhas | O que escrever
+T| Introdução | 5–6 | Contextualização (dado, fato histórico, citação ou alusão) + apresentação do tema + **tese** clara + anúncio dos dois argumentos
+T| Desenvolvimento 1 | 7–8 | Tópico frasal (argumento 1) + fundamentação (dado, lei, exemplo concreto) + análise crítica + fechamento ligado à tese
+T| Desenvolvimento 2 | 7–8 | Tópico frasal (argumento 2, preferencialmente com o "outro lado" do problema) + fundamentação + análise
+T| Conclusão | 5–6 | Retomada da tese + proposta de solução detalhada (quem faz, o que faz, como faz, para quê) e respeitando os direitos humanos
+!> Não é ENEM: o edital não exige proposta de intervenção, mas uma conclusão com solução viável **impressiona a banca** e fecha bem o critério "conteúdo/senso crítico". Nunca escreva menos de 20 nem mais de 30 linhas: é **nota zero**.
+@H Repertório que funciona em quase todo tema de segurança pública
+- **Constituição Federal, art. 144**: a segurança pública é "dever do Estado, direito e responsabilidade de todos".
+- **Art. 5º da CF**: inviolabilidade da intimidade e da vida privada (X), sigilo de dados (XII), liberdade de expressão com vedação ao anonimato (IV).
+- **LGPD (Lei 13.709/2018)**: princípios da finalidade, necessidade e segurança no tratamento de dados — ótimo para temas de tecnologia e vigilância.
+- **Marco Civil da Internet (Lei 12.965/2014)** e o debate sobre responsabilidade das plataformas — temas de fake news.
+- **Art. 340 do Código Penal** (comunicação falsa de crime) e **art. 41 da Lei das Contravenções Penais** (provocar alarma, anunciando perigo inexistente): o trote e o falso alarme são infrações penais — ótimo para temas de desinformação.
+- **Zygmunt Bauman** (modernidade líquida, relações frágeis), **Michel Foucault** (vigilância e controle — "Vigiar e Punir"), **Norberto Bobbio** (a era dos direitos), **Hannah Arendt** (banalidade do mal), **Pierre Lévy** (cibercultura).
+- **Dados**: Anuário Brasileiro de Segurança Pública (Fórum Brasileiro de Segurança Pública) — cite como "segundo o Anuário Brasileiro de Segurança Pública" sem inventar números exatos se não tiver certeza.
+- **Bahia**: Independência da Bahia (2 de Julho), Revolta dos Malês, Conjuração Baiana — servem para temas de cidadania, igualdade racial e participação popular.
+$> Conectivos que dão nota em coesão: **Introduzir**: Em primeiro lugar, Inicialmente, Sob essa ótica. **Somar**: Além disso, Ademais, Outrossim. **Opor**: Entretanto, Contudo, Por outro lado, Em contrapartida. **Exemplificar**: A exemplo de, É o caso de. **Causa**: Isso ocorre porque, Visto que, Uma vez que. **Concluir**: Portanto, Logo, Dessa forma, Em suma.
+
+@A Modelo comentado — Tema A da prova de 2025 | 4 | Leia para observar a estrutura; não decore (texto "pré-fabricado" recebe nota zero)
+**A tecnologia a serviço da segurança pública**
+No século XXI, a informação tornou-se tão estratégica quanto as armas e as viaturas. Nesse contexto, o artigo 144 da Constituição Federal define a segurança pública como dever do Estado e responsabilidade de todos, o que exige ferramentas capazes de prevenir crimes e acelerar o socorro à população. Assim, a tecnologia é indispensável à segurança pública brasileira, desde que seu uso seja eficiente e respeite os direitos fundamentais do cidadão.
+Em primeiro lugar, os recursos tecnológicos aumentam a capacidade de resposta das forças de segurança. Câmeras corporais, georreferenciamento de ocorrências e sistemas que enviam automaticamente a localização de quem liga para a emergência reduzem o tempo de chegada da guarnição e tornam a atuação policial mais transparente. No caso dos bombeiros, a inteligência artificial já permite identificar focos de incêndio e indicar rotas mais seguras para o resgate, o que salva vidas e protege o patrimônio.
+Por outro lado, o mesmo instrumento que protege pode violar garantias. O reconhecimento facial e a análise de grandes bancos de dados, quando utilizados sem regulamentação, podem gerar prisões injustas, sobretudo de pessoas negras, cujos rostos são reconhecidos com maior margem de erro por diversos algoritmos. Por isso, a Lei Geral de Proteção de Dados e o direito à privacidade, previsto no artigo 5º da Constituição, devem orientar qualquer política de vigilância, sob pena de a tecnologia aprofundar desigualdades em vez de garantir a ordem.
+Portanto, a tecnologia é aliada indispensável da segurança pública, mas precisa de limites claros. Cabe ao Estado investir em equipamentos e na capacitação dos agentes, com protocolos de uso transparentes e fiscalização por órgãos de controle, para que a inovação torne as cidades mais seguras sem sacrificar a liberdade e a dignidade de quem se pretende proteger.
+*> Repare: (1) tese no fim da introdução com ressalva ("desde que…"); (2) D1 = lado positivo com exemplos concretos dos textos de apoio, sem copiá-los; (3) D2 = contraponto crítico com fundamento legal; (4) conclusão retoma a tese e propõe solução (quem, o quê, como, para quê). Cerca de 27 linhas manuscritas.
+
+@A Checklist final antes de passar a limpo | 5 | Os erros que mais derrubam nota
+- Contei as linhas: **entre 20 e 30**? Título é opcional e, se houver, **não conta como linha de texto** em muitas bancas — na dúvida, não use título.
+- Tese clara no 1º parágrafo? Cada parágrafo de desenvolvimento tem um único argumento?
+- Usei repertório **pertinente** (e não decorado e genérico)?
+- Evitei 1ª pessoa ("eu acho"), gírias, abreviações, clichês ("hoje em dia", "desde os primórdios", "nos dias de hoje")?
+- Concordância, crase, vírgula entre sujeito e verbo, "há" × "a", "mal" × "mau", acentuação (Novo Acordo)?
+- Não assinei, não escrevi meu nome, não usei lápis, não fiz marcas no texto?
+- Letra legível, sem rasuras exageradas (um traço simples sobre o erro é aceito)?
+@H Temas prováveis para treinar (um por semana)
+T| Eixo | Sugestões de tema
+T| Tecnologia e direitos | Uso de câmeras corporais pelas polícias; reconhecimento facial; crimes cibernéticos e golpes digitais; inteligência artificial na segurança
+T| Violência e sociedade | Violência contra a mulher e a Lei Maria da Penha; feminicídio; violência contra idosos; racismo estrutural e abordagem policial
+T| Juventude | Aliciamento de jovens pelo tráfico; evasão escolar e criminalidade; apostas on-line (bets) e endividamento
+T| Desastres e clima | Mudanças climáticas e defesa civil; prevenção de incêndios florestais; papel dos bombeiros em desastres urbanos
+T| Instituições | Confiança da população nas polícias; saúde mental dos profissionais de segurança; polícia comunitária
+T| Desinformação | Fake news em emergências e eleições; trotes aos serviços de emergência

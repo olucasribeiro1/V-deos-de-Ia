@@ -1,0 +1,163 @@
+@D Comece por aqui | #14213d | Como usar esta apostila, de onde vieram os dados e o que mudou de um concurso para outro
+
+@A Como esta apostila foi montada | 0 | Fontes primárias: editais oficiais, cadernos de prova e gabaritos definitivos publicados pela UNEB
+Esta apostila foi montada a partir dos documentos oficiais do concurso, não de "achismo" de cursinho. Foram lidos e catalogados:
+- **Edital PM/BM nº 001-CG/2024** (DOE de 29/11/2024 e republicação de 05/12/2024), banca **UNEB/CPS**, com prova aplicada em **16/02/2025**. É o edital-base desta apostila.
+- **Cadernos de prova oficiais 2025**: CFOPM (Polícia Militar) e CFOBM (Bombeiro Militar), 80 questões cada, com o gabarito marcado pela banca, e as duas propostas de redação.
+- **Edital CFOPM/CFOBM 2022** (prova em 08/01/2023), **gabaritos definitivos 2022** e o resultado dos recursos (que mostra quais questões a banca anulou).
+- **Edital de convocação e gabarito 2019** (prova em 27/10/2019, 75 questões com pesos diferentes por matéria).
+- **Lei Estadual nº 7.990/2001** (Estatuto dos Policiais Militares da Bahia) e **Constituição do Estado da Bahia**, conferidas no LegislaBahia, além da Constituição Federal e das leis penais.
+Cada assunto traz: (1) um nível de incidência de 1 a 5 estrelas; (2) a teoria resumida, mas completa, com foco no que a banca cobra; (3) caixas de "pegadinha", "como a banca cobra" e "memorize"; (4) cerca de 5 questões, sendo as marcadas em verde **questões oficiais da UNEB (CFO 2025)** e as marcadas em dourado **questões inéditas no estilo da banca**; (5) gabarito comentado logo abaixo, para você cobrir com a mão e treinar.
+!> O próximo concurso já está **autorizado** (200 vagas de CFO anunciadas em 2026, junto com 2.500 de soldado) e a previsão é de edital até o início de 2027. A banca ainda **não estava definida** na última notícia. Esta apostila usa o edital 2024 como referência porque o conteúdo programático praticamente não mudou entre 2022 e 2024. Quando sair o novo edital, compare o conteúdo programático com o índice desta apostila e ajuste as prioridades.
+
+@A Como estudar com as estrelas | 0 | A regra de ouro: tempo de estudo proporcional a (peso da matéria × incidência do assunto)
+T| Estrelas | Significado | O que fazer
+T| ★★★★★ | Caiu em todas as provas analisadas, muitas vezes com 2 ou mais questões | Dominar 100%: teoria + todas as questões + revisão semanal
+T| ★★★★☆ | Caiu na última prova e aparece com frequência | Teoria completa + questões; revisar a cada 15 dias
+T| ★★★☆☆ | Cai com regularidade, mas com 1 questão | Teoria resumida + questões
+T| ★★☆☆☆ | Está no edital e já apareceu, mas raramente | Leitura dos quadros "memorize"
+T| ★☆☆☆☆ | Está no edital e não foi cobrado nas provas analisadas | Leitura rápida na reta final
+$> Na prova de 2025, **Português (20) + Direito (20) = 40 das 80 questões**, ou seja, metade da prova. Some Ciências Humanas (20) e você tem 75% da nota. Matemática, Inglês e Informática juntas valem só 20 questões, mas **zerar qualquer uma delas elimina** — então nenhuma pode ser abandonada.
+
+@D Regras gerais do concurso | #8a1c1c | Tudo o que o edital exige para você não ser eliminado — leia antes de estudar qualquer matéria
+
+@A Vagas, requisitos e remuneração (edital 2024) | 4 | Itens 3.1 a 3.3 do edital e art. 5º da Lei 7.990/2001
+T| Item | CFOPM (Polícia Militar) | CFOBM (Bombeiro Militar)
+T| Código / cargo | 801 – Aluno a Oficial PM (AOPM) | 901 – Aluno a Oficial BM (AOBM)
+T| Vagas 2024 | 100 (70 ampla + 30 negros) | 30 (21 ampla + 9 negros)
+T| Ingresso | 2 turmas de 50, por ordem de classificação | Turma única
+T| Corte para a 2ª etapa | 1,5 candidato por vaga | 2,0 candidatos por vaga
+T| TAF | Barra, 50 m, 2.400 m, natação 25 m | Flexão de braço, abdominal remador, 50 m, 2.400 m, natação 100 m
+Requisitos (item 3.3.1 do edital e art. 5º do Estatuto):
+- Brasileiro nato, naturalizado ou português com igualdade de direitos.
+- **Idade de 18 a 30 anos** — o edital considera "com 30 anos" quem tiver até **30 anos, 11 meses e 29 dias** no último dia de inscrição.
+- Estar em dia com o serviço militar; ser eleitor e estar no gozo dos direitos políticos.
+- **Estatura mínima descalço: 1,60 m (homens) e 1,55 m (mulheres).**
+- **Ensino médio completo** no ato da matrícula e **CNH categoria B** válida.
+- Idoneidade moral (certidões negativas), aptidão física e mental (exames médicos, TAF e psicológico).
+- Não incidir nas hipóteses de "ficha suja" listadas no edital (condenações por crimes contra a administração, tráfico, racismo, tortura, hediondos etc., demissão do serviço público nos últimos 8 anos).
+Remuneração durante o curso (bolsa de estudo, art. 20, §2º, da Lei 7.990): **1º ano R$ 2.630,83; 2º ano R$ 3.069,31; 3º ano R$ 3.507,78** (valores do edital 2024). O curso é em **regime de internato e dedicação exclusiva**; ao concluir, o aluno é declarado **Aspirante a Oficial** (art. 124 da Lei 7.990). Taxa de inscrição 2024: **R$ 150,00** (com hipóteses de isenção). Validade do concurso: **6 meses**, prorrogável uma vez por igual período.
+!> Não há reserva de vagas para pessoa com deficiência, em razão das peculiaridades da atividade militar (item 3.1.3). Há reserva de **30% para negros** (Lei Estadual 13.182/2014 – Estatuto da Igualdade Racial da Bahia), com banca de heteroidentificação.
+
+@A Estrutura das provas e pesos — como mudou de 2019 a 2025 | 5 | Itens 9.1 e 9.2 do edital 2024; edital de convocação 2019; edital 2022
+A 1ª etapa (eliminatória e classificatória) tem **prova objetiva + redação no mesmo dia**, com **5 horas de duração** no total. O candidato só pode sair depois de **4h30** de prova.
+@H Distribuição das questões — edital 2024 (prova de 16/02/2025)
+T| Disciplina | CFOPM (questões) | CFOBM (questões) | Peso por questão
+T| Língua Portuguesa | 20 | 20 | 1,25
+T| Língua Inglesa | 5 | 5 | 1,25
+T| Ciências Humanas (PM) / Humanas e Naturais (BM) | 20 | 25 | 1,25
+T| Matemática | 10 | 15 | 1,25
+T| Informática | 5 | 5 | 1,25
+T| Direito | 20 | 10 | 1,25
+T| TOTAL | 80 questões = 100 pontos | 80 questões = 100 pontos | —
+T| Redação | 0 a 100 pontos | 0 a 100 pontos | —
+@H Como era em 2019 (pesos diferentes por matéria)
+T| Disciplina | CFOPM 2019: questões × peso = pontos | CFOBM 2019: questões × peso = pontos
+T| Língua Portuguesa | 15 × 4,0 = 60 | 15 × 4,0 = 60
+T| Língua Inglesa | 10 × 1,5 = 15 | 10 × 1,5 = 15
+T| Ciências Humanas (e Naturais no BM) | 15 × 1,5 = 22,5 | 20 × 2,5 = 50
+T| Matemática / Raciocínio Lógico | 10 × 1,5 = 15 | 10 × 2,0 = 20
+T| Informática | 5 × 1,5 = 7,5 | 5 × 2,0 = 10
+T| Direito | 20 × 4,0 = 80 | 15 × 3,0 = 45
+T| Total / mínimo | 75 questões, 200 pontos, mínimo 120 | 75 questões, 200 pontos, mínimo 120
+*> Em 2019, **Português e Direito valiam 70% da prova da PM** (140 de 200 pontos). Em 2022 e 2024 a banca passou a dar peso igual a todas as questões (1,25), mas manteve 20 questões de Português e 20 de Direito. Conclusão: em qualquer formato, **Português e Direito decidem o concurso da PM**; no Bombeiro, **Ciências Humanas e Naturais** é a maior matéria (25 questões) e é o **1º critério de desempate**.
+
+@A Cláusulas de eliminação — o que tira você do concurso | 5 | Itens 9.1.5, 9.2, 9.5.18 e 10 do edital 2024
+- **Nota zero em qualquer disciplina** da objetiva = eliminado. Basta errar as 5 de Inglês ou as 5 de Informática.
+- **Menos de 60 pontos na objetiva** (ou seja, menos de 48 acertos de 80) = eliminado. Só quem passa disso tem a redação corrigida.
+- **Redação abaixo de 50 pontos** (de 100) = eliminado.
+- **Fora do corte da 2ª etapa** = eliminado: só seguem 1,5 candidato por vaga (PM) e 2,0 por vaga (BM), pela soma objetiva + redação.
+- Chegar depois do fechamento dos portões (em 2025: abertura 07h20, fechamento 07h50), não levar documento com foto e o cartão de identificação, usar celular/relógio, sair antes de 4h30, não devolver a folha de respostas ou a folha de redação.
+@H Redação: motivos de nota ZERO (item 9.2.14)
+- Escrita a lápis (mesmo em parte), em branco, com assinatura ou qualquer marca que identifique o candidato.
+- Fuga ao tema escolhido; texto ilegível, em versos, desenhos ou outra língua.
+- **Menos de 20 ou mais de 30 linhas.**
+- Texto "pré-fabricado" ou genérico, que serve para qualquer tema ("nariz de cera").
+- Texto fora da folha de redação definitiva (o rascunho não vale).
+@H Barema (critérios) da redação — 100 pontos
+T| Critério | O que é avaliado | Pontos
+T| Estrutura | Texto predominantemente dissertativo-argumentativo, ideias articuladas ao tema | 25
+T| Conteúdo | Fidelidade ao tema, consistência e relevância dos argumentos, progressão, senso crítico | 30
+T| Expressão | Vocabulário adequado e norma culta | 25
+T| Clareza, coesão e concisão | Conexão lógica entre palavras e ideias | 20
+@H Nota final e desempate
+Nota da 1ª etapa = **objetiva (0–100) + redação (0–100)**, máximo 200. Desempate (item 12.3):
+T| Ordem | CFOPM | CFOBM
+T| 1º | Maior nota em Língua Portuguesa | Maior nota em Ciências Humanas e Naturais
+T| 2º | Maior nota em Ciências Humanas | Maior nota em Língua Portuguesa
+T| 3º | Maior nota em Direito | Maior nota em Direito
+T| 4º | Maior nota na redação | Maior nota na redação
+T| 5º | Ter sido jurado (Lei 11.689/2008), se informado na inscrição | Idem
+T| 6º | Mais idade | Mais idade
+(Antes de tudo isso vale a preferência ao idoso, art. 27, parágrafo único, do Estatuto do Idoso.)
+!> A redação vale **tanto quanto a prova objetiva inteira** (100 pontos). Um candidato que acerta 60 questões (75 pontos) e tira 85 na redação passa à frente de quem acerta 66 (82,5) e tira 70. Treine redação toda semana desde o primeiro mês.
+
+@A 2ª etapa: psicológico, TAF, médico, investigação social e documentos | 3 | Anexos IV a VIII do edital 2024 — todas as fases são apenas eliminatórias
+**Avaliação psicológica** (UNEB): avalia personalidade, inteligência e habilidades frente ao perfil profissiográfico (controle emocional, resistência à frustração, liderança, assertividade, honestidade, fluência verbal, entre outros). **Exame médico-odontológico**: IMC entre 18 e 29,99 (entre 30 e 35, avalia-se a circunferência abdominal), além de uma lista de condições incapacitantes. **Investigação social e exame documental**: conduta pregressa e documentos.
+@H TAF — Polícia Militar (CFOPM)
+T| Teste | Homens | Mulheres
+T| Barra fixa | Dinâmica: 3 repetições | Estática: 10 segundos (queixo acima da barra)
+T| Corrida de 50 m | até 8 s | até 9,20 s
+T| Corrida de 2.400 m | até 13 min | até 15 min
+T| Natação 25 m (qualquer estilo) | até 40 s | até 50 s
+@H TAF — Bombeiro Militar (CFOBM)
+T| Teste | Homens | Mulheres
+T| Apoio de frente (flexão) | 24 repetições | 14 repetições
+T| Abdominal remador (1 min) | 32 repetições | 26 repetições
+T| Corrida de 50 m | até 8 s | até 9 s
+T| Corrida de 2.400 m | até 12 min | até 14 min
+T| Natação 100 m (crawl) | até 2 min 30 s | até 3 min
+!> Quem não atinge o índice em um teste tem **uma única nova chance**, com intervalo mínimo de 72 horas. Na corrida de 2.400 m, **parar de correr** ou sair do percurso já reprova. Na natação, apoiar-se na borda, na raia ou tocar o fundo também reprova. Comece a treinar natação agora: é o teste que mais elimina candidatos que nunca nadaram.
+
+@D Mapa de incidência | #1f5fa8 | Contagem feita questão por questão nas provas oficiais CFOPM e CFOBM 2025 (UNEB), com comparação dos editais 2019, 2022 e 2024
+
+@A Português — o que caiu em 2025 (20 questões) | 5 | As 20 questões das duas provas (PM e BM) foram montadas sobre UM único texto (crônica), menos as 3 de redação oficial
+T| Assunto | Nº na prova PM 2025 | Nº na prova BM 2025 | Incidência
+T| Interpretação de texto (sentido, humor, intenção do autor) | 3 | 3 | ★★★★★
+T| Redação oficial (ofício × memorando, redação técnica × estilística, correspondência oficial) | 3 | 2 | ★★★★★
+T| Período composto: coordenação e subordinação | 2 | 2 | ★★★★★
+T| Classes de palavras (advérbio, conectivos, flexão verbal/nominal) | 3 | 3 | ★★★★★
+T| Termos da oração (predicativo, transitividade, função do "que") | 1 | 2 | ★★★★☆
+T| Concordância, regência e crase | 3 | 1 | ★★★★☆
+T| Colocação pronominal | 1 | 1 | ★★★★☆
+T| Discurso direto, indireto e indireto livre | 1 | 1 | ★★★★☆
+T| Semântica (sinonímia, antonímia, heteronímia) | 1 | 2 | ★★★★☆
+T| Acentuação e ortografia (Novo Acordo) | 1 | 1 | ★★★☆☆
+T| Pontuação | 1 | 0 | ★★★☆☆
+*> A UNEB pergunta gramática **aplicada ao texto**: "Com base no trecho X, analise o uso da crase/concordância/colocação…". As alternativas erradas costumam conter uma **justificativa técnica falsa** (ex.: "o verbo está no futuro do presente, por isso mesóclise"). Ler a justificativa inteira de cada alternativa é obrigatório.
+
+@A Direito — o que caiu em 2025 | 5 | PM: 20 questões; BM: 10 questões. Todas em forma de caso prático ("O Soldado X fez Y. Qual crime?")
+T| Ramo | PM 2025 | BM 2025 | Temas cobrados
+T| Direito Penal Militar (CPM) | 4 | 1 | Embriaguez em serviço, abandono de posto, insubordinação, desacato a superior; recusa de ordem (desobediência)
+T| Processo Penal Militar (CPPM) | 3 | 0 | Finalidade do IPM, deserção, prisão em flagrante de militar
+T| Direito Penal (CP) | 3 | 2 | Ameaça, incitação ao crime, assédio sexual; lei penal no tempo; furto
+T| Direito Constitucional (CF) | 3 | 1 | Forças Armadas, princípios fundamentais, competência da União, inviolabilidade do domicílio
+T| Constituição da Bahia | 1 | 0 | Justiça Militar estadual
+T| Direitos Humanos | 2 | 2 | Convenção contra Discriminação Racial, DUDH, Pacto de San José, Estatuto da Igualdade Racial da BA
+T| Processo Penal (CPP) | 2 | 0 | Flagrante próprio, exame de corpo de delito
+T| Leis especiais | 1 | 0 | Abuso de autoridade (Lei 13.869/19)
+T| Direito Administrativo | 1 | 4 | Princípios, poder de polícia, atributos do ato, agentes públicos, LGPD
+$> Na PM, **Penal Militar + Processo Penal Militar = 7 de 20 questões de Direito (35%)**. É o assunto de Direito com melhor custo-benefício: o conteúdo do edital é curto (meia dúzia de crimes) e a banca cobra o nome do crime a partir de um caso.
+
+@A Ciências Humanas, Matemática, Inglês e Informática — o que caiu em 2025 | 5 | Contagem por assunto
+T| Disciplina | Assuntos cobrados em 2025 (PM) | Destaques do BM
+T| História (10 na PM) | Antiguidade (etruscos), Idade Média (Cruzadas), Moderna (Calvinismo), Contemporânea (1ª Guerra), Colônia (pecuária), Império (1º Reinado), República (Plano Cruzado), ciência no séc. XX (USP), **Bahia: Canudos e Conjuração Baiana** | Crise de 1929, sistemas econômicos, Revolução Industrial, colonialismo
+T| Geografia (10 na PM) | Recursos naturais e desigualdade (4!), cidade-campo e tecnologia (2), migrações e demografia, papel do Estado/políticas territoriais, regionalização (desenvolvimento desigual e combinado), globalização e dependência | Espaço geográfico e desmatamento, revolução técnico-científica
+T| Ciências da Natureza (só BM, ~15) | — | **Biologia ≈ 9** (ecologia: teias, ecótono, predação, ciclo da água, serviços ambientais; endemia/epidemia; mutação; fotossíntese), **Química ≈ 5** (ligação covalente, análise instrumental IV e espectrometria de massas, propriedades de compostos orgânicos, concentração), **Física ≈ 1** (leis fundamentais)
+T| Matemática (10 PM / 15 BM) | Anagrama, média, frações, juros simples, conjuntos numéricos, trigonometria, área, função do 2º grau, sistema linear, valor numérico de polinômio | PG, cilindro, distância entre pontos, determinante, perímetro
+T| Inglês (5) | Contáveis/incontáveis, interpretação de diálogo, sinônimos/antônimos, ordem dos advérbios, preposição (good at) | Comparativo/superlativo, plural e demonstrativos, discurso indireto
+T| Informática (5) | Internet × intranet, memória cache, Word (Controlar Alterações), ransomware, certificado e assinatura digital | Backup, SSD, Excel (Validação de Dados)
+*> As questões de Matemática da UNEB 2025 foram de **nível básico** (aplicação direta de fórmula). Isso torna Matemática uma matéria de "não pode errar": quem treina o básico garante 8 a 10 acertos. Já Humanas e Geografia são cobradas com textos longos e alternativas do tipo "I, II e IV estão corretas" — exigem leitura atenta.
+
+@A Plano de estudos sugerido (16 semanas) | 0 | Ajuste conforme a data da prova; a proporção de horas segue o peso × incidência
+T| Matéria | % do tempo (PM) | % do tempo (BM) | Ordem de ataque
+T| Direito (todas as áreas) | 30% | 18% | Penal Militar → CF (art. 5º, 42, 142, 144) → Penal → CPP/Leis → DH → Adm./Estatuto
+T| Língua Portuguesa + Redação | 28% | 25% | Sintaxe do período → classes → concordância/regência/crase → redação oficial → redação semanal
+T| Ciências Humanas (e Naturais) | 20% | 30% | Bahia (História) → Brasil → Geral; Geografia socioambiental; no BM, Ecologia e Química geral
+T| Matemática | 10% | 14% | Porcentagem/juros → funções → combinatória/probabilidade → geometria → estatística
+T| Informática | 6% | 6% | Segurança → Internet/nuvem → Office/LibreOffice → hardware
+T| Inglês | 6% | 7% | Interpretação → gramática básica (tempos, comparativo, preposições)
+- **Semanas 1–6:** teoria de todas as matérias de 4 e 5 estrelas + questões desta apostila.
+- **Semanas 7–12:** assuntos de 3 estrelas, leitura da lei seca (CF arts. 1º–17, 37–42, 142–144; CPM; CPP arts. 6º, 158, 283–310; Lei 7.990 arts. 1º–92), 1 redação por semana.
+- **Semanas 13–16:** simulados completos de 5 horas (80 questões + redação), revisão dos quadros "memorize", treino de TAF.
+$> Meta de segurança: **≥ 64 acertos (80 pontos)** na objetiva e **≥ 75 na redação**. Sempre confira a classificação do último concurso no site da banca para calibrar a meta.
