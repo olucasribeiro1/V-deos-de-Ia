@@ -8,3 +8,4 @@ ServerPackages/
 DevPackages/
 .DS_Store
 Thumbs.db
+*.zip
