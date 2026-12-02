@@ -1,0 +1,7 @@
+# Ferramentas fixadas pelo Rokit. Preencha rodando no PC:
+#   rokit add rojo-rbx/rojo
+#   rokit add Kampfkarren/selene
+#   rokit add JohnnyMorganz/StyLua
+#   rokit add UpliftGames/wally   (apenas se usar pacotes)
+
+[tools]
