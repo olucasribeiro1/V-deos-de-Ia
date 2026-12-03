@@ -345,7 +345,7 @@ C) 20 cm<super>2</super>
 D) 50 cm<super>2</super>
 E) 40 cm<super>2</super>
 G: C | 8 × 5 / 2 = 20.
-Q: [UNEB 2025 – BM, Q65 – adaptada] Um terreno triangular tem lados de 6 m, 8 m e 10 m. O perímetro e a área são, respectivamente:
+Q: [Estilo UNEB – baseada na BM 2025, Q65] Um terreno triangular tem lados de 6 m, 8 m e 10 m. O perímetro e a área são, respectivamente:
 A) 24 m e 24 m<super>2</super>
 B) 24 m e 48 m<super>2</super>
 C) 14 m e 24 m<super>2</super>
@@ -426,13 +426,13 @@ G: C | g<super>2</super> = 9 + 16 = 25.
 - Retas **paralelas**: m<sub>1</sub> = m<sub>2</sub>. **Perpendiculares**: m<sub>1</sub>·m<sub>2</sub> = −1.
 - **Distância de ponto a reta** ax + by + c = 0: d = |a x<sub>0</sub> + b y<sub>0</sub> + c| / √(a<super>2</super> + b<super>2</super>).
 - **Circunferência**: (x − a)<super>2</super> + (y − b)<super>2</super> = r<super>2</super>, centro (a, b) e raio r.
-Q: [UNEB 2025 – BM, Q51] A distância entre A(2, 3) e B(5, 7) é:
-A) 3
-B) 4
-C) 5
-D) 7
-E) 25
-G: C | √(3<super>2</super> + 4<super>2</super>) = √25 = 5.
+Q: [UNEB 2025 – BM, Q51] Em um plano cartesiano, dois pontos são marcados nas coordenadas A(2,3) e B(5,7). Utilizando a fórmula da distância entre dois pontos, qual é a distância entre A e B?
+A) 6
+B) 3
+C) 7
+D) 8
+E) 5
+G: E | √(3<super>2</super> + 4<super>2</super>) = √25 = 5.
 Q: [Estilo UNEB] O coeficiente angular da reta que passa por (1, 2) e (3, 8) é:
 A) 2
 B) 3

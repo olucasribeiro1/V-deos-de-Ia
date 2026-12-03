@@ -124,13 +124,13 @@ T| Cassação | Descumprimento de condições pelo beneficiário | Administraç�
 T| Caducidade | Lei superveniente torna o ato incompatível | — | —
 T| Contraposição | Ato posterior com efeitos opostos (exoneração × nomeação) | — | —
 - **Convalidação**: corrige vícios **sanáveis** (competência não exclusiva e forma não essencial), com efeitos retroativos.
-Q: [UNEB 2025 – BM, Q77 – adaptada] O Corpo de Bombeiros determinou o fechamento temporário de um estabelecimento que descumpria normas de segurança contra incêndio. O proprietário foi informado de que os atos administrativos podem ser executados pela própria Administração, sem necessidade de autorização judicial. Trata-se do atributo da:
+Q: [UNEB 2025 – BM, Q80] Durante uma fiscalização, o Corpo de Bombeiros determinou o fechamento temporário de um estabelecimento comercial por descumprir normas de segurança contra incêndios. O proprietário, ao questionar a decisão, foi informado de que os atos administrativos possuem atributos que garantem sua validade até prova em contrário. Qual é o atributo que assegura a presunção de que o ato foi emitido em conformidade com a lei?
 A) Imperatividade.
 B) Coercibilidade.
 C) Autoexecutoriedade.
 D) Discricionariedade.
 E) Presunção de veracidade.
-G: C | Execução direta, sem passar pelo Judiciário.
+G: E | "Válido até prova em contrário" = presunção de legitimidade e veracidade (relativa). Se a pergunta fosse sobre executar o fechamento sem ordem judicial, a resposta seria autoexecutoriedade.
 Q: [Estilo UNEB] A revogação de um ato administrativo:
 A) pode ser feita pelo Judiciário no exercício da função jurisdicional.
 B) decorre de ilegalidade e produz efeitos retroativos.

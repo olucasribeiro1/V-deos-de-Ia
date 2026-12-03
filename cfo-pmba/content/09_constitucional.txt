@@ -75,7 +75,7 @@ T| Mandado de segurança (LXIX) | Direito líquido e certo não amparado por HC 
 T| Mandado de injunção (LXXI) | Falta de norma regulamentadora que torne inviável o exercício de direitos | Ex.: greve de servidores civis (STF aplicou a lei de greve privada)
 T| Ação popular (LXXIII) | Anular ato lesivo ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico-cultural | Qualquer **cidadão** (eleitor); isento de custas, salvo má-fé
 !> **Inviolabilidade do domicílio** é a pegadinha preferida da banca para bombeiros e policiais: entrar em casa **sem autorização** para **salvar vítimas de desabamento** (desastre/socorro) é **legal a qualquer hora**. Também é legal o ingresso em **flagrante delito**, mesmo à noite (STF: desde que amparado em fundadas razões, justificadas posteriormente).
-Q: [UNEB 2025 – BM, Q80] Em resgate em área de risco, o Tenente João ordenou a entrada da equipe em uma residência para salvar vítimas de desabamento iminente, sem autorização do proprietário. Em relação à inviolabilidade domiciliar (art. 5º):
+Q: [UNEB 2025 – BM, Q77] Em resgate em área de risco, o Tenente João ordenou a entrada da equipe em uma residência para salvar vítimas de desabamento iminente, sem autorização do proprietário. Em relação à inviolabilidade domiciliar (art. 5º):
 A) A ação foi ilegal, pois deveria haver consentimento formalizado.
 B) A ação foi legal, pois ocorreu em caso de emergência para proteger a vida, conforme a Constituição permite.
 C) A ação foi ilegal, pois só pode ocorrer com autorização judicial.

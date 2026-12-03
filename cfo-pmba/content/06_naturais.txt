@@ -37,7 +37,7 @@ C) ecótono.
 D) biosfera.
 E) biocenose.
 G: C | Zona de transição entre comunidades.
-Q: [UNEB 2025 – BM, Q31 – adaptada] Sobre adaptações de predadores: I. Os herbívoros têm dentes cortantes que imobilizam a presa. II. Leões, como poucas espécies, caçam cooperativamente e capturam presas maiores que eles. III. Larvas de vespas parasitoides desenvolvem-se dentro de larvas ou pupas de outros insetos, matando-as após alimentarem-se de seus tecidos vivos. É correto o que se afirma em:
+Q: [UNEB 2025 – BM, Q29 – adaptada] Sobre adaptações de predadores: I. Os herbívoros têm dentes cortantes que imobilizam a presa. II. Leões, como poucas espécies, caçam cooperativamente e capturam presas maiores que eles. III. Larvas de vespas parasitoides desenvolvem-se dentro de larvas ou pupas de outros insetos, matando-as após alimentarem-se de seus tecidos vivos. É correto o que se afirma em:
 A) II e III, apenas.
 B) III, apenas.
 C) II, apenas.
