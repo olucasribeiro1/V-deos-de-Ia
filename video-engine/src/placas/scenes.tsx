@@ -49,7 +49,7 @@ const Mark: React.FC<{x: number; y: number; ok: boolean; k: number; size?: numbe
   );
 
 /* ------------------------------------------------------------------ vehicles */
-const CarTop: React.FC<{x: number; y: number; rot?: number; color?: string; s?: number}> = ({x, y, rot = 0, color = '#2f8ae0', s = 1}) => (
+export const CarTop: React.FC<{x: number; y: number; rot?: number; color?: string; s?: number}> = ({x, y, rot = 0, color = '#2f8ae0', s = 1}) => (
   <g transform={`translate(${x},${y}) rotate(${rot}) scale(${s})`}>
     <rect x={-46} y={-80} width={92} height={160} rx={26} fill={color} stroke="#0b2a4a" strokeWidth={5} />
     <rect x={-34} y={-46} width={68} height={40} rx={10} fill="#bfe3ff" />
@@ -58,7 +58,7 @@ const CarTop: React.FC<{x: number; y: number; rot?: number; color?: string; s?: 
     <rect x={20} y={-82} width={20} height={8} rx={3} fill="#fff6b0" />
   </g>
 );
-const MotoTop: React.FC<{x: number; y: number; rot?: number}> = ({x, y, rot = 0}) => (
+export const MotoTop: React.FC<{x: number; y: number; rot?: number}> = ({x, y, rot = 0}) => (
   <g transform={`translate(${x},${y}) rotate(${rot})`}>
     <rect x={-10} y={-70} width={20} height={140} rx={10} fill="#2a2a30" />
     <rect x={-40} y={-44} width={80} height={10} rx={5} fill="#55555e" />
@@ -66,7 +66,7 @@ const MotoTop: React.FC<{x: number; y: number; rot?: number}> = ({x, y, rot = 0}
     <circle cy={-10} r={18} fill="#1f6fc4" stroke="#fff" strokeWidth={3} />
   </g>
 );
-const MotoSide: React.FC<{x: number; y: number; lean?: number; s?: number}> = ({x, y, lean = 0, s = 1}) => (
+export const MotoSide: React.FC<{x: number; y: number; lean?: number; s?: number}> = ({x, y, lean = 0, s = 1}) => (
   <g transform={`translate(${x},${y}) scale(${s}) rotate(${lean})`}>
     <circle cx={-70} cy={-40} r={40} fill="#1a1a1e" />
     <circle cx={-70} cy={-40} r={16} fill="#8a8f98" />
@@ -82,7 +82,7 @@ const MotoSide: React.FC<{x: number; y: number; lean?: number; s?: number}> = ({
     <rect x={20} y={-228} width={22} height={14} rx={6} fill="#bfe3ff" />
   </g>
 );
-const CarSide: React.FC<{x: number; y: number; s?: number; color?: string}> = ({x, y, s = 1, color = '#2f8ae0'}) => (
+export const CarSide: React.FC<{x: number; y: number; s?: number; color?: string}> = ({x, y, s = 1, color = '#2f8ae0'}) => (
   <g transform={`translate(${x},${y}) scale(${s})`}>
     <path d="M -150,-30 L -140,-70 L -80,-80 L -40,-130 L 70,-130 L 110,-80 L 150,-70 L 160,-30 Z" fill={color} stroke="#0b2a4a" strokeWidth={6} />
     <path d="M -30,-120 L 60,-120 L 90,-84 L -60,-84 Z" fill="#bfe3ff" />
@@ -101,7 +101,7 @@ const Asphalt: React.FC<{children?: React.ReactNode}> = ({children}) => (
     <Svg>{children}</Svg>
   </AbsoluteFill>
 );
-const Speedo: React.FC<{x: number; y: number; v: number; max?: number; limit?: number}> = ({x, y, v, max = 120, limit}) => {
+export const Speedo: React.FC<{x: number; y: number; v: number; max?: number; limit?: number}> = ({x, y, v, max = 120, limit}) => {
   const a = (vv: number) => -210 + (240 * vv) / max;
   const p = (vv: number, r: number) => [x + Math.cos((a(vv) * Math.PI) / 180) * r, y + Math.sin((a(vv) * Math.PI) / 180) * r];
   const [nx, ny] = p(v, 110);

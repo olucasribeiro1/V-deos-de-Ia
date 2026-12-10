@@ -29,6 +29,8 @@ import {NsInspecao} from './nsinsp/NsInspecao';
 import * as TNI from './nsinsp/timeline';
 import {Placas} from './placas/Placas';
 import * as TPL from './placas/timeline';
+import {Carteira} from './carteira/Carteira';
+import * as TCA from './carteira/timeline';
 import {ChannelAvatar, ChannelBanner} from './branding/Branding';
 import {PartA} from './ep01/partA/PartA';
 import {PartB} from './ep01/partB/PartB';
@@ -73,6 +75,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Ep05PartA" component={Ep05Preview} defaultProps={{part: 'A' as const}} durationInFrames={T5.f(T5.PARTS.A.end) - T5.f(T5.PARTS.A.start)} fps={FPS} width={W} height={H} />
     <Composition id="Ep05PartB" component={Ep05Preview} defaultProps={{part: 'B' as const}} durationInFrames={T5.f(T5.PARTS.B.end) - T5.f(T5.PARTS.B.start)} fps={FPS} width={W} height={H} />
     <Composition id="Ep06" component={Ep06} durationInFrames={T6.EP_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="DaviTiraACarteira" component={Carteira} durationInFrames={TCA.EP_DURATION} fps={FPS} width={1920} height={1080} />
     <Composition id="PlacasCTB" component={Placas} durationInFrames={TPL.EP_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="NsInspecao" component={NsInspecao} durationInFrames={TNI.EP_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="Ep07" component={Ep07} durationInFrames={T7.EP_DURATION} fps={FPS} width={W} height={H} />
