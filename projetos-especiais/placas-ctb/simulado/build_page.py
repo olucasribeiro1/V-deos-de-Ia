@@ -2,7 +2,7 @@ import json, html
 Q = json.load(open('questoes.json'))
 data = json.dumps(Q, ensure_ascii=False).replace('</', '<\\/')
 page = r'''<title>Simulado DETRAN A e B</title>
-<meta name="claude:search" content="Simulado interativo da prova teórica do DETRAN para primeira habilitação nas categorias A e B, com 60 questões de múltipla escolha divididas em duas provas de 30. A pessoa escolhe a prova, marca as respostas num cartão-resposta, corrige e vê a nota, se passaria com 20 acertos e a explicação de cada questão com o artigo do CTB. Parece uma folha de prova impressa com placas de trânsito. Também chamado de prova de legislação, simulado de autoescola ou teste da CNH.">
+<meta name="claude:search" content="Simulado interativo da prova teórica do DETRAN para primeira habilitação nas categorias A e B, com 120 questões de múltipla escolha divididas em quatro provas diferentes de 30. A pessoa escolhe a prova, marca as respostas num cartão-resposta, corrige e vê a nota, se passaria com 20 acertos e a explicação de cada questão com o artigo do CTB. Parece uma folha de prova impressa com placas de trânsito. Também chamado de prova de legislação, simulado de autoescola ou teste da CNH.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -83,7 +83,7 @@ aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px)}
 <header class="band"><div class="hwrap">
   <div><h1>Simulado DETRAN-BA · Categorias A e B</h1>
   <p class="sub">Nível prova: artigos do CTB, natureza e medidas das infrações, crimes de trânsito, gestos e apitos do agente, marcas viárias, órgãos do SNT, direção defensiva, socorros, mecânica e meio ambiente.</p></div>
-  <div class="rule"><span class="pill">60 QUESTÕES</span><span class="pill y">20 DE 30 PARA PASSAR</span><span class="pill" id="timer">00:00</span></div>
+  <div class="rule"><span class="pill">4 PROVAS · 120 QUESTÕES</span><span class="pill y">20 DE 30 PARA PASSAR</span><span class="pill" id="timer">00:00</span></div>
 </div></header>
 
 <main class="band">
@@ -91,7 +91,7 @@ aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px)}
   <aside>
     <div class="card">
       <h2>Cartão-resposta</h2>
-      <div class="tabs" id="tabs" role="tablist"><button type="button" class="tab" role="tab" data-m="p1">Prova 1<small>1–30</small></button><button type="button" class="tab" role="tab" data-m="p2">Prova 2<small>31–60</small></button><button type="button" class="tab" role="tab" data-m="all">Completo<small>60 · passa 40</small></button></div>
+      <div class="tabs" id="tabs" role="tablist"><button type="button" class="tab" role="tab" data-m="p1">Prova 1<small>1–30</small></button><button type="button" class="tab" role="tab" data-m="p2">Prova 2<small>31–60</small></button><button type="button" class="tab" role="tab" data-m="p3">Prova 3<small>61–90</small></button><button type="button" class="tab" role="tab" data-m="p4">Prova 4<small>91–120</small></button><button type="button" class="tab" role="tab" data-m="all">Completo<small>120 · passa 80</small></button></div>
       <p class="prog" id="prog"></p>
       <div class="grid" id="grid"></div>
       <div id="score"></div>
@@ -100,7 +100,7 @@ aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px)}
         <button class="btn alt" id="reset" type="button">Refazer</button>
       </div>
       <label class="filter" id="flt" hidden><input type="checkbox" id="onlyBad"> Mostrar só as que errei</label>
-      <p class="note">Formato atual (Res. CONTRAN 1.020/2025, art. 33 e 34): 30 questões do Banco Nacional, aprovação com 20 acertos, duração mínima de 60 minutos. Aqui são duas provas de 30; no completo, a nota de corte proporcional é 40. Questões elaboradas no estilo e nível da prova, com base no CTB e nos manuais do CONTRAN; não são as questões oficiais. Confira o agendamento no DETRAN-BA.</p>
+      <p class="note">Formato atual (Res. CONTRAN 1.020/2025, art. 33 e 34): 30 questões do Banco Nacional, aprovação com 20 acertos, duração mínima de 60 minutos. Aqui são quatro provas diferentes de 30; no completo de 120, a nota de corte proporcional é 80. Questões elaboradas no estilo e nível da prova, com base no CTB e nos manuais do CONTRAN; não são as questões oficiais. Confira o agendamento no DETRAN-BA.</p>
     </div>
   </aside>
 </main>
@@ -117,13 +117,19 @@ const SIGNS = {
  'R-4a': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa circular de orla vermelha com seta virando à esquerda cortada por tarja vermelha"><circle r="104" fill="#fff" stroke="#bbb"/><circle r="91" fill="#fff" stroke="#C8102E" stroke-width="22"/><path d="M 22,60 L 22,0 Q 22,-26 -6,-26 L -22,-26" fill="none" stroke="#14161a" stroke-width="16"/><polygon points="-18,-50 -54,-26 -18,-2" fill="#14161a"/><line x1="-58" y1="-58" x2="58" y2="58" stroke="#C8102E" stroke-width="18"/></svg>',
  'A-14': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa amarela em losango com um semáforo desenhado"><rect x="-74" y="-74" width="148" height="148" rx="10" transform="rotate(45)" fill="#14161a"/><rect x="-66" y="-66" width="132" height="132" rx="6" transform="rotate(45)" fill="#FFC72C"/><rect x="-20" y="-56" width="40" height="100" rx="8" fill="#14161a"/><circle cy="-34" r="11" fill="#C8102E"/><circle cy="-6" r="11" fill="#FFC72C"/><circle cy="22" r="11" fill="#1e8a46"/></svg>',
  'R-6b': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa circular de orla vermelha com a letra E, sem tarja"><circle r="104" fill="#fff" stroke="#bbb"/><circle r="91" fill="#fff" stroke="#C8102E" stroke-width="22"/><text y="32" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-weight="700" font-size="96" fill="#14161a">E</text></svg>',
+ 'R-2': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa triangular com vértice para baixo, branca com orla vermelha"><polygon points="-106,-82 106,-82 0,102" fill="#C8102E"/><polygon points="-70,-60 70,-60 0,62" fill="#fff"/></svg>',
+ 'R-7': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa circular de orla vermelha com dois carros lado a lado cortados por tarja vermelha"><circle r="104" fill="#fff" stroke="#bbb"/><circle r="91" fill="#fff" stroke="#C8102E" stroke-width="22"/><g transform="translate(-28,0)"><rect x="-17" y="-34" width="34" height="68" rx="11" fill="#C8102E"/><rect x="-12" y="-22" width="24" height="14" rx="4" fill="#fff"/><rect x="-12" y="14" width="24" height="9" rx="3" fill="#fff"/><rect x="-21" y="-24" width="5" height="12" rx="2" fill="#C8102E"/><rect x="16" y="-24" width="5" height="12" rx="2" fill="#C8102E"/><rect x="-21" y="12" width="5" height="12" rx="2" fill="#C8102E"/><rect x="16" y="12" width="5" height="12" rx="2" fill="#C8102E"/></g><g transform="translate(28,0)"><rect x="-17" y="-34" width="34" height="68" rx="11" fill="#14161a"/><rect x="-12" y="-22" width="24" height="14" rx="4" fill="#fff"/><rect x="-12" y="14" width="24" height="9" rx="3" fill="#fff"/><rect x="-21" y="-24" width="5" height="12" rx="2" fill="#14161a"/><rect x="16" y="-24" width="5" height="12" rx="2" fill="#14161a"/><rect x="-21" y="12" width="5" height="12" rx="2" fill="#14161a"/><rect x="16" y="12" width="5" height="12" rx="2" fill="#14161a"/></g><line x1="-58" y1="-58" x2="58" y2="58" stroke="#C8102E" stroke-width="18"/></svg>',
+ 'A-12': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa amarela em losango com três setas formando um círculo"><rect x="-74" y="-74" width="148" height="148" rx="10" transform="rotate(45)" fill="#14161a"/><rect x="-66" y="-66" width="132" height="132" rx="6" transform="rotate(45)" fill="#FFC72C"/><g fill="none" stroke="#14161a" stroke-width="11"><path d="M 0,-34 A 34,34 0 0 1 29,17"/><path d="M 29,17 A 34,34 0 0 1 -29,17"/><path d="M -29,17 A 34,34 0 0 1 0,-34"/></g><polygon points="22,4 40,22 18,30" fill="#14161a"/><polygon points="-14,30 -40,26 -26,8" fill="#14161a"/><polygon points="-8,-46 14,-34 -8,-22" fill="#14161a"/></svg>',
+ 'R-28': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa circular de orla vermelha com duas setas em sentidos opostos"><circle r="104" fill="#fff" stroke="#bbb"/><circle r="91" fill="#fff" stroke="#C8102E" stroke-width="22"/><path d="M -24,50 L -24,-36 M -46,-14 L -24,-46 L -2,-14" stroke="#14161a" stroke-width="14" fill="none"/><path d="M 24,-50 L 24,36 M 2,14 L 24,46 L 46,14" stroke="#14161a" stroke-width="14" fill="none"/></svg>',
+ 'R-37': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa circular de orla vermelha com uma motocicleta cortada por tarja vermelha"><circle r="104" fill="#fff" stroke="#bbb"/><circle r="91" fill="#fff" stroke="#C8102E" stroke-width="22"/><g transform="scale(1.3)" fill="#14161a"><circle cx="-28" cy="16" r="15"/><circle cx="30" cy="16" r="15"/><circle cx="-28" cy="16" r="6" fill="#fff"/><circle cx="30" cy="16" r="6" fill="#fff"/><path d="M -30,10 L -14,-8 L 14,-10 L 22,-4 L 30,14 L 20,16 L 10,2 L -18,6 Z"/><path d="M -10,-8 L -4,-30 L 8,-32 L 10,-14 Z"/><circle cx="2" cy="-40" r="9"/></g><line x1="-58" y1="-58" x2="58" y2="58" stroke="#C8102E" stroke-width="18"/></svg>',
+ 'A-28': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa amarela em losango com um carro e marcas de derrapagem em S"><rect x="-74" y="-74" width="148" height="148" rx="10" transform="rotate(45)" fill="#14161a"/><rect x="-66" y="-66" width="132" height="132" rx="6" transform="rotate(45)" fill="#FFC72C"/><rect x="-15" y="-44" width="30" height="50" rx="9" fill="#14161a"/><path d="M -10,14 C -24,26 4,34 -10,50 M 10,14 C -4,26 24,34 10,50" fill="none" stroke="#14161a" stroke-width="6"/></svg>',
  'A-18': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa amarela em losango com o perfil de uma lombada"><rect x="-74" y="-74" width="148" height="148" rx="10" transform="rotate(45)" fill="#14161a"/><rect x="-66" y="-66" width="132" height="132" rx="6" transform="rotate(45)" fill="#FFC72C"/><path d="M -54,24 L -24,24 Q 0,-28 24,24 L 54,24 L 54,36 L -54,36 Z" fill="#14161a"/></svg>'
 };
 const qs = document.getElementById('qs'), grid = document.getElementById('grid');
-const MODES = {p1: [0, 30, 20, 'Prova 1'], p2: [30, 60, 20, 'Prova 2'], all: [0, 60, 40, 'Completo']};
-let ans = new Array(Q.length).fill(-1), done = {p1: false, p2: false, all: false}, mode = 'p1';
-try { const s = JSON.parse(localStorage.getItem('simdetran-ba-v3') || 'null'); if (s && Array.isArray(s.ans) && s.ans.length === Q.length) { ans = s.ans; done = Object.assign(done, s.done || {}); mode = MODES[s.mode] ? s.mode : 'p1'; } } catch (e) {}
-const save = () => { try { localStorage.setItem('simdetran-ba-v3', JSON.stringify({ans, done, mode})); } catch (e) {} };
+const MODES = {p1: [0, 30, 20, 'Prova 1'], p2: [30, 60, 20, 'Prova 2'], p3: [60, 90, 20, 'Prova 3'], p4: [90, 120, 20, 'Prova 4'], all: [0, 120, 80, 'Completo']};
+let ans = new Array(Q.length).fill(-1), done = {p1: false, p2: false, p3: false, p4: false, all: false}, mode = 'p1';
+try { const s = JSON.parse(localStorage.getItem('simdetran-ba-v4') || 'null'); if (s && Array.isArray(s.ans) && s.ans.length === Q.length) { ans = s.ans; done = Object.assign(done, s.done || {}); mode = MODES[s.mode] ? s.mode : 'p1'; } } catch (e) {}
+const save = () => { try { localStorage.setItem('simdetran-ba-v4', JSON.stringify({ans, done, mode})); } catch (e) {} };
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 qs.innerHTML = Q.map((q, i) => `<article class="q" id="q${i+1}">
@@ -196,7 +202,7 @@ document.getElementById('tabs').addEventListener('click', (e) => {
 const check = () => { done[mode] = true; save(); render(); document.getElementById('score').scrollIntoView({block: 'nearest', behavior: 'smooth'}); };
 document.getElementById('check').addEventListener('click', check);
 document.getElementById('check2').addEventListener('click', check);
-document.getElementById('reset').addEventListener('click', () => { const [lo, hi] = MODES[mode]; for (let i = lo; i < hi; i++) ans[i] = -1; done[mode] = false; if (mode === 'all') { done.p1 = false; done.p2 = false; } else { done.all = false; } document.getElementById('onlyBad').checked = false; save(); render(); window.scrollTo({top: 0}); });
+document.getElementById('reset').addEventListener('click', () => { const [lo, hi] = MODES[mode]; for (let i = lo; i < hi; i++) ans[i] = -1; done[mode] = false; if (mode === 'all') { done.p1 = done.p2 = done.p3 = done.p4 = false; } else { done.all = false; } document.getElementById('onlyBad').checked = false; save(); render(); window.scrollTo({top: 0}); });
 document.getElementById('onlyBad').addEventListener('change', applyFilter);
 render();
 let start = Date.now();

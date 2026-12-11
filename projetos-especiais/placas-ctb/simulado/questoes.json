@@ -782,5 +782,791 @@
 "c": 0,
 "e": "A linha de retenção (LRE) marca onde o veículo deve parar, por exemplo antes do semáforo, da faixa de pedestres ou da placa R-1.",
 "ref": "MBST Vol. IV"
+},
+{
+"tema": "Infrações",
+"q": "Dirigir com o direito de dirigir SUSPENSO é infração gravíssima, com:",
+"a": [
+"Multa simples, sem medida administrativa",
+"Apenas advertência",
+"Multa multiplicada por dez e prisão em flagrante",
+"Multa multiplicada por três, recolhimento do documento e retenção do veículo"
+],
+"c": 3,
+"e": "Dirigir com CNH ou PPD cassada ou com o direito de dirigir suspenso: gravíssima, multa ×3, recolhimento do documento e retenção do veículo. Também pode configurar crime (art. 307).",
+"ref": "CTB art. 162, II"
+},
+{
+"tema": "Infrações",
+"q": "Dirigir veículo de categoria DIFERENTE daquela para a qual é habilitado (ex.: só A, dirigindo carro) é infração gravíssima, com multa:",
+"a": [
+"Multiplicada por cinco vezes",
+"Simples",
+"Multiplicada por dez vezes",
+"Multiplicada por duas vezes"
+],
+"c": 3,
+"e": "Categoria diferente da do veículo: gravíssima, multa ×2, com retenção do veículo até a apresentação de condutor habilitado.",
+"ref": "CTB art. 162, III"
+},
+{
+"tema": "Infrações",
+"q": "Quem ENTREGA a direção do seu veículo a pessoa sem habilitação fica sujeito:",
+"a": [
+"A infração leve",
+"Apenas a advertência por escrito",
+"Às mesmas penalidades e medidas previstas para quem dirige sem habilitação",
+"A nenhuma penalidade, pois não estava dirigindo"
+],
+"c": 2,
+"e": "Entregar ou permitir a posse do veículo a pessoa não habilitada tem as mesmas penalidades do art. 162. E, havendo perigo, também é crime (art. 310).",
+"ref": "CTB art. 163 e 164"
+},
+{
+"tema": "Infrações",
+"q": "Deixar o condutor ou o passageiro de usar o cinto de segurança é infração:",
+"a": [
+"Grave, com retenção do veículo até a colocação do cinto",
+"Leve, sem medida administrativa",
+"Gravíssima, com suspensão",
+"Média, com remoção do veículo"
+],
+"c": 0,
+"e": "Sem cinto: grave, com retenção do veículo até que o cinto seja colocado pelo infrator.",
+"ref": "CTB art. 167"
+},
+{
+"tema": "Infrações",
+"q": "Transportar crianças em veículo automotor sem observar as normas de segurança especiais do CTB (cadeirinha, banco traseiro) é infração:",
+"a": [
+"Leve",
+"Gravíssima",
+"Grave",
+"Média"
+],
+"c": 1,
+"e": "Transportar crianças sem observar as normas de segurança: gravíssima, com retenção do veículo até que a irregularidade seja sanada.",
+"ref": "CTB art. 168"
+},
+{
+"tema": "Infrações",
+"q": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança é infração:",
+"a": [
+"Média",
+"Leve",
+"Grave",
+"Gravíssima"
+],
+"c": 1,
+"e": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança é infração leve (3 pontos).",
+"ref": "CTB art. 169"
+},
+{
+"tema": "Infrações",
+"q": "Dirigir ameaçando os pedestres que estão atravessando a via ou os demais veículos é infração:",
+"a": [
+"Gravíssima, com suspensão do direito de dirigir",
+"Leve",
+"Grave",
+"Média"
+],
+"c": 0,
+"e": "Dirigir ameaçando pedestres ou veículos: gravíssima, com suspensão do direito de dirigir, recolhimento do documento e remoção do veículo.",
+"ref": "CTB art. 170"
+},
+{
+"tema": "Infrações",
+"q": "Exibir manobra perigosa com arrancada brusca, derrapagem ou frenagem com arrastamento de pneus é infração gravíssima, com multa:",
+"a": [
+"Multiplicada por duas vezes",
+"Multiplicada por cinco vezes",
+"Simples",
+"Multiplicada por dez vezes, além de suspensão do direito de dirigir"
+],
+"c": 3,
+"e": "Manobras perigosas (\"cavalo de pau\", \"cantar pneu\"): gravíssima, multa ×10, suspensão do direito de dirigir e remoção do veículo.",
+"ref": "CTB art. 175"
+},
+{
+"tema": "Infrações",
+"q": "O condutor ENVOLVIDO em acidente com vítima que deixa de prestar ou providenciar socorro comete infração:",
+"a": [
+"Média",
+"Leve",
+"Gravíssima, com multa multiplicada por cinco e suspensão do direito de dirigir",
+"Grave"
+],
+"c": 2,
+"e": "Envolvido no acidente e sem prestar socorro: gravíssima, multa ×5 e suspensão. Para quem NÃO está envolvido e deixa de socorrer quando solicitado pela autoridade, é grave (art. 177).",
+"ref": "CTB art. 176"
+},
+{
+"tema": "Infrações",
+"q": "O condutor envolvido em acidente SEM vítima que deixa de remover o veículo do local, quando necessário para a segurança e a fluidez do trânsito, comete infração:",
+"a": [
+"Gravíssima",
+"Grave",
+"Leve",
+"Média"
+],
+"c": 3,
+"e": "Acidente sem vítima: não remover o veículo quando necessário para a segurança e a fluidez é infração média.",
+"ref": "CTB art. 178"
+},
+{
+"tema": "Infrações",
+"q": "Ter o veículo imobilizado na via por falta de combustível é infração:",
+"a": [
+"Não é infração",
+"Média, com remoção do veículo",
+"Leve",
+"Grave, com retenção"
+],
+"c": 1,
+"e": "\"Pane seca\": média, com remoção do veículo.",
+"ref": "CTB art. 180"
+},
+{
+"tema": "Infrações",
+"q": "Estacionar nas esquinas e a menos de cinco metros do bordo do alinhamento da via transversal é infração:",
+"a": [
+"Gravíssima",
+"Média",
+"Grave",
+"Leve"
+],
+"c": 1,
+"e": "Estacionar na esquina, a menos de 5 m da via transversal: média, com remoção do veículo.",
+"ref": "CTB art. 181, I"
+},
+{
+"tema": "Infrações",
+"q": "Estacionar na pista de rolamento de uma rodovia é infração:",
+"a": [
+"Gravíssima",
+"Média",
+"Leve",
+"Grave"
+],
+"c": 0,
+"e": "Estacionar na pista de rolamento das estradas, rodovias, vias de trânsito rápido e vias dotadas de acostamento é gravíssima.",
+"ref": "CTB art. 181, V"
+},
+{
+"tema": "Infrações",
+"q": "Estacionar em frente a guia rebaixada destinada à entrada ou saída de veículos é infração:",
+"a": [
+"Gravíssima",
+"Média",
+"Leve",
+"Grave"
+],
+"c": 1,
+"e": "Estacionar onde houver guia de calçada rebaixada para entrada e saída de veículos é média, com remoção.",
+"ref": "CTB art. 181, IX"
+},
+{
+"tema": "Infrações",
+"q": "Transitar na faixa ou via exclusiva do transporte público coletivo (faixa de ônibus), fora das exceções legais, é infração:",
+"a": [
+"Leve",
+"Média",
+"Gravíssima",
+"Grave"
+],
+"c": 2,
+"e": "Faixa ou via de trânsito exclusivo do transporte coletivo: gravíssima. Nas faixas exclusivas de outros tipos de veículo, a natureza é leve (faixa da direita) ou grave (da esquerda).",
+"ref": "CTB art. 184, III"
+},
+{
+"tema": "Infrações",
+"q": "Transitar na contramão em via com sinalização de regulamentação de sentido único de circulação é infração:",
+"a": [
+"Leve",
+"Grave",
+"Gravíssima",
+"Média"
+],
+"c": 2,
+"e": "Contramão em via de sentido único sinalizada: gravíssima. Em via de duplo sentido, a contramão é grave (art. 186, I).",
+"ref": "CTB art. 186, II"
+},
+{
+"tema": "Infrações",
+"q": "Deixar de guardar distância de segurança lateral e frontal entre o seu veículo e os demais é infração:",
+"a": [
+"Gravíssima",
+"Grave",
+"Leve",
+"Média"
+],
+"c": 1,
+"e": "Não guardar a distância de segurança lateral e frontal é infração grave.",
+"ref": "CTB art. 192"
+},
+{
+"tema": "Infrações",
+"q": "Transitar em marcha à ré, salvo na distância necessária a pequenas manobras e de forma a não causar riscos, é infração:",
+"a": [
+"Grave",
+"Gravíssima",
+"Leve",
+"Média"
+],
+"c": 0,
+"e": "Marcha à ré fora das pequenas manobras: infração grave.",
+"ref": "CTB art. 194"
+},
+{
+"tema": "Infrações",
+"q": "Fazer o retorno em local proibido pela sinalização é infração:",
+"a": [
+"Média",
+"Grave",
+"Leve",
+"Gravíssima"
+],
+"c": 3,
+"e": "Retorno em local proibido pela sinalização: gravíssima. Já a conversão em local proibido é grave (art. 207).",
+"ref": "CTB art. 206, I"
+},
+{
+"tema": "Infrações",
+"q": "Transpor, sem autorização, um bloqueio viário POLICIAL é infração:",
+"a": [
+"Média",
+"Gravíssima, com suspensão do direito de dirigir",
+"Leve",
+"Grave"
+],
+"c": 1,
+"e": "Furar bloqueio policial: gravíssima, com suspensão do direito de dirigir. Transpor bloqueio viário comum, com ou sem sinalização, é grave (art. 209).",
+"ref": "CTB art. 210"
+},
+{
+"tema": "Infrações",
+"q": "Deixar de parar o veículo antes de transpor uma linha férrea é infração:",
+"a": [
+"Leve",
+"Grave",
+"Média",
+"Gravíssima"
+],
+"c": 3,
+"e": "Não parar antes de cruzar linha férrea: gravíssima.",
+"ref": "CTB art. 212"
+},
+{
+"tema": "Infrações",
+"q": "Num cruzamento não sinalizado, deixar de dar preferência ao veículo que vem pela direita é infração:",
+"a": [
+"Grave",
+"Média",
+"Gravíssima",
+"Leve"
+],
+"c": 0,
+"e": "Deixar de dar preferência em interseção não sinalizada a quem vem pela direita é grave.",
+"ref": "CTB art. 215, I, a"
+},
+{
+"tema": "Infrações",
+"q": "Usar no veículo equipamento de som em volume ou frequência não autorizados pelo CONTRAN é infração:",
+"a": [
+"Leve",
+"Média",
+"Grave",
+"Gravíssima"
+],
+"c": 2,
+"e": "Som acima do permitido: infração grave, com retenção do veículo para regularização.",
+"ref": "CTB art. 228"
+},
+{
+"tema": "Infrações",
+"q": "Conduzir o veículo sem os documentos de porte obrigatório é infração:",
+"a": [
+"Gravíssima",
+"Média",
+"Grave",
+"Leve"
+],
+"c": 3,
+"e": "Sem os documentos de porte obrigatório: leve, com retenção do veículo até a apresentação. Documentos digitais válidos são aceitos.",
+"ref": "CTB art. 232"
+},
+{
+"tema": "Infrações",
+"q": "Usar o pisca-alerta com o veículo em movimento, fora das situações de emergência ou imobilização permitidas, é infração:",
+"a": [
+"Gravíssima",
+"Grave",
+"Leve",
+"Média"
+],
+"c": 3,
+"e": "Pisca-alerta só em imobilizações ou situações de emergência. Usar fora disso é infração média.",
+"ref": "CTB art. 251, I"
+},
+{
+"tema": "Crimes de trânsito",
+"q": "Ao condutor que, em acidente com vítima, prestar pronto e integral socorro a ela:",
+"a": [
+"Será sempre decretada a prisão em flagrante",
+"Será cobrada fiança em dobro",
+"Será aplicada a suspensão automática da CNH",
+"Não se imporá prisão em flagrante nem se exigirá fiança"
+],
+"c": 3,
+"e": "O art. 301 incentiva o socorro: quem presta pronto e integral socorro à vítima não é preso em flagrante nem paga fiança.",
+"ref": "CTB art. 301"
+},
+{
+"tema": "Crimes de trânsito",
+"q": "Alterar o estado do local, da coisa ou da pessoa depois do acidente com vítima, para induzir a erro o agente policial ou o juiz, é:",
+"a": [
+"Crime de trânsito (inovar artificiosamente)",
+"Apenas falta ética",
+"Infração leve",
+"Permitido, para liberar o trânsito"
+],
+"c": 0,
+"e": "Inovar artificiosamente o estado do lugar, da coisa ou da pessoa para enganar a investigação é crime (art. 312).",
+"ref": "CTB art. 312"
+},
+{
+"tema": "Sinalização · placas",
+"q": "A placa abaixo é a:",
+"sign": "R-2",
+"a": [
+"A-15: Parada obrigatória à frente",
+"A-14: Semáforo à frente",
+"R-1: Parada obrigatória",
+"R-2: Dê a preferência"
+],
+"c": 3,
+"e": "Triângulo com o vértice para baixo, branco com orla vermelha: R-2, dê a preferência. Reduza e ceda a passagem; pare só se necessário.",
+"ref": "MBST Vol. I"
+},
+{
+"tema": "Sinalização · placas",
+"q": "A placa abaixo indica:",
+"sign": "R-7",
+"a": [
+"Proibido trânsito de automóveis",
+"Duplo sentido de circulação",
+"Proibido ultrapassar",
+"Proibido mudar de faixa"
+],
+"c": 2,
+"e": "Dois veículos lado a lado cortados pela tarja vermelha: R-7, proibido ultrapassar.",
+"ref": "MBST Vol. I"
+},
+{
+"tema": "Sinalização · placas",
+"q": "A placa abaixo adverte sobre:",
+"sign": "A-12",
+"a": [
+"Retorno proibido",
+"Sentido de circulação obrigatório",
+"Interseção em círculo (rotatória)",
+"Área de manobras"
+],
+"c": 2,
+"e": "Losango amarelo com setas em círculo: A-12, interseção em círculo. Na rotatória, a preferência é de quem já circula nela (art. 29, III, b).",
+"ref": "MBST Vol. II"
+},
+{
+"tema": "Habilitação",
+"q": "Para se habilitar na categoria D, o condutor deve, entre outros requisitos, ser maior de 21 anos e estar habilitado:",
+"a": [
+"Somente na categoria A",
+"Há 5 anos em qualquer categoria",
+"Há no mínimo 2 anos na categoria B, ou há no mínimo 1 ano na categoria C",
+"Há pelo menos 6 meses na categoria B"
+],
+"c": 2,
+"e": "Categoria D: maior de 21 anos e habilitado há no mínimo 2 anos na B ou 1 ano na C (além dos demais requisitos).",
+"ref": "CTB art. 145"
+},
+{
+"tema": "Habilitação",
+"q": "A Autorização para Conduzir Ciclomotores (ACC) habilita o condutor a dirigir:",
+"a": [
+"Automóveis de até 1.000 cc",
+"Motocicletas de qualquer cilindrada",
+"Ciclomotores",
+"Triciclos de qualquer potência"
+],
+"c": 2,
+"e": "A ACC é específica para ciclomotores. Para motocicletas e motonetas, é exigida a categoria A.",
+"ref": "CTB art. 141"
+},
+{
+"tema": "Habilitação",
+"q": "O exame toxicológico de larga janela de detecção é exigido dos condutores das categorias:",
+"a": [
+"Todas as categorias",
+"C, D e E",
+"A e B",
+"B, C e D"
+],
+"c": 1,
+"e": "O exame toxicológico é exigido para as categorias C, D e E, não para A e B.",
+"ref": "CTB art. 148-A"
+},
+{
+"tema": "Penalidades",
+"q": "Quem tem a CNH cassada pode requerer a reabilitação depois de:",
+"a": [
+"6 meses",
+"2 anos, submetendo-se a todos os exames necessários à habilitação",
+"5 anos, sem novos exames",
+"1 ano"
+],
+"c": 1,
+"e": "Decorridos dois anos da cassação, o infrator pode requerer a reabilitação, refazendo todos os exames da habilitação.",
+"ref": "CTB art. 263, § 2º"
+},
+{
+"tema": "Normas de circulação",
+"q": "Mesmo com o sinal verde, o condutor NÃO deve entrar no cruzamento quando:",
+"a": [
+"Houver placa de advertência",
+"O trânsito à frente estiver congestionado e ele correr o risco de ficar parado no meio do cruzamento",
+"Houver pedestres na calçada",
+"For de madrugada"
+],
+"c": 1,
+"e": "Mesmo com sinal favorável, não se deve entrar na interseção se houver risco de ficar retido nela, bloqueando a passagem do fluxo transversal.",
+"ref": "CTB art. 45"
+},
+{
+"tema": "Normas de circulação",
+"q": "Antes de abrir a porta do veículo estacionado, o condutor e os passageiros devem:",
+"a": [
+"Certificar-se de que isso não oferece perigo a eles e aos demais usuários da via",
+"Abrir sempre pelo lado da pista",
+"Buzinar para avisar",
+"Ligar o pisca-alerta e abrir sem olhar"
+],
+"c": 0,
+"e": "Não se deve abrir a porta, deixá-la aberta ou descer sem antes se certificar de que isso não constitui perigo. O embarque e o desembarque devem ocorrer sempre do lado da calçada, exceto para o condutor.",
+"ref": "CTB art. 49"
+},
+{
+"tema": "Normas de circulação",
+"q": "Em vias urbanas e rurais de pista dupla, onde não houver ciclovia, ciclofaixa ou acostamento, a bicicleta deve circular:",
+"a": [
+"Nos bordos da pista de rolamento, no mesmo sentido de circulação regulamentado para a via",
+"No canteiro central",
+"Na calçada",
+"Na contramão, para ver os carros"
+],
+"c": 0,
+"e": "Sem ciclovia ou acostamento, a bicicleta circula nos bordos da pista, no mesmo sentido da via, com preferência sobre os veículos automotores.",
+"ref": "CTB art. 58"
+},
+{
+"tema": "Pedestres",
+"q": "O pedestre deve atravessar na faixa a ele destinada sempre que ela existir a uma distância de até:",
+"a": [
+"30 metros",
+"10 metros",
+"100 metros",
+"50 metros"
+],
+"c": 3,
+"e": "Havendo faixa ou passagem a até 50 metros, o pedestre deve utilizá-la para atravessar.",
+"ref": "CTB art. 69"
+},
+{
+"tema": "Normas de circulação",
+"q": "Sobre a circulação de ciclomotores, é correto afirmar que:",
+"a": [
+"Só podem circular em ciclovias",
+"Devem circular pela direita da pista, sendo proibida sua circulação nas vias de trânsito rápido e sobre as calçadas",
+"Podem circular em vias de trânsito rápido, pela faixa da esquerda",
+"Podem circular em qualquer faixa e nas calçadas"
+],
+"c": 1,
+"e": "Ciclomotores circulam pela direita da pista, preferencialmente no centro da faixa mais à direita; é proibido trafegar em vias de trânsito rápido e calçadas.",
+"ref": "CTB art. 57"
+},
+{
+"tema": "Infrações",
+"q": "Conduzir o veículo com lâmpadas queimadas ou defeito no sistema de iluminação e sinalização é infração:",
+"a": [
+"Grave",
+"Leve",
+"Gravíssima",
+"Média"
+],
+"c": 3,
+"e": "Defeito no sistema de iluminação, de sinalização ou com lâmpadas queimadas: infração média.",
+"ref": "CTB art. 230, XXII"
+},
+{
+"tema": "Meio ambiente",
+"q": "Conduzir o veículo com descarga livre ou silenciador do motor danificado ou adulterado é infração:",
+"a": [
+"Leve",
+"Gravíssima",
+"Grave",
+"Média"
+],
+"c": 2,
+"e": "Escapamento com descarga livre ou silenciador danificado causa poluição sonora: infração grave, com retenção.",
+"ref": "CTB art. 230, XI"
+},
+{
+"tema": "Infrações",
+"q": "Rebocar outro veículo com cabo flexível ou corda, salvo em casos de emergência, é infração:",
+"a": [
+"Média",
+"Grave",
+"Leve",
+"Gravíssima"
+],
+"c": 0,
+"e": "Rebocar com corda ou cabo flexível, salvo emergência: infração média.",
+"ref": "CTB art. 236"
+},
+{
+"tema": "Infrações",
+"q": "Dirigir com apenas uma das mãos, exceto quando precisar fazer sinais de braço, mudar a marcha ou acionar equipamentos, é infração:",
+"a": [
+"Média",
+"Leve",
+"Grave",
+"Não é infração"
+],
+"c": 0,
+"e": "Dirigir com uma mão só, fora dessas exceções, é infração média.",
+"ref": "CTB art. 252, V"
+},
+{
+"tema": "Pedestres",
+"q": "O pedestre que comete infração (por exemplo, atravessar fora da faixa existente a menos de 50 m) está sujeito a:",
+"a": [
+"Multa de 50% do valor da infração de natureza leve",
+"Suspensão da CNH, se tiver",
+"Multa gravíssima",
+"Nenhuma penalidade, pois pedestre não comete infração"
+],
+"c": 0,
+"e": "O pedestre também comete infração de trânsito. A penalidade é multa de 50% do valor da infração leve.",
+"ref": "CTB art. 254"
+},
+{
+"tema": "Crimes de trânsito",
+"q": "Permitir, confiar ou entregar a direção do veículo a pessoa não habilitada, ou com o direito de dirigir suspenso, é:",
+"a": [
+"Permitido em rua sem movimento",
+"Crime de trânsito",
+"Apenas infração leve",
+"Permitido para quem é maior de 16 anos"
+],
+"c": 1,
+"e": "Entregar a direção a pessoa não habilitada é crime (art. 310), além da infração administrativa (art. 163).",
+"ref": "CTB art. 310"
+},
+{
+"tema": "Crimes de trânsito",
+"q": "Trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais ou locais de grande movimento de pessoas, gerando perigo de dano, é:",
+"a": [
+"Infração leve",
+"Permitido fora do horário escolar",
+"Infração média",
+"Crime de trânsito"
+],
+"c": 3,
+"e": "Velocidade incompatível perto de escolas, hospitais e locais de concentração de pessoas, gerando perigo, é crime (art. 311).",
+"ref": "CTB art. 311"
+},
+{
+"tema": "Direção defensiva",
+"q": "Com neblina ou cerração, o condutor deve:",
+"a": [
+"Usar a luz baixa, reduzir a velocidade e aumentar a distância do veículo da frente",
+"Usar o farol alto para enxergar mais longe",
+"Ligar o pisca-alerta e manter a velocidade",
+"Seguir colado no veículo da frente para se guiar"
+],
+"c": 0,
+"e": "Na neblina, use a luz baixa (a alta reflete nas gotículas e ofusca), reduza a velocidade e aumente a distância. O CTB exige farol baixo aceso sob neblina e cerração.",
+"ref": "CTB art. 40, I / Manual de direção defensiva"
+},
+{
+"tema": "Direção defensiva",
+"q": "Ao se aproximar de uma curva, o procedimento mais seguro é:",
+"a": [
+"Acelerar na entrada da curva",
+"Frear forte no meio da curva",
+"Reduzir a velocidade antes de entrar na curva e manter o veículo estável durante ela",
+"Usar o ponto morto na curva"
+],
+"c": 2,
+"e": "Reduza antes da curva; frear forte durante a curva pode desestabilizar o veículo, especialmente a moto.",
+"ref": "Manual de direção defensiva (CONTRAN)"
+},
+{
+"tema": "Direção defensiva",
+"q": "Em viagens longas, para evitar a fadiga ao volante, a recomendação é:",
+"a": [
+"Dirigir sem paradas para chegar mais rápido",
+"Dirigir só à noite",
+"Fazer paradas para descanso aproximadamente a cada 2 horas",
+"Tomar energético e seguir"
+],
+"c": 2,
+"e": "A orientação de direção defensiva é parar para descansar a cada duas horas, aproximadamente, e não dirigir com sono.",
+"ref": "Manual de direção defensiva (CONTRAN)"
+},
+{
+"tema": "Primeiros socorros",
+"q": "Para sinalizar um acidente numa via com velocidade máxima de 80 km/h, a orientação do manual de primeiros socorros é começar a sinalização a uma distância de aproximadamente:",
+"a": [
+"20 passos longos",
+"80 passos longos",
+"200 passos longos",
+"8 passos longos"
+],
+"c": 1,
+"e": "Regra prática: em passos longos, a mesma quantidade da velocidade máxima da via (80 km/h, cerca de 80 passos). Com chuva, neblina ou à noite, aumente.",
+"ref": "Manual de primeiros socorros no trânsito (DENATRAN)"
+},
+{
+"tema": "Primeiros socorros",
+"q": "Diante de uma vítima com suspeita de fratura, o leigo deve:",
+"a": [
+"Fazer a vítima andar para testar",
+"Imobilizar o membro na posição em que foi encontrado, sem tentar corrigi-lo, e aguardar o socorro",
+"Tentar colocar o osso no lugar",
+"Massagear o local"
+],
+"c": 1,
+"e": "Não tente recolocar o osso: imobilize na posição encontrada e aguarde o socorro especializado (192/193).",
+"ref": "Noções de primeiros socorros (curso teórico)"
+},
+{
+"tema": "Primeiros socorros",
+"q": "À vítima de acidente de trânsito, enquanto aguarda o socorro, NÃO se deve:",
+"a": [
+"Manter a vítima aquecida",
+"Sinalizar o local",
+"Dar água ou outros líquidos",
+"Conversar para mantê-la calma"
+],
+"c": 2,
+"e": "Não ofereça água, comida ou remédios: pode causar vômito e aspiração, e atrapalhar um eventual procedimento cirúrgico.",
+"ref": "Noções de primeiros socorros (curso teórico)"
+},
+{
+"tema": "Primeiros socorros",
+"q": "Para uma pessoa consciente, engasgada e que não consegue tossir, falar nem respirar, a manobra indicada é a:",
+"a": [
+"Elevação das pernas",
+"Respiração boca a boca imediata",
+"De Heimlich (compressões abdominais)",
+"Posição lateral de segurança"
+],
+"c": 2,
+"e": "Obstrução total das vias aéreas em pessoa consciente: manobra de Heimlich (compressões abdominais rápidas, para dentro e para cima).",
+"ref": "Noções de primeiros socorros (curso teórico)"
+},
+{
+"tema": "Mecânica",
+"q": "Vibração no volante que aumenta conforme a velocidade geralmente indica necessidade de:",
+"a": [
+"Trocar o óleo",
+"Trocar as velas",
+"Balanceamento das rodas",
+"Completar o líquido de arrefecimento"
+],
+"c": 2,
+"e": "Vibração no volante em velocidade costuma indicar rodas desbalanceadas. Veículo \"puxando\" para um lado sugere alinhamento ou pressão desigual nos pneus.",
+"ref": "Noções de mecânica (curso teórico)"
+},
+{
+"tema": "Mecânica",
+"q": "Se o veículo \"puxa\" para um dos lados com o volante solto, em pista plana, a causa provável é:",
+"a": [
+"Desalinhamento da direção ou pressão diferente entre os pneus",
+"Óleo do motor vencido",
+"Bateria fraca",
+"Filtro de ar sujo"
+],
+"c": 0,
+"e": "Puxar para um lado: verifique a calibragem e faça o alinhamento da direção.",
+"ref": "Noções de mecânica (curso teórico)"
+},
+{
+"tema": "Mecânica",
+"q": "Em descidas longas e íngremes, o procedimento correto é:",
+"a": [
+"Usar o freio motor, com marcha reduzida, ajudando o freio de serviço",
+"Descer em ponto morto para economizar combustível",
+"Usar só o freio de mão",
+"Desligar o motor"
+],
+"c": 0,
+"e": "Use marcha reduzida (freio motor) para não superaquecer os freios. Descer em ponto morto é perigoso e proibido (art. 231, IX).",
+"ref": "Manual de direção defensiva / CTB art. 231, IX"
+},
+{
+"tema": "Meio ambiente",
+"q": "O monóxido de carbono (CO), emitido pelo escapamento, é:",
+"a": [
+"Inofensivo à saúde",
+"Apenas vapor d'água",
+"Um gás colorido e de cheiro forte",
+"Um gás incolor, inodoro e tóxico"
+],
+"c": 3,
+"e": "O CO não tem cor nem cheiro e é tóxico: por isso nunca deixe o motor ligado em local fechado (garagem).",
+"ref": "Meio ambiente e cidadania (curso teórico)"
+},
+{
+"tema": "Sinalização · placas",
+"q": "A placa abaixo indica:",
+"sign": "R-28",
+"a": [
+"Sentido único de circulação",
+"Proibido retornar",
+"Siga em frente ou à direita",
+"Duplo sentido de circulação"
+],
+"c": 3,
+"e": "Duas setas em sentidos opostos em placa circular de orla vermelha: R-28, duplo sentido de circulação.",
+"ref": "MBST Vol. I"
+},
+{
+"tema": "Sinalização · placas",
+"q": "A placa abaixo proíbe o trânsito de:",
+"sign": "R-37",
+"a": [
+"Veículos de carga",
+"Motocicletas, motonetas e ciclomotores",
+"Veículos de tração animal",
+"Bicicletas"
+],
+"c": 1,
+"e": "Moto cortada pela tarja: R-37, proibido trânsito de motocicletas, motonetas e ciclomotores. A de bicicletas é a R-12.",
+"ref": "MBST Vol. I"
+},
+{
+"tema": "Sinalização · placas",
+"q": "A placa abaixo adverte sobre:",
+"sign": "A-28",
+"a": [
+"Pista escorregadia",
+"Curva sinuosa",
+"Projeção de cascalho",
+"Pista irregular"
+],
+"c": 0,
+"e": "Carro com marcas de derrapagem em \"S\": A-28, pista escorregadia. Reduza e freie com suavidade.",
+"ref": "MBST Vol. II"
 }
 ]
