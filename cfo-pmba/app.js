@@ -58,7 +58,7 @@ const getSampler=()=>{if(!samplerP)samplerP=(window.claude&&window.claude.use)?w
 /* ============ NAVEGAÇÃO ============ */
 const NAV=[
  ['Comece aqui',[['inicio','Início'],['raio-x','Raio-X do concurso'],['inscricao','Inscrição e edital'],['plano','Plano de estudo']]],
- ['Estudar',[['materias','Matérias e bizus'],['revisao','Revisão rápida (flashcards)'],['anotacoes','Minhas anotações']]],
+ ['Estudar',[['materias','Matérias e bizus'],['apostilas','Apostilas em PDF'],['revisao','Revisão rápida (flashcards)'],['anotacoes','Minhas anotações']]],
  ['Treinar',[['questoes','Questões comentadas'],['gerador','Gerador de questões'],['simulado','Simulado cronometrado'],['erros','Caderno de erros']]],
  ['Outras etapas',[['redacao','Redação'],['taf','TAF'],['fontes','Fontes']]]
 ];
@@ -73,9 +73,10 @@ function route(){
  if(cleanup){cleanup();cleanup=null}
  const h=decodeURIComponent(location.hash.slice(1))||'inicio';
  let html,after,navKey=h;
- const tm=h.match(/^(port|dir|hum|mat|ing|inf)-(\d+)$/),mm=h.match(/^mat-(\w+)$/);
+ const tm=h.match(/^(port|dir|hum|mat|ing|inf)-(\d+)$/),mm=h.match(/^mat-(\w+)$/),am=h.match(/^ap-(\w+)$/);
  if(tm&&mat(tm[1])&&mat(tm[1]).topicos[+tm[2]]){[html,after]=pgTopic(tm[1],+tm[2]);navKey='materias'}
  else if(mm&&mat(mm[1])){[html,after]=pgMateria(mm[1]);navKey='materias'}
+ else if(am&&mat(am[1])){[html,after]=pgApostila(am[1]);navKey='apostilas'}
  else{const P=PAGES[h]||PAGES.inicio;if(!PAGES[h])navKey='inicio';[html,after]=P()}
  main.innerHTML=html+footer;
  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===navKey));
@@ -247,10 +248,10 @@ function pgMateria(id){const m=mat(id);
  return [`<div class="band"><div class="wrap"><div class="crumb"><a href="#materias">Matérias</a> › ${m.nome}</div>
  <h1 style="color:${m.cor}">${m.nome}</h1><p>${m.resumo}</p>
  <div class="g2"><div class="card"><h3>O que mais cai</h3><div class="rank">${m.incid.map(([t,n])=>`<div class="r"><span>${t}</span><div class="bar"><i style="width:${n*20}%"></i></div></div>`).join('')}</div></div>
- <div class="card"><h3>Treinar ${NC[id]}</h3><p class="note">${allQ().filter(q=>q.m===id).length} questões disponíveis nesta matéria.</p><div class="row-btns"><a class="btn" href="#questoes" data-setf="${id}">Fazer questões</a><a class="btn ghost" href="#gerador" data-setg="${id}">Gerar com IA</a></div></div></div>
+ <div class="card"><h3>Treinar ${NC[id]}</h3><p class="note">${allQ().filter(q=>q.m===id).length} questões disponíveis nesta matéria.</p><div class="row-btns"><a class="btn" href="#questoes" data-setf="${id}">Fazer questões</a><a class="btn ghost" href="#ap-${id}">Ler a apostila completa</a><button class="btn ghost" data-pdf="${id}">Baixar PDF</button><a class="btn ghost" href="#gerador" data-setg="${id}">Gerar com IA</a></div></div></div>
  <h2 style="margin-top:22px">Tópicos</h2>
  <div class="tlist">${m.topicos.map((t,i)=>`<a href="#${id}-${i}"><span class="tick ${isDone(id+i)?'ok':''}">${isDone(id+i)?'✓':''}</span>${t.t}<span class="q">${Q.filter(q=>q.m===id&&q.t===i).length} questões</span></a>`).join('')}</div>
- </div></div>`,()=>{main.addEventListener('click',setPresets,{once:false})}];
+ </div></div>`,()=>{main.addEventListener('click',setPresets,{once:false});bindPdf()}];
 }
 function setPresets(e){const a=e.target.closest('[data-setf],[data-setg]');if(!a)return;if(a.dataset.setf){qState.m=a.dataset.setf;qState.t='';qState.i=0}if(a.dataset.setg){genState.m=a.dataset.setg;genState.t=a.dataset.sett||''}}
 
@@ -263,6 +264,7 @@ function pgTopic(id,i){const m=mat(id),t=m.topicos[i],k=id+i;S.last=id+'-'+i;sav
  <div class="topic-body">${t.txt}</div>
  ${t.bizu?`<div class="bizu"><b>Bizu</b>${t.bizu}</div>`:''}
  ${t.pega?`<div class="pega"><b>Pegadinha da banca</b>${t.pega}</div>`:''}
+ ${apHTML(id,i)?`<section class="ap"><div class="aphead"><h2 style="margin:8px 0">Aprofundamento</h2><span class="note">Teoria completa, tabelas e exemplos resolvidos</span></div>${apHTML(id,i)}</section>`:''}
  <label class="check" style="border:0;margin-top:14px;font-weight:700"><input type="checkbox" id="domin" ${isDone(k)?'checked':''}> Dominei este tópico</label>
  <div class="card" style="margin-top:14px"><h3>Minha anotação deste tópico</h3><textarea id="tnote" placeholder="Escreva aqui seus resumos, dúvidas e macetes. Salva sozinho.">${esc(note?note.text:'')}</textarea><p class="note" id="tnoteSt">${note?'Salva':'Ainda sem anotação'}</p></div>
  <h2 style="margin-top:24px">Treine este tópico</h2>
@@ -276,6 +278,54 @@ function pgTopic(id,i){const m=mat(id),t=m.topicos[i],k=id+i;S.last=id+'-'+i;sav
   const box=$('#tq');qs.forEach(q=>{const d=document.createElement('div');d.style.marginBottom='14px';box.appendChild(d);mountQ(d,q)});
   main.addEventListener('click',setPresets);
  }];
+}
+
+
+/* ---------- Apostilas e PDFs ---------- */
+const AP=()=>window.APOSTILA||{};
+const apHTML=(id,i)=>(AP()[id]||[])[i]||'';
+const PDF={port:'CFO-PMBA-Portugues.pdf',dir:'CFO-PMBA-Direito.pdf',hum:'CFO-PMBA-Ciencias-Humanas.pdf',mat:'CFO-PMBA-Matematica.pdf',ing:'CFO-PMBA-Ingles.pdf',inf:'CFO-PMBA-Informatica.pdf',all:'CFO-PMBA-Apostila-Completa.pdf',red:'CFO-PMBA-Redacao-e-TAF.pdf'};
+let dlP=null;const getDl=()=>{if(!dlP)dlP=(window.claude&&window.claude.use)?window.claude.use('downloads').catch(()=>null):Promise.resolve(null);return dlP};
+async function savePdf(k,btn){
+ const name=PDF[k];if(!name)return;const old=btn.textContent;
+ const out=btn.closest('.card,.row-btns,.aphead')||btn.parentNode;let msg=out.querySelector('.dlmsg');if(!msg){msg=document.createElement('p');msg.className='note dlmsg';out.appendChild(msg)}
+ btn.disabled=true;btn.textContent='Preparando…';msg.textContent='';
+ try{
+  const dl=await getDl();
+  if(!dl){msg.innerHTML='O download não está disponível nesta visualização. Use "Abrir PDF" ou leia a apostila na própria plataforma.';return}
+  const r=await fetch('pdf/'+name);if(!r.ok)throw new Error('fetch');
+  const blob=await r.blob();
+  await dl.save({filename:name,data:new Blob([blob],{type:'application/pdf'})});
+  msg.textContent='PDF enviado para download.';
+ }catch(e){msg.textContent=e&&/declin|cancel|denied|reject/i.test(String(e.code||e.message||''))?'Download cancelado.':'Não foi possível baixar agora. Tente "Abrir PDF".'}
+ finally{btn.disabled=false;btn.textContent=old}
+}
+function bindPdf(){main.querySelectorAll('[data-pdf]').forEach(b=>b.addEventListener('click',()=>savePdf(b.dataset.pdf,b)))}
+const pdfBtns=(k,x='')=>`<div class="row-btns"><button class="btn" data-pdf="${k}">Baixar PDF</button><a class="btn ghost" href="pdf/${PDF[k]}" target="_blank" rel="noopener">Abrir PDF</a>${x}</div>`;
+const PDFINFO={port:'9 tópicos: interpretação, conectivos, concordância, crase, regência, pontuação, colocação, que/se, semântica.',dir:'10 tópicos: CPM (art. 9º e reforma de 2023), crimes militares, CF (arts. 5º, 42, 142, 144), Direitos Humanos, Estatuto, Administrativo, Penal e IPM.',hum:'6 tópicos: história da Bahia, Colônia e Império, República, História Geral, Geografia da Bahia e do Brasil.',mat:'7 tópicos: porcentagem, regra de três, funções, trigonometria, estatística, sistemas e combinatória, geometria.',ing:'2 tópicos: técnica de leitura, vocabulário policial, falsos cognatos e conectivos.',inf:'2 tópicos: segurança da informação e golpes, planilhas, e-mail e internet.'};
+PAGES.apostilas=()=>[`<div class="band"><div class="wrap">
+ <h1>Apostilas em PDF</h1>
+ <p>Uma apostila por matéria, com o resumo, os bizus, as pegadinhas, o <b>aprofundamento completo</b> de cada tópico e, no final, as <b>questões com gabarito comentado</b>. Baixe para estudar offline, imprimir ou ler no celular.</p>
+ <div class="pdfs" style="margin-top:14px">
+  <div class="card" style="border-top:6px solid var(--red)"><h3>Apostila completa</h3><p class="note">Todas as matérias, redação e TAF num único arquivo.</p>${pdfBtns('all')}</div>
+  ${M.map(m=>`<div class="card" style="border-top:6px solid ${m.cor}"><h3 style="color:${m.cor}">${m.nome}</h3><p class="note">${m.q} questões na prova. ${PDFINFO[m.id]}</p>${pdfBtns(m.id,`<a class="btn ghost" href="#ap-${m.id}">Ler aqui</a>`)}</div>`).join('')}
+  <div class="card" style="border-top:6px solid #7a5a1e"><h3>Redação e TAF</h3><p class="note">Estrutura da redação, temas, repertório e o novo TAF com plano de treino.</p>${pdfBtns('red')}</div>
+ </div>
+ <p class="note" style="margin-top:14px">Na primeira vez, o Claude pode pedir para você confirmar o download. Se o botão não funcionar no seu aparelho, use "Abrir PDF".</p>
+</div></div>`,bindPdf];
+
+function pgApostila(id){const m=mat(id);
+ return [`<div class="band"><div class="wrap" style="max-width:900px"><div class="crumb"><a href="#apostilas">Apostilas</a> › ${m.nome}</div>
+ <div class="aphead" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h1 style="color:${m.cor};margin:0">Apostila de ${m.nome}</h1></div>
+ ${pdfBtns(id)}
+ <p>${m.resumo}</p>
+ <div class="card"><h3>Sumário</h3><ol class="toc">${m.topicos.map((t,i)=>`<li><a href="#${id}-${i}">${t.t}</a></li>`).join('')}</ol><p class="note">Clique num tópico para abrir a página dele com questões e anotações.</p></div>
+ ${m.topicos.map((t,i)=>`<section style="margin-top:30px"><h2 style="border-bottom:3px solid ${m.cor};padding-bottom:4px">${i+1}. ${t.t}</h2>
+  <div class="topic-body">${t.txt}</div>
+  ${t.bizu?`<div class="bizu"><b>Bizu</b>${t.bizu}</div>`:''}${t.pega?`<div class="pega"><b>Pegadinha da banca</b>${t.pega}</div>`:''}
+  ${apHTML(id,i)?`<div class="ap">${apHTML(id,i)}</div>`:''}
+  <p style="margin-top:12px"><a class="btn ghost" href="#${id}-${i}">Treinar este tópico</a></p></section>`).join('')}
+ </div></div>`,bindPdf];
 }
 
 /* ---------- Questões ---------- */
