@@ -444,6 +444,7 @@ Crie ${genState.n} questão(ões) INÉDITA(S) de múltipla escolha, com 5 altern
 Matéria: ${m.nome}. ${ti==null?'Tópicos possíveis: '+ref:'Tópico: '+ref}
 Dificuldade: ${genState.dif}.
 Use somente informações corretas e a legislação vigente em dezembro de 2026 (considere, quando pertinente: Lei 14.688/2023 que reformou o CPM, Lei 13.491/2017, Lei 14.751/2023, Lei 14.230/2021, Lei 14.532/2023, Lei 14.994/2024, Decreto 12.341/2024, Lei 13.869/2019, Lei 9.455/97). Não copie questões existentes. Varie a posição da alternativa correta.
+REGRAS CONTRA PISTAS (obrigatórias): as 5 alternativas devem ter tamanho e nível de detalhe parecidos; a correta NÃO pode ser a mais longa, a mais completa nem a única com ressalvas ("em regra", "salvo"); as erradas devem ser plausíveis e errar só um detalhe (prazo, número, órgão, exceção, autor, data), como faz a banca, nunca absurdas; palavras como "sempre", "nunca", "apenas" podem aparecer também na correta; não use "todas as anteriores" nem "nenhuma das anteriores".
 Para CADA alternativa, explique em uma frase curta por que ela está certa ou errada. Indique a pegadinha da banca e a base legal ou fonte.
 Responda SOMENTE com JSON válido, sem texto fora dele, neste formato:
 {"questoes":[{"enunciado":"...","alternativas":[{"texto":"...","correta":false,"explicacao":"..."},{"texto":"...","correta":true,"explicacao":"..."}],"pegadinha":"...","base":"..."}]}
@@ -453,7 +454,8 @@ Escreva em português do Brasil.`;
   const arr=(res&&Array.isArray(res.questoes))?res.questoes:[];
   const ok=[];
   arr.forEach((x,k)=>{const alts=Array.isArray(x&&x.alternativas)?x.alternativas.slice(0,5):[];if(alts.length!==5)return;const ci=alts.findIndex(a=>a&&a.correta===true);if(ci<0||alts.filter(a=>a&&a.correta===true).length!==1)return;
-   ok.push(sanitizeGen({id:'g'+now()+k,m:m.id,t:ti==null?'':ti,e:x.enunciado,a:alts.map(a=>[a.texto,a.explicacao]),c:ci,p:x.pegadinha,base:x.base,t0:now()}))});
+   const mix=shuffle(alts.map((a,j)=>({a,j})));
+   ok.push(sanitizeGen({id:'g'+now()+k,m:m.id,t:ti==null?'':ti,e:x.enunciado,a:mix.map(o=>[o.a.texto,o.a.explicacao]),c:mix.findIndex(o=>o.j===ci),p:x.pegadinha,base:x.base,t0:now()}))});
   if(!ok.length)throw {code:'parse'};
   S.gen=ok.concat(S.gen).slice(0,150);saveS();
   out.innerHTML='';ok.forEach((q,k)=>{const d=document.createElement('div');out.appendChild(d);mountQ(d,q,{head:`<span class="note">Questão gerada ${k+1} de ${ok.length} · </span>`})});
