@@ -1,0 +1,1664 @@
+{
+ "fps": 30,
+ "tempo": 1.0,
+ "duration": 107.398,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Embaixo de cada rua tem quilômetros de cano que ninguém vê. Quando um deles entope ou racha, o esgoto vai parar no rio, na praia... e na sua casa.",
+   "start": 0.0,
+   "end": 7.872,
+   "words": [
+    {
+     "w": "Embaixo",
+     "start": 0.0,
+     "end": 0.372
+    },
+    {
+     "w": "de",
+     "start": 0.406,
+     "end": 0.464
+    },
+    {
+     "w": "cada",
+     "start": 0.499,
+     "end": 0.685
+    },
+    {
+     "w": "rua",
+     "start": 0.72,
+     "end": 0.94
+    },
+    {
+     "w": "tem",
+     "start": 0.987,
+     "end": 1.08
+    },
+    {
+     "w": "quilômetros",
+     "start": 1.115,
+     "end": 1.683
+    },
+    {
+     "w": "de",
+     "start": 1.718,
+     "end": 1.776
+    },
+    {
+     "w": "cano",
+     "start": 1.834,
+     "end": 2.101
+    },
+    {
+     "w": "que",
+     "start": 2.159,
+     "end": 2.264
+    },
+    {
+     "w": "ninguém",
+     "start": 2.299,
+     "end": 2.566
+    },
+    {
+     "w": "vê.",
+     "start": 2.635,
+     "end": 2.902
+    },
+    {
+     "w": "Quando",
+     "start": 3.111,
+     "end": 3.309
+    },
+    {
+     "w": "um",
+     "start": 3.344,
+     "end": 3.402
+    },
+    {
+     "w": "deles",
+     "start": 3.448,
+     "end": 3.715
+    },
+    {
+     "w": "entope",
+     "start": 3.773,
+     "end": 4.214
+    },
+    {
+     "w": "ou",
+     "start": 4.249,
+     "end": 4.296
+    },
+    {
+     "w": "racha,",
+     "start": 4.354,
+     "end": 4.853
+    },
+    {
+     "w": "o",
+     "start": 4.957,
+     "end": 5.004
+    },
+    {
+     "w": "esgoto",
+     "start": 5.039,
+     "end": 5.352
+    },
+    {
+     "w": "vai",
+     "start": 5.387,
+     "end": 5.468
+    },
+    {
+     "w": "parar",
+     "start": 5.492,
+     "end": 5.689
+    },
+    {
+     "w": "no",
+     "start": 5.724,
+     "end": 5.793
+    },
+    {
+     "w": "rio,",
+     "start": 5.828,
+     "end": 6.095
+    },
+    {
+     "w": "na",
+     "start": 6.2,
+     "end": 6.293
+    },
+    {
+     "w": "praia...",
+     "start": 6.351,
+     "end": 6.885
+    },
+    {
+     "w": "e",
+     "start": 6.92,
+     "end": 6.989
+    },
+    {
+     "w": "na",
+     "start": 7.024,
+     "end": 7.094
+    },
+    {
+     "w": "sua",
+     "start": 7.14,
+     "end": 7.291
+    },
+    {
+     "w": "casa.",
+     "start": 7.338,
+     "end": 7.872
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "text": "Oi, eu sou o Davi. Hoje eu vou te mostrar como a Nortesul cuida dessa cidade escondida, com tecnologia, e sem quebrar a rua.",
+   "start": 8.313,
+   "end": 15.523,
+   "words": [
+    {
+     "w": "Oi,",
+     "start": 8.313,
+     "end": 8.615
+    },
+    {
+     "w": "eu",
+     "start": 8.638,
+     "end": 8.742
+    },
+    {
+     "w": "sou",
+     "start": 8.8,
+     "end": 8.928
+    },
+    {
+     "w": "o",
+     "start": 8.951,
+     "end": 8.975
+    },
+    {
+     "w": "Davi.",
+     "start": 9.021,
+     "end": 9.474
+    },
+    {
+     "w": "Hoje",
+     "start": 9.718,
+     "end": 9.892
+    },
+    {
+     "w": "eu",
+     "start": 9.915,
+     "end": 9.996
+    },
+    {
+     "w": "vou",
+     "start": 10.031,
+     "end": 10.124
+    },
+    {
+     "w": "te",
+     "start": 10.159,
+     "end": 10.228
+    },
+    {
+     "w": "mostrar",
+     "start": 10.263,
+     "end": 10.635
+    },
+    {
+     "w": "como",
+     "start": 10.739,
+     "end": 11.088
+    },
+    {
+     "w": "a",
+     "start": 11.122,
+     "end": 11.146
+    },
+    {
+     "w": "Nortesul",
+     "start": 11.18,
+     "end": 11.714
+    },
+    {
+     "w": "cuida",
+     "start": 11.749,
+     "end": 11.993
+    },
+    {
+     "w": "dessa",
+     "start": 12.028,
+     "end": 12.202
+    },
+    {
+     "w": "cidade",
+     "start": 12.237,
+     "end": 12.574
+    },
+    {
+     "w": "escondida,",
+     "start": 12.597,
+     "end": 13.201
+    },
+    {
+     "w": "com",
+     "start": 13.328,
+     "end": 13.445
+    },
+    {
+     "w": "tecnologia,",
+     "start": 13.503,
+     "end": 14.246
+    },
+    {
+     "w": "e",
+     "start": 14.35,
+     "end": 14.455
+    },
+    {
+     "w": "sem",
+     "start": 14.559,
+     "end": 14.733
+    },
+    {
+     "w": "quebrar",
+     "start": 14.78,
+     "end": 15.058
+    },
+    {
+     "w": "a",
+     "start": 15.082,
+     "end": 15.105
+    },
+    {
+     "w": "rua.",
+     "start": 15.14,
+     "end": 15.523
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "text": "Antigamente, pra saber o que tinha dentro do cano, alguém tinha que descer no poço. Espaço apertado, pouco ar, gás tóxico. Perigoso.",
+   "start": 15.697,
+   "end": 23.127,
+   "words": [
+    {
+     "w": "Antigamente,",
+     "start": 15.697,
+     "end": 16.277
+    },
+    {
+     "w": "pra",
+     "start": 16.301,
+     "end": 16.394
+    },
+    {
+     "w": "saber",
+     "start": 16.428,
+     "end": 16.661
+    },
+    {
+     "w": "o",
+     "start": 16.695,
+     "end": 16.719
+    },
+    {
+     "w": "que",
+     "start": 16.753,
+     "end": 16.823
+    },
+    {
+     "w": "tinha",
+     "start": 16.858,
+     "end": 17.044
+    },
+    {
+     "w": "dentro",
+     "start": 17.078,
+     "end": 17.311
+    },
+    {
+     "w": "do",
+     "start": 17.346,
+     "end": 17.415
+    },
+    {
+     "w": "cano,",
+     "start": 17.462,
+     "end": 17.868
+    },
+    {
+     "w": "alguém",
+     "start": 18.042,
+     "end": 18.321
+    },
+    {
+     "w": "tinha",
+     "start": 18.356,
+     "end": 18.53
+    },
+    {
+     "w": "que",
+     "start": 18.565,
+     "end": 18.634
+    },
+    {
+     "w": "descer",
+     "start": 18.669,
+     "end": 18.866
+    },
+    {
+     "w": "no",
+     "start": 18.89,
+     "end": 18.948
+    },
+    {
+     "w": "poço.",
+     "start": 18.994,
+     "end": 19.4
+    },
+    {
+     "w": "Espaço",
+     "start": 19.609,
+     "end": 19.969
+    },
+    {
+     "w": "apertado,",
+     "start": 19.993,
+     "end": 20.538
+    },
+    {
+     "w": "pouco",
+     "start": 20.596,
+     "end": 20.979
+    },
+    {
+     "w": "ar,",
+     "start": 21.049,
+     "end": 21.223
+    },
+    {
+     "w": "gás",
+     "start": 21.328,
+     "end": 21.595
+    },
+    {
+     "w": "tóxico.",
+     "start": 21.699,
+     "end": 22.245
+    },
+    {
+     "w": "Perigoso.",
+     "start": 22.396,
+     "end": 23.127
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "text": "Hoje, quem desce é a câmera. A câmera periscópio entra no poço presa num bastão de carbono, com zoom e luz de LED, e enxerga o cano sem ninguém entrar.",
+   "start": 23.278,
+   "end": 32.648,
+   "words": [
+    {
+     "w": "Hoje,",
+     "start": 23.278,
+     "end": 23.603
+    },
+    {
+     "w": "quem",
+     "start": 23.627,
+     "end": 23.754
+    },
+    {
+     "w": "desce",
+     "start": 23.812,
+     "end": 24.23
+    },
+    {
+     "w": "é",
+     "start": 24.381,
+     "end": 24.451
+    },
+    {
+     "w": "a",
+     "start": 24.497,
+     "end": 24.52
+    },
+    {
+     "w": "câmera.",
+     "start": 24.579,
+     "end": 25.078
+    },
+    {
+     "w": "A",
+     "start": 25.403,
+     "end": 25.473
+    },
+    {
+     "w": "câmera",
+     "start": 25.554,
+     "end": 25.821
+    },
+    {
+     "w": "periscópio",
+     "start": 25.856,
+     "end": 26.483
+    },
+    {
+     "w": "entra",
+     "start": 26.657,
+     "end": 26.97
+    },
+    {
+     "w": "no",
+     "start": 27.005,
+     "end": 27.075
+    },
+    {
+     "w": "poço",
+     "start": 27.121,
+     "end": 27.412
+    },
+    {
+     "w": "presa",
+     "start": 27.458,
+     "end": 27.713
+    },
+    {
+     "w": "num",
+     "start": 27.748,
+     "end": 27.864
+    },
+    {
+     "w": "bastão",
+     "start": 27.888,
+     "end": 28.155
+    },
+    {
+     "w": "de",
+     "start": 28.178,
+     "end": 28.236
+    },
+    {
+     "w": "carbono,",
+     "start": 28.271,
+     "end": 28.77
+    },
+    {
+     "w": "com",
+     "start": 28.805,
+     "end": 28.944
+    },
+    {
+     "w": "zoom",
+     "start": 29.014,
+     "end": 29.258
+    },
+    {
+     "w": "e",
+     "start": 29.467,
+     "end": 29.571
+    },
+    {
+     "w": "luz",
+     "start": 29.617,
+     "end": 29.838
+    },
+    {
+     "w": "de",
+     "start": 29.873,
+     "end": 29.931
+    },
+    {
+     "w": "LED,",
+     "start": 29.989,
+     "end": 30.361
+    },
+    {
+     "w": "e",
+     "start": 30.535,
+     "end": 30.639
+    },
+    {
+     "w": "enxerga",
+     "start": 30.674,
+     "end": 30.999
+    },
+    {
+     "w": "o",
+     "start": 31.034,
+     "end": 31.057
+    },
+    {
+     "w": "cano",
+     "start": 31.115,
+     "end": 31.405
+    },
+    {
+     "w": "sem",
+     "start": 31.475,
+     "end": 31.696
+    },
+    {
+     "w": "ninguém",
+     "start": 31.754,
+     "end": 32.114
+    },
+    {
+     "w": "entrar.",
+     "start": 32.172,
+     "end": 32.648
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "text": "Quando precisa ir mais longe, entra o robô. Ele percorre a tubulação filmando tudo, e marca na tela a profundidade, a distância e a inclinação.",
+   "start": 32.926,
+   "end": 41.645,
+   "words": [
+    {
+     "w": "Quando",
+     "start": 32.926,
+     "end": 33.112
+    },
+    {
+     "w": "precisa",
+     "start": 33.147,
+     "end": 33.449
+    },
+    {
+     "w": "ir",
+     "start": 33.507,
+     "end": 33.611
+    },
+    {
+     "w": "mais",
+     "start": 33.693,
+     "end": 33.971
+    },
+    {
+     "w": "longe,",
+     "start": 34.052,
+     "end": 34.517
+    },
+    {
+     "w": "entra",
+     "start": 34.691,
+     "end": 34.958
+    },
+    {
+     "w": "o",
+     "start": 34.993,
+     "end": 35.016
+    },
+    {
+     "w": "robô.",
+     "start": 35.051,
+     "end": 35.504
+    },
+    {
+     "w": "Ele",
+     "start": 35.782,
+     "end": 35.933
+    },
+    {
+     "w": "percorre",
+     "start": 35.968,
+     "end": 36.293
+    },
+    {
+     "w": "a",
+     "start": 36.328,
+     "end": 36.351
+    },
+    {
+     "w": "tubulação",
+     "start": 36.386,
+     "end": 37.001
+    },
+    {
+     "w": "filmando",
+     "start": 37.048,
+     "end": 37.443
+    },
+    {
+     "w": "tudo,",
+     "start": 37.512,
+     "end": 37.93
+    },
+    {
+     "w": "e",
+     "start": 38.035,
+     "end": 38.116
+    },
+    {
+     "w": "marca",
+     "start": 38.174,
+     "end": 38.383
+    },
+    {
+     "w": "na",
+     "start": 38.418,
+     "end": 38.487
+    },
+    {
+     "w": "tela",
+     "start": 38.534,
+     "end": 38.766
+    },
+    {
+     "w": "a",
+     "start": 38.789,
+     "end": 38.812
+    },
+    {
+     "w": "profundidade,",
+     "start": 38.859,
+     "end": 39.648
+    },
+    {
+     "w": "a",
+     "start": 39.776,
+     "end": 39.834
+    },
+    {
+     "w": "distância",
+     "start": 39.881,
+     "end": 40.496
+    },
+    {
+     "w": "e",
+     "start": 40.67,
+     "end": 40.775
+    },
+    {
+     "w": "a",
+     "start": 40.809,
+     "end": 40.833
+    },
+    {
+     "w": "inclinação.",
+     "start": 40.867,
+     "end": 41.645
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "text": "Trinca, raiz, gordura, cano deslocado: cada defeito fica registrado no lugar exato, direto no tablet da equipe.",
+   "start": 42.017,
+   "end": 49.447,
+   "words": [
+    {
+     "w": "Trinca,",
+     "start": 42.017,
+     "end": 42.644
+    },
+    {
+     "w": "raiz,",
+     "start": 42.679,
+     "end": 43.131
+    },
+    {
+     "w": "gordura,",
+     "start": 43.166,
+     "end": 43.816
+    },
+    {
+     "w": "cano",
+     "start": 43.99,
+     "end": 44.223
+    },
+    {
+     "w": "deslocado:",
+     "start": 44.258,
+     "end": 45.024
+    },
+    {
+     "w": "cada",
+     "start": 45.268,
+     "end": 45.546
+    },
+    {
+     "w": "defeito",
+     "start": 45.593,
+     "end": 46.045
+    },
+    {
+     "w": "fica",
+     "start": 46.104,
+     "end": 46.301
+    },
+    {
+     "w": "registrado",
+     "start": 46.336,
+     "end": 46.893
+    },
+    {
+     "w": "no",
+     "start": 46.928,
+     "end": 46.974
+    },
+    {
+     "w": "lugar",
+     "start": 47.009,
+     "end": 47.253
+    },
+    {
+     "w": "exato,",
+     "start": 47.299,
+     "end": 47.764
+    },
+    {
+     "w": "direto",
+     "start": 47.891,
+     "end": 48.321
+    },
+    {
+     "w": "no",
+     "start": 48.356,
+     "end": 48.426
+    },
+    {
+     "w": "tablet",
+     "start": 48.472,
+     "end": 48.739
+    },
+    {
+     "w": "da",
+     "start": 48.843,
+     "end": 48.913
+    },
+    {
+     "w": "equipe.",
+     "start": 48.948,
+     "end": 49.447
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "text": "E se o cano estiver danificado? Em vez de abrir uma vala na rua inteira, dá pra fazer um cano novo por dentro do velho.",
+   "start": 49.726,
+   "end": 55.925,
+   "words": [
+    {
+     "w": "E",
+     "start": 49.726,
+     "end": 49.795
+    },
+    {
+     "w": "se",
+     "start": 49.9,
+     "end": 49.958
+    },
+    {
+     "w": "o",
+     "start": 49.993,
+     "end": 50.016
+    },
+    {
+     "w": "cano",
+     "start": 50.063,
+     "end": 50.237
+    },
+    {
+     "w": "estiver",
+     "start": 50.26,
+     "end": 50.573
+    },
+    {
+     "w": "danificado?",
+     "start": 50.62,
+     "end": 51.34
+    },
+    {
+     "w": "Em",
+     "start": 51.711,
+     "end": 51.85
+    },
+    {
+     "w": "vez",
+     "start": 51.908,
+     "end": 52.059
+    },
+    {
+     "w": "de",
+     "start": 52.094,
+     "end": 52.141
+    },
+    {
+     "w": "abrir",
+     "start": 52.176,
+     "end": 52.373
+    },
+    {
+     "w": "uma",
+     "start": 52.408,
+     "end": 52.524
+    },
+    {
+     "w": "vala",
+     "start": 52.57,
+     "end": 52.837
+    },
+    {
+     "w": "na",
+     "start": 52.884,
+     "end": 52.965
+    },
+    {
+     "w": "rua",
+     "start": 53.011,
+     "end": 53.162
+    },
+    {
+     "w": "inteira,",
+     "start": 53.197,
+     "end": 53.766
+    },
+    {
+     "w": "dá",
+     "start": 53.917,
+     "end": 53.987
+    },
+    {
+     "w": "pra",
+     "start": 54.021,
+     "end": 54.103
+    },
+    {
+     "w": "fazer",
+     "start": 54.137,
+     "end": 54.346
+    },
+    {
+     "w": "um",
+     "start": 54.381,
+     "end": 54.428
+    },
+    {
+     "w": "cano",
+     "start": 54.474,
+     "end": 54.637
+    },
+    {
+     "w": "novo",
+     "start": 54.683,
+     "end": 54.915
+    },
+    {
+     "w": "por",
+     "start": 54.95,
+     "end": 55.078
+    },
+    {
+     "w": "dentro",
+     "start": 55.148,
+     "end": 55.415
+    },
+    {
+     "w": "do",
+     "start": 55.449,
+     "end": 55.507
+    },
+    {
+     "w": "velho.",
+     "start": 55.554,
+     "end": 55.925
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "text": "Uma manga flexível com resina é inflada com ar dentro da tubulação, cola na parede e endurece. Pronto: cano novo, sem quebrar o asfalto.",
+   "start": 56.169,
+   "end": 65.12,
+   "words": [
+    {
+     "w": "Uma",
+     "start": 56.169,
+     "end": 56.297
+    },
+    {
+     "w": "manga",
+     "start": 56.343,
+     "end": 56.552
+    },
+    {
+     "w": "flexível",
+     "start": 56.599,
+     "end": 57.052
+    },
+    {
+     "w": "com",
+     "start": 57.086,
+     "end": 57.191
+    },
+    {
+     "w": "resina",
+     "start": 57.237,
+     "end": 57.678
+    },
+    {
+     "w": "é",
+     "start": 57.922,
+     "end": 58.027
+    },
+    {
+     "w": "inflada",
+     "start": 58.085,
+     "end": 58.631
+    },
+    {
+     "w": "com",
+     "start": 58.689,
+     "end": 58.851
+    },
+    {
+     "w": "ar",
+     "start": 58.979,
+     "end": 59.048
+    },
+    {
+     "w": "dentro",
+     "start": 59.153,
+     "end": 59.455
+    },
+    {
+     "w": "da",
+     "start": 59.49,
+     "end": 59.559
+    },
+    {
+     "w": "tubulação,",
+     "start": 59.594,
+     "end": 60.279
+    },
+    {
+     "w": "cola",
+     "start": 60.407,
+     "end": 60.639
+    },
+    {
+     "w": "na",
+     "start": 60.674,
+     "end": 60.744
+    },
+    {
+     "w": "parede",
+     "start": 60.778,
+     "end": 61.243
+    },
+    {
+     "w": "e",
+     "start": 61.347,
+     "end": 61.498
+    },
+    {
+     "w": "endurece.",
+     "start": 61.533,
+     "end": 62.206
+    },
+    {
+     "w": "Pronto:",
+     "start": 62.334,
+     "end": 62.845
+    },
+    {
+     "w": "cano",
+     "start": 62.926,
+     "end": 63.17
+    },
+    {
+     "w": "novo,",
+     "start": 63.228,
+     "end": 63.634
+    },
+    {
+     "w": "sem",
+     "start": 63.785,
+     "end": 64.052
+    },
+    {
+     "w": "quebrar",
+     "start": 64.11,
+     "end": 64.424
+    },
+    {
+     "w": "o",
+     "start": 64.447,
+     "end": 64.482
+    },
+    {
+     "w": "asfalto.",
+     "start": 64.517,
+     "end": 65.12
+    }
+   ]
+  },
+  {
+   "id": "L9",
+   "text": "Pra entupimento, entra o caminhão combinado de desobstrução. Ele carrega seis metros cúbicos, divididos entre água limpa e resíduo.",
+   "start": 65.271,
+   "end": 72.945,
+   "words": [
+    {
+     "w": "Pra",
+     "start": 65.271,
+     "end": 65.399
+    },
+    {
+     "w": "entupimento,",
+     "start": 65.434,
+     "end": 66.131
+    },
+    {
+     "w": "entra",
+     "start": 66.235,
+     "end": 66.525
+    },
+    {
+     "w": "o",
+     "start": 66.549,
+     "end": 66.572
+    },
+    {
+     "w": "caminhão",
+     "start": 66.607,
+     "end": 66.978
+    },
+    {
+     "w": "combinado",
+     "start": 67.025,
+     "end": 67.512
+    },
+    {
+     "w": "de",
+     "start": 67.558,
+     "end": 67.628
+    },
+    {
+     "w": "desobstrução.",
+     "start": 67.674,
+     "end": 68.522
+    },
+    {
+     "w": "Ele",
+     "start": 68.801,
+     "end": 68.963
+    },
+    {
+     "w": "carrega",
+     "start": 68.998,
+     "end": 69.3
+    },
+    {
+     "w": "seis",
+     "start": 69.369,
+     "end": 69.625
+    },
+    {
+     "w": "metros",
+     "start": 69.695,
+     "end": 69.95
+    },
+    {
+     "w": "cúbicos,",
+     "start": 70.008,
+     "end": 70.623
+    },
+    {
+     "w": "divididos",
+     "start": 70.751,
+     "end": 71.181
+    },
+    {
+     "w": "entre",
+     "start": 71.239,
+     "end": 71.424
+    },
+    {
+     "w": "água",
+     "start": 71.459,
+     "end": 71.645
+    },
+    {
+     "w": "limpa",
+     "start": 71.691,
+     "end": 72.005
+    },
+    {
+     "w": "e",
+     "start": 72.179,
+     "end": 72.33
+    },
+    {
+     "w": "resíduo.",
+     "start": 72.365,
+     "end": 72.945
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "text": "O jato de alta pressão desmancha o entupimento por dentro do cano, e ao mesmo tempo o vácuo suga tudo pro tanque. Sem pá, sem enxada, e sem ninguém dentro do poço.",
+   "start": 73.27,
+   "end": 83.081,
+   "words": [
+    {
+     "w": "O",
+     "start": 73.27,
+     "end": 73.34
+    },
+    {
+     "w": "jato",
+     "start": 73.398,
+     "end": 73.619
+    },
+    {
+     "w": "de",
+     "start": 73.654,
+     "end": 73.712
+    },
+    {
+     "w": "alta",
+     "start": 73.746,
+     "end": 73.886
+    },
+    {
+     "w": "pressão",
+     "start": 73.921,
+     "end": 74.327
+    },
+    {
+     "w": "desmancha",
+     "start": 74.536,
+     "end": 75.058
+    },
+    {
+     "w": "o",
+     "start": 75.093,
+     "end": 75.128
+    },
+    {
+     "w": "entupimento",
+     "start": 75.163,
+     "end": 75.65
+    },
+    {
+     "w": "por",
+     "start": 75.685,
+     "end": 75.801
+    },
+    {
+     "w": "dentro",
+     "start": 75.848,
+     "end": 76.126
+    },
+    {
+     "w": "do",
+     "start": 76.161,
+     "end": 76.231
+    },
+    {
+     "w": "cano,",
+     "start": 76.266,
+     "end": 76.649
+    },
+    {
+     "w": "e",
+     "start": 76.73,
+     "end": 76.811
+    },
+    {
+     "w": "ao",
+     "start": 76.846,
+     "end": 76.916
+    },
+    {
+     "w": "mesmo",
+     "start": 76.951,
+     "end": 77.183
+    },
+    {
+     "w": "tempo",
+     "start": 77.229,
+     "end": 77.601
+    },
+    {
+     "w": "o",
+     "start": 77.752,
+     "end": 77.856
+    },
+    {
+     "w": "vácuo",
+     "start": 77.961,
+     "end": 78.309
+    },
+    {
+     "w": "suga",
+     "start": 78.367,
+     "end": 78.623
+    },
+    {
+     "w": "tudo",
+     "start": 78.75,
+     "end": 79.099
+    },
+    {
+     "w": "pro",
+     "start": 79.133,
+     "end": 79.238
+    },
+    {
+     "w": "tanque.",
+     "start": 79.273,
+     "end": 79.737
+    },
+    {
+     "w": "Sem",
+     "start": 80.062,
+     "end": 80.26
+    },
+    {
+     "w": "pá,",
+     "start": 80.341,
+     "end": 80.631
+    },
+    {
+     "w": "sem",
+     "start": 80.666,
+     "end": 80.828
+    },
+    {
+     "w": "enxada,",
+     "start": 80.863,
+     "end": 81.397
+    },
+    {
+     "w": "e",
+     "start": 81.479,
+     "end": 81.583
+    },
+    {
+     "w": "sem",
+     "start": 81.653,
+     "end": 81.816
+    },
+    {
+     "w": "ninguém",
+     "start": 81.839,
+     "end": 82.199
+    },
+    {
+     "w": "dentro",
+     "start": 82.257,
+     "end": 82.489
+    },
+    {
+     "w": "do",
+     "start": 82.524,
+     "end": 82.594
+    },
+    {
+     "w": "poço.",
+     "start": 82.64,
+     "end": 83.081
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "text": "Menos obra é menos entulho, menos caminhão rodando, menos trânsito parado, e menos esgoto vazando pro meio ambiente.",
+   "start": 83.325,
+   "end": 89.803,
+   "words": [
+    {
+     "w": "Menos",
+     "start": 83.325,
+     "end": 83.615
+    },
+    {
+     "w": "obra",
+     "start": 83.72,
+     "end": 83.964
+    },
+    {
+     "w": "é",
+     "start": 83.987,
+     "end": 84.01
+    },
+    {
+     "w": "menos",
+     "start": 84.068,
+     "end": 84.289
+    },
+    {
+     "w": "entulho,",
+     "start": 84.347,
+     "end": 84.892
+    },
+    {
+     "w": "menos",
+     "start": 84.974,
+     "end": 85.241
+    },
+    {
+     "w": "caminhão",
+     "start": 85.275,
+     "end": 85.577
+    },
+    {
+     "w": "rodando,",
+     "start": 85.612,
+     "end": 86.088
+    },
+    {
+     "w": "menos",
+     "start": 86.123,
+     "end": 86.39
+    },
+    {
+     "w": "trânsito",
+     "start": 86.46,
+     "end": 86.808
+    },
+    {
+     "w": "parado,",
+     "start": 86.843,
+     "end": 87.365
+    },
+    {
+     "w": "e",
+     "start": 87.516,
+     "end": 87.621
+    },
+    {
+     "w": "menos",
+     "start": 87.725,
+     "end": 88.027
+    },
+    {
+     "w": "esgoto",
+     "start": 88.085,
+     "end": 88.433
+    },
+    {
+     "w": "vazando",
+     "start": 88.468,
+     "end": 88.828
+    },
+    {
+     "w": "pro",
+     "start": 88.863,
+     "end": 88.967
+    },
+    {
+     "w": "meio",
+     "start": 89.014,
+     "end": 89.188
+    },
+    {
+     "w": "ambiente.",
+     "start": 89.211,
+     "end": 89.803
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "text": "Tudo com área isolada, equipe com equipamento de proteção completo, e técnico acompanhando em tempo real.",
+   "start": 90.082,
+   "end": 95.864,
+   "words": [
+    {
+     "w": "Tudo",
+     "start": 90.082,
+     "end": 90.326
+    },
+    {
+     "w": "com",
+     "start": 90.361,
+     "end": 90.454
+    },
+    {
+     "w": "área",
+     "start": 90.512,
+     "end": 90.651
+    },
+    {
+     "w": "isolada,",
+     "start": 90.686,
+     "end": 91.289
+    },
+    {
+     "w": "equipe",
+     "start": 91.44,
+     "end": 91.812
+    },
+    {
+     "w": "com",
+     "start": 91.847,
+     "end": 91.94
+    },
+    {
+     "w": "equipamento",
+     "start": 91.963,
+     "end": 92.416
+    },
+    {
+     "w": "de",
+     "start": 92.45,
+     "end": 92.508
+    },
+    {
+     "w": "proteção",
+     "start": 92.543,
+     "end": 92.892
+    },
+    {
+     "w": "completo,",
+     "start": 92.926,
+     "end": 93.507
+    },
+    {
+     "w": "e",
+     "start": 93.681,
+     "end": 93.786
+    },
+    {
+     "w": "técnico",
+     "start": 93.89,
+     "end": 94.378
+    },
+    {
+     "w": "acompanhando",
+     "start": 94.413,
+     "end": 94.958
+    },
+    {
+     "w": "em",
+     "start": 94.982,
+     "end": 95.04
+    },
+    {
+     "w": "tempo",
+     "start": 95.086,
+     "end": 95.353
+    },
+    {
+     "w": "real.",
+     "start": 95.4,
+     "end": 95.864
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "text": "Tecnologia no lugar do esforço braçal. Precisão no lugar do achismo. Isso é Nortesul Hidrotecnologia.",
+   "start": 96.305,
+   "end": 102.9,
+   "words": [
+    {
+     "w": "Tecnologia",
+     "start": 96.305,
+     "end": 96.978
+    },
+    {
+     "w": "no",
+     "start": 97.013,
+     "end": 97.083
+    },
+    {
+     "w": "lugar",
+     "start": 97.118,
+     "end": 97.338
+    },
+    {
+     "w": "do",
+     "start": 97.385,
+     "end": 97.431
+    },
+    {
+     "w": "esforço",
+     "start": 97.466,
+     "end": 97.803
+    },
+    {
+     "w": "braçal.",
+     "start": 97.838,
+     "end": 98.418
+    },
+    {
+     "w": "Precisão",
+     "start": 98.79,
+     "end": 99.359
+    },
+    {
+     "w": "no",
+     "start": 99.405,
+     "end": 99.475
+    },
+    {
+     "w": "lugar",
+     "start": 99.509,
+     "end": 99.73
+    },
+    {
+     "w": "do",
+     "start": 99.776,
+     "end": 99.823
+    },
+    {
+     "w": "achismo.",
+     "start": 99.858,
+     "end": 100.403
+    },
+    {
+     "w": "Isso",
+     "start": 100.612,
+     "end": 100.821
+    },
+    {
+     "w": "é",
+     "start": 100.856,
+     "end": 100.891
+    },
+    {
+     "w": "Nortesul",
+     "start": 100.949,
+     "end": 101.541
+    },
+    {
+     "w": "Hidrotecnologia.",
+     "start": 101.669,
+     "end": 102.9
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "text": "Segue a Nortesul pra ver o trabalho que acontece debaixo dos seus pés.",
+   "start": 103.225,
+   "end": 106.998,
+   "words": [
+    {
+     "w": "Segue",
+     "start": 103.225,
+     "end": 103.538
+    },
+    {
+     "w": "a",
+     "start": 103.573,
+     "end": 103.596
+    },
+    {
+     "w": "Nortesul",
+     "start": 103.643,
+     "end": 104.107
+    },
+    {
+     "w": "pra",
+     "start": 104.142,
+     "end": 104.281
+    },
+    {
+     "w": "ver",
+     "start": 104.328,
+     "end": 104.467
+    },
+    {
+     "w": "o",
+     "start": 104.502,
+     "end": 104.525
+    },
+    {
+     "w": "trabalho",
+     "start": 104.56,
+     "end": 104.885
+    },
+    {
+     "w": "que",
+     "start": 104.908,
+     "end": 104.978
+    },
+    {
+     "w": "acontece",
+     "start": 105.001,
+     "end": 105.5
+    },
+    {
+     "w": "debaixo",
+     "start": 105.558,
+     "end": 106.057
+    },
+    {
+     "w": "dos",
+     "start": 106.092,
+     "end": 106.197
+    },
+    {
+     "w": "seus",
+     "start": 106.22,
+     "end": 106.371
+    },
+    {
+     "w": "pés.",
+     "start": 106.429,
+     "end": 106.998
+    }
+   ]
+  }
+ ]
+}

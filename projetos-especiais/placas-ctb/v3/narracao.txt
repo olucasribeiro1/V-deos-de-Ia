@@ -1,0 +1,40 @@
+b0a|Esse é o Davi. Ele decidiu tirar a carteira de carro e de moto, e acha que vai ser moleza, porque já zerou todo jogo de corrida que existe.
+b0b|Esse é o Seu Juca, instrutor há trinta anos, que já viu de tudo.
+b0c|Hoje, os dois vão te levar por tudo que cai na primeira habilitação A e B: o que a lei exige, a permissão pra dirigir, os pontos, as placas, as preferências, as infrações que mais pegam iniciante, direção defensiva, primeiros socorros e, no final, um simulado.
+b1a|Primeiro, o básico da lei. Pra tirar a habilitação, você precisa ser penalmente imputável, ou seja, ter dezoito anos, saber ler e escrever e ter documento de identidade.
+b1b|Aí vêm os exames: aptidão física e mental, avaliação psicológica, a prova de legislação e a prova prática de direção. As etapas e as aulas foram atualizadas recentemente, então confira a regra atual no DETRAN do seu estado.
+b1c|Agora, as categorias. A é pra veículo motorizado de duas ou três rodas: moto, motoneta, triciclo. B é pra carro: até três mil e quinhentos quilos de peso bruto total e até oito lugares, além do motorista.
+b1d|Quem tira as duas fica com A B. É o caso do Davi: moto pro dia a dia, carro pro fim de semana.
+b2a|Passou em tudo? Você ainda não recebe a carteira definitiva. Recebe a Permissão para Dirigir, que vale por um ano. É tipo período de experiência no emprego.
+b2b|Pra ganhar a definitiva, nesse ano você não pode cometer nenhuma infração grave, nenhuma gravíssima, e não pode ser reincidente em infração média.
+b2c|Olha o Lucas: infração média em março, outra média em outubro. Reincidente. Não recebe a definitiva e reinicia o processo de habilitação.
+b3a|Cada infração tem uma natureza e uma pontuação: leve vale três pontos, média vale quatro, grave vale cinco e gravíssima vale sete.
+b3b|O limite pra suspender o direito de dirigir depende das gravíssimas em doze meses: com duas ou mais, vinte pontos. Com uma, trinta. Sem nenhuma, quarenta.
+b3c|O Davi acha que é placar de videogame e quer bater recorde. Não é, Davi.
+b4a|Pegadinha clássica: semáforo verde, mas o agente de trânsito manda parar. Vale o agente.
+b4b|A ordem é: primeiro as ordens do agente, depois o semáforo, e por último os demais sinais, como placas e marcas no chão.
+b5a|Agora, as placas. Regulamentação tem borda vermelha: é ordem ou proibição, e desrespeitar é infração.
+b5b|A R um, octogonal, manda parar totalmente, mesmo às três da manhã com a rua vazia. A R dois, o triângulo de ponta pra baixo, manda dar a preferência: reduz, olha, e só para se vier alguém.
+b5c|R seis A é proibido estacionar, mas pode parar pra embarque e desembarque. R seis C é proibido parar e estacionar: nem pra deixar alguém descer.
+b5d|R dezenove é a velocidade máxima permitida. R sete proíbe ultrapassar. R vinte e oito avisa duplo sentido de circulação. E a R trinta e sete proíbe o trânsito de motocicletas, motonetas e ciclomotores: de moto, nem entra.
+b6a|Advertência é a placa amarela em losango. Ela não dá ordem: avisa perigo ou mudança à frente. A resposta é sempre reduzir e redobrar a atenção.
+b6b|A dezoito é saliência ou lombada. A dezenove é depressão. Freie antes, não em cima. De moto, passe com a moto reta.
+b6c|A vinte e oito é pista escorregadia. A vinte e nove é projeção de cascalho. Na primeira chuva depois de dias secos, o asfalto fica ensaboado de óleo: freie com suavidade, não freie inclinado na curva, e aumente a distância do veículo da frente.
+b6d|A um A avisa curva acentuada à esquerda. A vinte e um A, estreitamento de pista ao centro. E a A doze, interseção em círculo: a famosa rotatória.
+b7a|Cruzamento sem placa e sem semáforo? A preferência é de quem vem pela direita. Na rotatória, de quem já está circulando nela.
+b7b|E o pedestre: na faixa sem semáforo, ele tem prioridade. Deixar de dar preferência a pedestre na faixa é infração gravíssima.
+b8a|Rua sem placa de velocidade? A lei define. Na cidade: oitenta na via de trânsito rápido, sessenta na arterial, quarenta na coletora e trinta na via local. Na rodovia de pista dupla, carro e moto vão até cento e dez. Na pista simples, até cem.
+b8b|Celular: usar o telefone dirigindo é infração média. Segurando ou mexendo no aparelho, vira gravíssima.
+b8c|Álcool: dirigir sob influência de álcool é gravíssima, com suspensão do direito de dirigir por doze meses. Dependendo da concentração, é crime. Bebeu? Não dirige.
+b8d|Cinto é obrigatório pra todo mundo no carro. Criança menor de dez anos, que ainda não tem um metro e quarenta e cinco, vai no banco de trás, no dispositivo adequado.
+b8e|Na moto: capacete com viseira ou óculos de proteção, pro piloto e pro garupa. E farol aceso, de dia e de noite.
+b9a|Direção defensiva é dirigir pra evitar acidente mesmo quando o outro erra. A base: conhecimento, atenção, previsão, decisão e habilidade.
+b9b|Dica de ouro: mantenha pelo menos dois segundos de distância do veículo da frente. Com chuva, aumente.
+b9c|Presenciou um acidente? Primeiro, sinalize o local. Depois, ligue cento e noventa e dois, o SAMU, ou cento e noventa e três, os Bombeiros. Não mova a vítima sem necessidade, e nunca tire o capacete de um motociclista ferido.
+q0|Simulado! Cinco perguntas, responde rápido.
+q1|Um: semáforo verde e agente mandando parar. Quem você obedece? O agente.
+q2|Dois: na permissão, duas infrações médias no ano. Ganha a definitiva? Não. É reincidente.
+q3|Três: rua sem placa, via local. Qual o limite? Trinta quilômetros por hora.
+q4|Quatro: a erre seis A deixa parar pra desembarque? Deixa. Só não pode estacionar.
+q5|Cinco: cruzamento sem sinalização. A preferência é de quem? De quem vem pela direita.
+b11|Resumo: vermelho é ordem, amarelo é alerta, agente manda mais que semáforo, e um ano de permissão sem grave, sem gravíssima e sem repetir média. Salva esse vídeo pra revisar antes da prova, comenta qual parte mais te confundia, e segue pra mais aulas assim.

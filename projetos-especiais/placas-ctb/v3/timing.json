@@ -1,0 +1,5311 @@
+{
+ "fps": 30,
+ "duration": 310.335,
+ "lines": [
+  {
+   "id": "b0a",
+   "text": "Esse é o Davi. Ele decidiu tirar a carteira de carro e de moto, e acha que vai ser moleza, porque já zerou todo jogo de corrida que existe.",
+   "words": [
+    {
+     "w": "Esse",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "w": "é",
+     "start": 0.43,
+     "end": 0.453
+    },
+    {
+     "w": "o",
+     "start": 0.488,
+     "end": 0.511
+    },
+    {
+     "w": "Davi.",
+     "start": 0.546,
+     "end": 0.95
+    },
+    {
+     "w": "Ele",
+     "start": 0.993,
+     "end": 1.19
+    },
+    {
+     "w": "decidiu",
+     "start": 1.225,
+     "end": 1.527
+    },
+    {
+     "w": "tirar",
+     "start": 1.561,
+     "end": 1.805
+    },
+    {
+     "w": "a",
+     "start": 1.84,
+     "end": 1.863
+    },
+    {
+     "w": "carteira",
+     "start": 1.898,
+     "end": 2.212
+    },
+    {
+     "w": "de",
+     "start": 2.246,
+     "end": 2.305
+    },
+    {
+     "w": "carro",
+     "start": 2.351,
+     "end": 2.618
+    },
+    {
+     "w": "e",
+     "start": 2.653,
+     "end": 2.676
+    },
+    {
+     "w": "de",
+     "start": 2.711,
+     "end": 2.781
+    },
+    {
+     "w": "moto,",
+     "start": 2.839,
+     "end": 3.2
+    },
+    {
+     "w": "e",
+     "start": 3.2,
+     "end": 3.324
+    },
+    {
+     "w": "acha",
+     "start": 3.394,
+     "end": 3.579
+    },
+    {
+     "w": "que",
+     "start": 3.614,
+     "end": 3.684
+    },
+    {
+     "w": "vai",
+     "start": 3.73,
+     "end": 3.846
+    },
+    {
+     "w": "ser",
+     "start": 3.881,
+     "end": 4.021
+    },
+    {
+     "w": "moleza,",
+     "start": 4.067,
+     "end": 4.6
+    },
+    {
+     "w": "porque",
+     "start": 4.62,
+     "end": 4.841
+    },
+    {
+     "w": "já",
+     "start": 4.887,
+     "end": 4.98
+    },
+    {
+     "w": "zerou",
+     "start": 5.027,
+     "end": 5.27
+    },
+    {
+     "w": "todo",
+     "start": 5.375,
+     "end": 5.677
+    },
+    {
+     "w": "jogo",
+     "start": 5.747,
+     "end": 5.979
+    },
+    {
+     "w": "de",
+     "start": 6.014,
+     "end": 6.083
+    },
+    {
+     "w": "corrida",
+     "start": 6.118,
+     "end": 6.42
+    },
+    {
+     "w": "que",
+     "start": 6.455,
+     "end": 6.536
+    },
+    {
+     "w": "existe.",
+     "start": 6.559,
+     "end": 7.03
+    }
+   ],
+   "start": 0.0,
+   "end": 7.03
+  },
+  {
+   "id": "b0b",
+   "text": "Esse é o Seu Juca, instrutor há trinta anos, que já viu de tudo.",
+   "words": [
+    {
+     "w": "Esse",
+     "start": 7.111,
+     "end": 7.378
+    },
+    {
+     "w": "é",
+     "start": 7.401,
+     "end": 7.436
+    },
+    {
+     "w": "o",
+     "start": 7.471,
+     "end": 7.494
+    },
+    {
+     "w": "Seu",
+     "start": 7.54,
+     "end": 7.668
+    },
+    {
+     "w": "Juca,",
+     "start": 7.726,
+     "end": 8.08
+    },
+    {
+     "w": "instrutor",
+     "start": 8.118,
+     "end": 8.548
+    },
+    {
+     "w": "há",
+     "start": 8.594,
+     "end": 8.652
+    },
+    {
+     "w": "trinta",
+     "start": 8.757,
+     "end": 9.082
+    },
+    {
+     "w": "anos,",
+     "start": 9.105,
+     "end": 9.58
+    },
+    {
+     "w": "que",
+     "start": 9.608,
+     "end": 9.713
+    },
+    {
+     "w": "já",
+     "start": 9.748,
+     "end": 9.852
+    },
+    {
+     "w": "viu",
+     "start": 9.899,
+     "end": 10.038
+    },
+    {
+     "w": "de",
+     "start": 10.084,
+     "end": 10.154
+    },
+    {
+     "w": "tudo.",
+     "start": 10.212,
+     "end": 10.55
+    }
+   ],
+   "start": 7.111,
+   "end": 10.55
+  },
+  {
+   "id": "b0c",
+   "text": "Hoje, os dois vão te levar por tudo que cai na primeira habilitação A e B: o que a lei exige, a permissão pra dirigir, os pontos, as placas, as preferências, as infrações que mais pegam iniciante, direção defensiva, primeiros socorros e, no final, um simulado.",
+   "words": [
+    {
+     "w": "Hoje,",
+     "start": 10.611,
+     "end": 10.97
+    },
+    {
+     "w": "os",
+     "start": 11.013,
+     "end": 11.152
+    },
+    {
+     "w": "dois",
+     "start": 11.222,
+     "end": 11.431
+    },
+    {
+     "w": "vão",
+     "start": 11.466,
+     "end": 11.559
+    },
+    {
+     "w": "te",
+     "start": 11.594,
+     "end": 11.652
+    },
+    {
+     "w": "levar",
+     "start": 11.687,
+     "end": 11.942
+    },
+    {
+     "w": "por",
+     "start": 12.0,
+     "end": 12.139
+    },
+    {
+     "w": "tudo",
+     "start": 12.21,
+     "end": 12.532
+    },
+    {
+     "w": "que",
+     "start": 12.579,
+     "end": 12.683
+    },
+    {
+     "w": "cai",
+     "start": 12.73,
+     "end": 12.904
+    },
+    {
+     "w": "na",
+     "start": 12.939,
+     "end": 12.997
+    },
+    {
+     "w": "primeira",
+     "start": 13.031,
+     "end": 13.484
+    },
+    {
+     "w": "habilitação",
+     "start": 13.507,
+     "end": 14.21
+    },
+    {
+     "w": "A",
+     "start": 14.219,
+     "end": 14.37
+    },
+    {
+     "w": "e",
+     "start": 14.451,
+     "end": 14.486
+    },
+    {
+     "w": "B:",
+     "start": 14.521,
+     "end": 14.78
+    },
+    {
+     "w": "o",
+     "start": 14.83,
+     "end": 14.876
+    },
+    {
+     "w": "que",
+     "start": 14.922,
+     "end": 15.004
+    },
+    {
+     "w": "a",
+     "start": 15.039,
+     "end": 15.062
+    },
+    {
+     "w": "lei",
+     "start": 15.097,
+     "end": 15.236
+    },
+    {
+     "w": "exige,",
+     "start": 15.282,
+     "end": 15.74
+    },
+    {
+     "w": "a",
+     "start": 15.791,
+     "end": 15.825
+    },
+    {
+     "w": "permissão",
+     "start": 15.883,
+     "end": 16.255
+    },
+    {
+     "w": "pra",
+     "start": 16.278,
+     "end": 16.383
+    },
+    {
+     "w": "dirigir,",
+     "start": 16.429,
+     "end": 16.88
+    },
+    {
+     "w": "os",
+     "start": 16.904,
+     "end": 17.043
+    },
+    {
+     "w": "pontos,",
+     "start": 17.124,
+     "end": 17.542
+    },
+    {
+     "w": "as",
+     "start": 17.577,
+     "end": 17.67
+    },
+    {
+     "w": "placas,",
+     "start": 17.74,
+     "end": 18.192
+    },
+    {
+     "w": "as",
+     "start": 18.216,
+     "end": 18.285
+    },
+    {
+     "w": "preferências,",
+     "start": 18.332,
+     "end": 19.03
+    },
+    {
+     "w": "as",
+     "start": 19.069,
+     "end": 19.197
+    },
+    {
+     "w": "infrações",
+     "start": 19.255,
+     "end": 19.742
+    },
+    {
+     "w": "que",
+     "start": 19.777,
+     "end": 19.847
+    },
+    {
+     "w": "mais",
+     "start": 19.893,
+     "end": 20.044
+    },
+    {
+     "w": "pegam",
+     "start": 20.125,
+     "end": 20.381
+    },
+    {
+     "w": "iniciante,",
+     "start": 20.427,
+     "end": 21.0
+    },
+    {
+     "w": "direção",
+     "start": 21.047,
+     "end": 21.384
+    },
+    {
+     "w": "defensiva,",
+     "start": 21.418,
+     "end": 22.04
+    },
+    {
+     "w": "primeiros",
+     "start": 22.071,
+     "end": 22.408
+    },
+    {
+     "w": "socorros",
+     "start": 22.431,
+     "end": 23.035
+    },
+    {
+     "w": "e,",
+     "start": 23.104,
+     "end": 23.151
+    },
+    {
+     "w": "no",
+     "start": 23.174,
+     "end": 23.244
+    },
+    {
+     "w": "final,",
+     "start": 23.278,
+     "end": 23.64
+    },
+    {
+     "w": "um",
+     "start": 23.726,
+     "end": 23.807
+    },
+    {
+     "w": "simulado.",
+     "start": 23.866,
+     "end": 24.53
+    }
+   ],
+   "start": 10.611,
+   "end": 24.53
+  },
+  {
+   "id": "b1a",
+   "text": "Primeiro, o básico da lei. Pra tirar a habilitação, você precisa ser penalmente imputável, ou seja, ter dezoito anos, saber ler e escrever e ter documento de identidade.",
+   "words": [
+    {
+     "w": "Primeiro,",
+     "start": 24.587,
+     "end": 25.109
+    },
+    {
+     "w": "o",
+     "start": 25.144,
+     "end": 25.202
+    },
+    {
+     "w": "básico",
+     "start": 25.283,
+     "end": 25.725
+    },
+    {
+     "w": "da",
+     "start": 25.759,
+     "end": 25.829
+    },
+    {
+     "w": "lei.",
+     "start": 25.876,
+     "end": 26.12
+    },
+    {
+     "w": "Pra",
+     "start": 26.166,
+     "end": 26.306
+    },
+    {
+     "w": "tirar",
+     "start": 26.341,
+     "end": 26.7
+    },
+    {
+     "w": "a",
+     "start": 26.747,
+     "end": 26.77
+    },
+    {
+     "w": "habilitação,",
+     "start": 26.817,
+     "end": 27.52
+    },
+    {
+     "w": "você",
+     "start": 27.542,
+     "end": 27.693
+    },
+    {
+     "w": "precisa",
+     "start": 27.74,
+     "end": 28.03
+    },
+    {
+     "w": "ser",
+     "start": 28.076,
+     "end": 28.25
+    },
+    {
+     "w": "penalmente",
+     "start": 28.32,
+     "end": 28.784
+    },
+    {
+     "w": "imputável,",
+     "start": 28.819,
+     "end": 29.42
+    },
+    {
+     "w": "ou",
+     "start": 29.475,
+     "end": 29.58
+    },
+    {
+     "w": "seja,",
+     "start": 29.638,
+     "end": 29.97
+    },
+    {
+     "w": "ter",
+     "start": 29.978,
+     "end": 30.14
+    },
+    {
+     "w": "dezoito",
+     "start": 30.21,
+     "end": 30.593
+    },
+    {
+     "w": "anos,",
+     "start": 30.651,
+     "end": 30.95
+    },
+    {
+     "w": "saber",
+     "start": 31.003,
+     "end": 31.387
+    },
+    {
+     "w": "ler",
+     "start": 31.456,
+     "end": 31.642
+    },
+    {
+     "w": "e",
+     "start": 31.7,
+     "end": 31.828
+    },
+    {
+     "w": "escrever",
+     "start": 31.863,
+     "end": 32.373
+    },
+    {
+     "w": "e",
+     "start": 32.38,
+     "end": 32.48
+    },
+    {
+     "w": "ter",
+     "start": 32.561,
+     "end": 32.689
+    },
+    {
+     "w": "documento",
+     "start": 32.736,
+     "end": 33.2
+    },
+    {
+     "w": "de",
+     "start": 33.235,
+     "end": 33.293
+    },
+    {
+     "w": "identidade.",
+     "start": 33.316,
+     "end": 33.96
+    }
+   ],
+   "start": 24.587,
+   "end": 33.96
+  },
+  {
+   "id": "b1b",
+   "text": "Aí vêm os exames: aptidão física e mental, avaliação psicológica, a prova de legislação e a prova prática de direção. As etapas e as aulas foram atualizadas recentemente, então confira a regra atual no DETRAN do seu estado.",
+   "words": [
+    {
+     "w": "Aí",
+     "start": 34.031,
+     "end": 34.205
+    },
+    {
+     "w": "vêm",
+     "start": 34.287,
+     "end": 34.449
+    },
+    {
+     "w": "os",
+     "start": 34.507,
+     "end": 34.565
+    },
+    {
+     "w": "exames:",
+     "start": 34.623,
+     "end": 35.09
+    },
+    {
+     "w": "aptidão",
+     "start": 35.123,
+     "end": 35.506
+    },
+    {
+     "w": "física",
+     "start": 35.564,
+     "end": 35.913
+    },
+    {
+     "w": "e",
+     "start": 35.947,
+     "end": 35.971
+    },
+    {
+     "w": "mental,",
+     "start": 36.006,
+     "end": 36.493
+    },
+    {
+     "w": "avaliação",
+     "start": 36.528,
+     "end": 36.969
+    },
+    {
+     "w": "psicológica,",
+     "start": 36.992,
+     "end": 37.77
+    },
+    {
+     "w": "a",
+     "start": 37.811,
+     "end": 37.869
+    },
+    {
+     "w": "prova",
+     "start": 37.938,
+     "end": 38.252
+    },
+    {
+     "w": "de",
+     "start": 38.298,
+     "end": 38.356
+    },
+    {
+     "w": "legislação",
+     "start": 38.391,
+     "end": 39.006
+    },
+    {
+     "w": "e",
+     "start": 39.01,
+     "end": 39.099
+    },
+    {
+     "w": "a",
+     "start": 39.133,
+     "end": 39.157
+    },
+    {
+     "w": "prova",
+     "start": 39.203,
+     "end": 39.447
+    },
+    {
+     "w": "prática",
+     "start": 39.551,
+     "end": 39.876
+    },
+    {
+     "w": "de",
+     "start": 39.911,
+     "end": 39.969
+    },
+    {
+     "w": "direção.",
+     "start": 40.016,
+     "end": 40.55
+    },
+    {
+     "w": "As",
+     "start": 40.591,
+     "end": 40.742
+    },
+    {
+     "w": "etapas",
+     "start": 40.789,
+     "end": 41.172
+    },
+    {
+     "w": "e",
+     "start": 41.207,
+     "end": 41.241
+    },
+    {
+     "w": "as",
+     "start": 41.276,
+     "end": 41.358
+    },
+    {
+     "w": "aulas",
+     "start": 41.439,
+     "end": 41.729
+    },
+    {
+     "w": "foram",
+     "start": 41.765,
+     "end": 42.009
+    },
+    {
+     "w": "atualizadas",
+     "start": 42.055,
+     "end": 42.601
+    },
+    {
+     "w": "recentemente,",
+     "start": 42.636,
+     "end": 43.41
+    },
+    {
+     "w": "então",
+     "start": 43.426,
+     "end": 43.693
+    },
+    {
+     "w": "confira",
+     "start": 43.728,
+     "end": 44.053
+    },
+    {
+     "w": "a",
+     "start": 44.076,
+     "end": 44.111
+    },
+    {
+     "w": "regra",
+     "start": 44.181,
+     "end": 44.424
+    },
+    {
+     "w": "atual",
+     "start": 44.448,
+     "end": 44.866
+    },
+    {
+     "w": "no",
+     "start": 44.924,
+     "end": 45.005
+    },
+    {
+     "w": "DETRAN",
+     "start": 45.051,
+     "end": 45.458
+    },
+    {
+     "w": "do",
+     "start": 45.516,
+     "end": 45.585
+    },
+    {
+     "w": "seu",
+     "start": 45.632,
+     "end": 45.748
+    },
+    {
+     "w": "estado.",
+     "start": 45.783,
+     "end": 46.21
+    }
+   ],
+   "start": 34.031,
+   "end": 46.21
+  },
+  {
+   "id": "b1c",
+   "text": "Agora, as categorias. A é pra veículo motorizado de duas ou três rodas: moto, motoneta, triciclo. B é pra carro: até três mil e quinhentos quilos de peso bruto total e até oito lugares, além do motorista.",
+   "words": [
+    {
+     "w": "Agora,",
+     "start": 46.276,
+     "end": 46.601
+    },
+    {
+     "w": "as",
+     "start": 46.636,
+     "end": 46.775
+    },
+    {
+     "w": "categorias.",
+     "start": 46.821,
+     "end": 47.55
+    },
+    {
+     "w": "A",
+     "start": 47.647,
+     "end": 47.798
+    },
+    {
+     "w": "é",
+     "start": 47.879,
+     "end": 47.914
+    },
+    {
+     "w": "pra",
+     "start": 47.949,
+     "end": 48.041
+    },
+    {
+     "w": "veículo",
+     "start": 48.076,
+     "end": 48.366
+    },
+    {
+     "w": "motorizado",
+     "start": 48.401,
+     "end": 48.958
+    },
+    {
+     "w": "de",
+     "start": 48.993,
+     "end": 49.063
+    },
+    {
+     "w": "duas",
+     "start": 49.121,
+     "end": 49.341
+    },
+    {
+     "w": "ou",
+     "start": 49.399,
+     "end": 49.457
+    },
+    {
+     "w": "três",
+     "start": 49.492,
+     "end": 49.678
+    },
+    {
+     "w": "rodas:",
+     "start": 49.724,
+     "end": 50.12
+    },
+    {
+     "w": "moto,",
+     "start": 50.175,
+     "end": 50.558
+    },
+    {
+     "w": "motoneta,",
+     "start": 50.593,
+     "end": 51.127
+    },
+    {
+     "w": "triciclo.",
+     "start": 51.161,
+     "end": 51.77
+    },
+    {
+     "w": "B",
+     "start": 51.862,
+     "end": 51.967
+    },
+    {
+     "w": "é",
+     "start": 52.176,
+     "end": 52.21
+    },
+    {
+     "w": "pra",
+     "start": 52.245,
+     "end": 52.361
+    },
+    {
+     "w": "carro:",
+     "start": 52.408,
+     "end": 52.72
+    },
+    {
+     "w": "até",
+     "start": 52.755,
+     "end": 52.952
+    },
+    {
+     "w": "três",
+     "start": 53.011,
+     "end": 53.243
+    },
+    {
+     "w": "mil",
+     "start": 53.312,
+     "end": 53.452
+    },
+    {
+     "w": "e",
+     "start": 53.498,
+     "end": 53.521
+    },
+    {
+     "w": "quinhentos",
+     "start": 53.556,
+     "end": 53.997
+    },
+    {
+     "w": "quilos",
+     "start": 54.044,
+     "end": 54.276
+    },
+    {
+     "w": "de",
+     "start": 54.311,
+     "end": 54.369
+    },
+    {
+     "w": "peso",
+     "start": 54.415,
+     "end": 54.648
+    },
+    {
+     "w": "bruto",
+     "start": 54.682,
+     "end": 54.903
+    },
+    {
+     "w": "total",
+     "start": 54.938,
+     "end": 55.274
+    },
+    {
+     "w": "e",
+     "start": 55.31,
+     "end": 55.413
+    },
+    {
+     "w": "até",
+     "start": 55.46,
+     "end": 55.599
+    },
+    {
+     "w": "oito",
+     "start": 55.715,
+     "end": 55.959
+    },
+    {
+     "w": "lugares,",
+     "start": 55.994,
+     "end": 56.446
+    },
+    {
+     "w": "além",
+     "start": 56.47,
+     "end": 56.597
+    },
+    {
+     "w": "do",
+     "start": 56.632,
+     "end": 56.679
+    },
+    {
+     "w": "motorista.",
+     "start": 56.713,
+     "end": 57.27
+    }
+   ],
+   "start": 46.276,
+   "end": 57.27
+  },
+  {
+   "id": "b1d",
+   "text": "Quem tira as duas fica com A B. É o caso do Davi: moto pro dia a dia, carro pro fim de semana.",
+   "words": [
+    {
+     "w": "Quem",
+     "start": 57.325,
+     "end": 57.499
+    },
+    {
+     "w": "tira",
+     "start": 57.534,
+     "end": 57.708
+    },
+    {
+     "w": "as",
+     "start": 57.731,
+     "end": 57.801
+    },
+    {
+     "w": "duas",
+     "start": 57.847,
+     "end": 58.091
+    },
+    {
+     "w": "fica",
+     "start": 58.172,
+     "end": 58.358
+    },
+    {
+     "w": "com",
+     "start": 58.393,
+     "end": 58.509
+    },
+    {
+     "w": "A",
+     "start": 58.567,
+     "end": 58.59
+    },
+    {
+     "w": "B.",
+     "start": 58.636,
+     "end": 58.87
+    },
+    {
+     "w": "É",
+     "start": 58.932,
+     "end": 59.002
+    },
+    {
+     "w": "o",
+     "start": 59.06,
+     "end": 59.095
+    },
+    {
+     "w": "caso",
+     "start": 59.129,
+     "end": 59.35
+    },
+    {
+     "w": "do",
+     "start": 59.385,
+     "end": 59.455
+    },
+    {
+     "w": "Davi:",
+     "start": 59.501,
+     "end": 59.86
+    },
+    {
+     "w": "moto",
+     "start": 59.942,
+     "end": 60.209
+    },
+    {
+     "w": "pro",
+     "start": 60.243,
+     "end": 60.336
+    },
+    {
+     "w": "dia",
+     "start": 60.382,
+     "end": 60.51
+    },
+    {
+     "w": "a",
+     "start": 60.533,
+     "end": 60.556
+    },
+    {
+     "w": "dia,",
+     "start": 60.614,
+     "end": 60.9
+    },
+    {
+     "w": "carro",
+     "start": 60.942,
+     "end": 61.198
+    },
+    {
+     "w": "pro",
+     "start": 61.244,
+     "end": 61.337
+    },
+    {
+     "w": "fim",
+     "start": 61.372,
+     "end": 61.488
+    },
+    {
+     "w": "de",
+     "start": 61.511,
+     "end": 61.569
+    },
+    {
+     "w": "semana.",
+     "start": 61.604,
+     "end": 62.05
+    }
+   ],
+   "start": 57.325,
+   "end": 62.05
+  },
+  {
+   "id": "b2a",
+   "text": "Passou em tudo? Você ainda não recebe a carteira definitiva. Recebe a Permissão para Dirigir, que vale por um ano. É tipo período de experiência no emprego.",
+   "words": [
+    {
+     "w": "Passou",
+     "start": 62.093,
+     "end": 62.349
+    },
+    {
+     "w": "em",
+     "start": 62.384,
+     "end": 62.43
+    },
+    {
+     "w": "tudo?",
+     "start": 62.476,
+     "end": 62.84
+    },
+    {
+     "w": "Você",
+     "start": 62.884,
+     "end": 63.093
+    },
+    {
+     "w": "ainda",
+     "start": 63.128,
+     "end": 63.302
+    },
+    {
+     "w": "não",
+     "start": 63.337,
+     "end": 63.406
+    },
+    {
+     "w": "recebe",
+     "start": 63.441,
+     "end": 63.743
+    },
+    {
+     "w": "a",
+     "start": 63.766,
+     "end": 63.789
+    },
+    {
+     "w": "carteira",
+     "start": 63.824,
+     "end": 64.138
+    },
+    {
+     "w": "definitiva.",
+     "start": 64.172,
+     "end": 64.86
+    },
+    {
+     "w": "Recebe",
+     "start": 64.944,
+     "end": 65.27
+    },
+    {
+     "w": "a",
+     "start": 65.304,
+     "end": 65.328
+    },
+    {
+     "w": "Permissão",
+     "start": 65.362,
+     "end": 65.699
+    },
+    {
+     "w": "para",
+     "start": 65.722,
+     "end": 65.838
+    },
+    {
+     "w": "Dirigir,",
+     "start": 65.873,
+     "end": 66.28
+    },
+    {
+     "w": "que",
+     "start": 66.309,
+     "end": 66.401
+    },
+    {
+     "w": "vale",
+     "start": 66.448,
+     "end": 66.634
+    },
+    {
+     "w": "por",
+     "start": 66.669,
+     "end": 66.796
+    },
+    {
+     "w": "um",
+     "start": 66.843,
+     "end": 66.912
+    },
+    {
+     "w": "ano.",
+     "start": 66.959,
+     "end": 67.2
+    },
+    {
+     "w": "É",
+     "start": 67.282,
+     "end": 67.328
+    },
+    {
+     "w": "tipo",
+     "start": 67.386,
+     "end": 67.572
+    },
+    {
+     "w": "período",
+     "start": 67.607,
+     "end": 67.92
+    },
+    {
+     "w": "de",
+     "start": 67.955,
+     "end": 68.025
+    },
+    {
+     "w": "experiência",
+     "start": 68.059,
+     "end": 68.559
+    },
+    {
+     "w": "no",
+     "start": 68.582,
+     "end": 68.652
+    },
+    {
+     "w": "emprego.",
+     "start": 68.686,
+     "end": 69.14
+    }
+   ],
+   "start": 62.093,
+   "end": 69.14
+  },
+  {
+   "id": "b2b",
+   "text": "Pra ganhar a definitiva, nesse ano você não pode cometer nenhuma infração grave, nenhuma gravíssima, e não pode ser reincidente em infração média.",
+   "words": [
+    {
+     "w": "Pra",
+     "start": 69.199,
+     "end": 69.362
+    },
+    {
+     "w": "ganhar",
+     "start": 69.397,
+     "end": 69.606
+    },
+    {
+     "w": "a",
+     "start": 69.641,
+     "end": 69.664
+    },
+    {
+     "w": "definitiva,",
+     "start": 69.699,
+     "end": 70.31
+    },
+    {
+     "w": "nesse",
+     "start": 70.371,
+     "end": 70.615
+    },
+    {
+     "w": "ano",
+     "start": 70.661,
+     "end": 70.847
+    },
+    {
+     "w": "você",
+     "start": 70.882,
+     "end": 71.068
+    },
+    {
+     "w": "não",
+     "start": 71.184,
+     "end": 71.311
+    },
+    {
+     "w": "pode",
+     "start": 71.346,
+     "end": 71.578
+    },
+    {
+     "w": "cometer",
+     "start": 71.613,
+     "end": 71.973
+    },
+    {
+     "w": "nenhuma",
+     "start": 72.031,
+     "end": 72.449
+    },
+    {
+     "w": "infração",
+     "start": 72.484,
+     "end": 72.821
+    },
+    {
+     "w": "grave,",
+     "start": 72.844,
+     "end": 73.23
+    },
+    {
+     "w": "nenhuma",
+     "start": 73.271,
+     "end": 73.596
+    },
+    {
+     "w": "gravíssima,",
+     "start": 73.631,
+     "end": 74.19
+    },
+    {
+     "w": "e",
+     "start": 74.19,
+     "end": 74.261
+    },
+    {
+     "w": "não",
+     "start": 74.296,
+     "end": 74.4
+    },
+    {
+     "w": "pode",
+     "start": 74.435,
+     "end": 74.667
+    },
+    {
+     "w": "ser",
+     "start": 74.714,
+     "end": 74.841
+    },
+    {
+     "w": "reincidente",
+     "start": 74.923,
+     "end": 75.526
+    },
+    {
+     "w": "em",
+     "start": 75.561,
+     "end": 75.619
+    },
+    {
+     "w": "infração",
+     "start": 75.666,
+     "end": 76.026
+    },
+    {
+     "w": "média.",
+     "start": 76.06,
+     "end": 76.44
+    }
+   ],
+   "start": 69.199,
+   "end": 76.44
+  },
+  {
+   "id": "b2c",
+   "text": "Olha o Lucas: infração média em março, outra média em outubro. Reincidente. Não recebe a definitiva e reinicia o processo de habilitação.",
+   "words": [
+    {
+     "w": "Olha",
+     "start": 76.524,
+     "end": 76.745
+    },
+    {
+     "w": "o",
+     "start": 76.768,
+     "end": 76.791
+    },
+    {
+     "w": "Lucas:",
+     "start": 76.838,
+     "end": 77.22
+    },
+    {
+     "w": "infração",
+     "start": 77.26,
+     "end": 77.655
+    },
+    {
+     "w": "média",
+     "start": 77.689,
+     "end": 77.945
+    },
+    {
+     "w": "em",
+     "start": 78.003,
+     "end": 78.154
+    },
+    {
+     "w": "março,",
+     "start": 78.212,
+     "end": 78.61
+    },
+    {
+     "w": "outra",
+     "start": 78.671,
+     "end": 78.926
+    },
+    {
+     "w": "média",
+     "start": 78.961,
+     "end": 79.216
+    },
+    {
+     "w": "em",
+     "start": 79.251,
+     "end": 79.309
+    },
+    {
+     "w": "outubro.",
+     "start": 79.379,
+     "end": 79.85
+    },
+    {
+     "w": "Reincidente.",
+     "start": 79.925,
+     "end": 80.64
+    },
+    {
+     "w": "Não",
+     "start": 80.707,
+     "end": 80.858
+    },
+    {
+     "w": "recebe",
+     "start": 80.893,
+     "end": 81.276
+    },
+    {
+     "w": "a",
+     "start": 81.299,
+     "end": 81.322
+    },
+    {
+     "w": "definitiva",
+     "start": 81.369,
+     "end": 81.98
+    },
+    {
+     "w": "e",
+     "start": 81.98,
+     "end": 82.111
+    },
+    {
+     "w": "reinicia",
+     "start": 82.215,
+     "end": 82.61
+    },
+    {
+     "w": "o",
+     "start": 82.633,
+     "end": 82.668
+    },
+    {
+     "w": "processo",
+     "start": 82.703,
+     "end": 83.132
+    },
+    {
+     "w": "de",
+     "start": 83.179,
+     "end": 83.248
+    },
+    {
+     "w": "habilitação.",
+     "start": 83.283,
+     "end": 83.9
+    }
+   ],
+   "start": 76.524,
+   "end": 83.9
+  },
+  {
+   "id": "b3a",
+   "text": "Cada infração tem uma natureza e uma pontuação: leve vale três pontos, média vale quatro, grave vale cinco e gravíssima vale sete.",
+   "words": [
+    {
+     "w": "Cada",
+     "start": 83.957,
+     "end": 84.248
+    },
+    {
+     "w": "infração",
+     "start": 84.282,
+     "end": 84.805
+    },
+    {
+     "w": "tem",
+     "start": 84.85,
+     "end": 84.994
+    },
+    {
+     "w": "uma",
+     "start": 85.04,
+     "end": 85.156
+    },
+    {
+     "w": "natureza",
+     "start": 85.191,
+     "end": 85.771
+    },
+    {
+     "w": "e",
+     "start": 85.806,
+     "end": 85.841
+    },
+    {
+     "w": "uma",
+     "start": 85.876,
+     "end": 85.992
+    },
+    {
+     "w": "pontuação:",
+     "start": 86.038,
+     "end": 86.64
+    },
+    {
+     "w": "leve",
+     "start": 86.712,
+     "end": 87.049
+    },
+    {
+     "w": "vale",
+     "start": 87.119,
+     "end": 87.293
+    },
+    {
+     "w": "três",
+     "start": 87.339,
+     "end": 87.525
+    },
+    {
+     "w": "pontos,",
+     "start": 87.595,
+     "end": 88.02
+    },
+    {
+     "w": "média",
+     "start": 88.092,
+     "end": 88.417
+    },
+    {
+     "w": "vale",
+     "start": 88.463,
+     "end": 88.649
+    },
+    {
+     "w": "quatro,",
+     "start": 88.684,
+     "end": 89.11
+    },
+    {
+     "w": "grave",
+     "start": 89.18,
+     "end": 89.471
+    },
+    {
+     "w": "vale",
+     "start": 89.505,
+     "end": 89.691
+    },
+    {
+     "w": "cinco",
+     "start": 89.726,
+     "end": 90.109
+    },
+    {
+     "w": "e",
+     "start": 90.117,
+     "end": 90.198
+    },
+    {
+     "w": "gravíssima",
+     "start": 90.245,
+     "end": 90.79
+    },
+    {
+     "w": "vale",
+     "start": 90.837,
+     "end": 91.011
+    },
+    {
+     "w": "sete.",
+     "start": 91.046,
+     "end": 91.45
+    }
+   ],
+   "start": 83.957,
+   "end": 91.45
+  },
+  {
+   "id": "b3b",
+   "text": "O limite pra suspender o direito de dirigir depende das gravíssimas em doze meses: com duas ou mais, vinte pontos. Com uma, trinta. Sem nenhuma, quarenta.",
+   "words": [
+    {
+     "w": "O",
+     "start": 91.504,
+     "end": 91.562
+    },
+    {
+     "w": "limite",
+     "start": 91.632,
+     "end": 91.899
+    },
+    {
+     "w": "pra",
+     "start": 91.933,
+     "end": 92.015
+    },
+    {
+     "w": "suspender",
+     "start": 92.05,
+     "end": 92.537
+    },
+    {
+     "w": "o",
+     "start": 92.572,
+     "end": 92.607
+    },
+    {
+     "w": "direito",
+     "start": 92.653,
+     "end": 93.002
+    },
+    {
+     "w": "de",
+     "start": 93.048,
+     "end": 93.106
+    },
+    {
+     "w": "dirigir",
+     "start": 93.153,
+     "end": 93.594
+    },
+    {
+     "w": "depende",
+     "start": 93.652,
+     "end": 94.012
+    },
+    {
+     "w": "das",
+     "start": 94.059,
+     "end": 94.186
+    },
+    {
+     "w": "gravíssimas",
+     "start": 94.221,
+     "end": 94.813
+    },
+    {
+     "w": "em",
+     "start": 94.86,
+     "end": 94.918
+    },
+    {
+     "w": "doze",
+     "start": 94.988,
+     "end": 95.266
+    },
+    {
+     "w": "meses:",
+     "start": 95.313,
+     "end": 95.73
+    },
+    {
+     "w": "com",
+     "start": 95.766,
+     "end": 95.905
+    },
+    {
+     "w": "duas",
+     "start": 95.975,
+     "end": 96.219
+    },
+    {
+     "w": "ou",
+     "start": 96.3,
+     "end": 96.37
+    },
+    {
+     "w": "mais,",
+     "start": 96.416,
+     "end": 96.79
+    },
+    {
+     "w": "vinte",
+     "start": 96.86,
+     "end": 97.092
+    },
+    {
+     "w": "pontos.",
+     "start": 97.139,
+     "end": 97.63
+    },
+    {
+     "w": "Com",
+     "start": 97.669,
+     "end": 97.808
+    },
+    {
+     "w": "uma,",
+     "start": 97.831,
+     "end": 98.04
+    },
+    {
+     "w": "trinta.",
+     "start": 98.075,
+     "end": 98.59
+    },
+    {
+     "w": "Sem",
+     "start": 98.665,
+     "end": 98.828
+    },
+    {
+     "w": "nenhuma,",
+     "start": 98.851,
+     "end": 99.327
+    },
+    {
+     "w": "quarenta.",
+     "start": 99.35,
+     "end": 99.85
+    }
+   ],
+   "start": 91.504,
+   "end": 99.85
+  },
+  {
+   "id": "b3c",
+   "text": "O Davi acha que é placar de videogame e quer bater recorde. Não é, Davi.",
+   "words": [
+    {
+     "w": "O",
+     "start": 99.891,
+     "end": 99.949
+    },
+    {
+     "w": "Davi",
+     "start": 100.018,
+     "end": 100.216
+    },
+    {
+     "w": "acha",
+     "start": 100.274,
+     "end": 100.425
+    },
+    {
+     "w": "que",
+     "start": 100.46,
+     "end": 100.529
+    },
+    {
+     "w": "é",
+     "start": 100.552,
+     "end": 100.576
+    },
+    {
+     "w": "placar",
+     "start": 100.611,
+     "end": 100.889
+    },
+    {
+     "w": "de",
+     "start": 100.936,
+     "end": 100.982
+    },
+    {
+     "w": "videogame",
+     "start": 101.017,
+     "end": 101.574
+    },
+    {
+     "w": "e",
+     "start": 101.609,
+     "end": 101.69
+    },
+    {
+     "w": "quer",
+     "start": 101.725,
+     "end": 101.888
+    },
+    {
+     "w": "bater",
+     "start": 101.946,
+     "end": 102.201
+    },
+    {
+     "w": "recorde.",
+     "start": 102.248,
+     "end": 102.74
+    },
+    {
+     "w": "Não",
+     "start": 102.827,
+     "end": 102.978
+    },
+    {
+     "w": "é,",
+     "start": 103.083,
+     "end": 103.21
+    },
+    {
+     "w": "Davi.",
+     "start": 103.245,
+     "end": 103.69
+    }
+   ],
+   "start": 99.891,
+   "end": 103.69
+  },
+  {
+   "id": "b4a",
+   "text": "Pegadinha clássica: semáforo verde, mas o agente de trânsito manda parar. Vale o agente.",
+   "words": [
+    {
+     "w": "Pegadinha",
+     "start": 103.751,
+     "end": 104.215
+    },
+    {
+     "w": "clássica:",
+     "start": 104.25,
+     "end": 104.76
+    },
+    {
+     "w": "semáforo",
+     "start": 104.823,
+     "end": 105.311
+    },
+    {
+     "w": "verde,",
+     "start": 105.345,
+     "end": 105.72
+    },
+    {
+     "w": "mas",
+     "start": 105.767,
+     "end": 105.907
+    },
+    {
+     "w": "o",
+     "start": 105.965,
+     "end": 105.988
+    },
+    {
+     "w": "agente",
+     "start": 106.034,
+     "end": 106.325
+    },
+    {
+     "w": "de",
+     "start": 106.36,
+     "end": 106.429
+    },
+    {
+     "w": "trânsito",
+     "start": 106.476,
+     "end": 106.87
+    },
+    {
+     "w": "manda",
+     "start": 106.928,
+     "end": 107.196
+    },
+    {
+     "w": "parar.",
+     "start": 107.242,
+     "end": 107.68
+    },
+    {
+     "w": "Vale",
+     "start": 107.766,
+     "end": 108.056
+    },
+    {
+     "w": "o",
+     "start": 108.091,
+     "end": 108.126
+    },
+    {
+     "w": "agente.",
+     "start": 108.173,
+     "end": 108.64
+    }
+   ],
+   "start": 103.751,
+   "end": 108.64
+  },
+  {
+   "id": "b4b",
+   "text": "A ordem é: primeiro as ordens do agente, depois o semáforo, e por último os demais sinais, como placas e marcas no chão.",
+   "words": [
+    {
+     "w": "A",
+     "start": 108.732,
+     "end": 108.779
+    },
+    {
+     "w": "ordem",
+     "start": 108.883,
+     "end": 109.162
+    },
+    {
+     "w": "é:",
+     "start": 109.232,
+     "end": 109.36
+    },
+    {
+     "w": "primeiro",
+     "start": 109.38,
+     "end": 109.751
+    },
+    {
+     "w": "as",
+     "start": 109.786,
+     "end": 109.868
+    },
+    {
+     "w": "ordens",
+     "start": 109.926,
+     "end": 110.169
+    },
+    {
+     "w": "do",
+     "start": 110.204,
+     "end": 110.274
+    },
+    {
+     "w": "agente,",
+     "start": 110.332,
+     "end": 110.72
+    },
+    {
+     "w": "depois",
+     "start": 110.757,
+     "end": 111.024
+    },
+    {
+     "w": "o",
+     "start": 111.07,
+     "end": 111.094
+    },
+    {
+     "w": "semáforo,",
+     "start": 111.128,
+     "end": 111.65
+    },
+    {
+     "w": "e",
+     "start": 111.651,
+     "end": 111.756
+    },
+    {
+     "w": "por",
+     "start": 111.814,
+     "end": 111.942
+    },
+    {
+     "w": "último",
+     "start": 112.011,
+     "end": 112.325
+    },
+    {
+     "w": "os",
+     "start": 112.348,
+     "end": 112.406
+    },
+    {
+     "w": "demais",
+     "start": 112.453,
+     "end": 112.754
+    },
+    {
+     "w": "sinais,",
+     "start": 112.778,
+     "end": 113.26
+    },
+    {
+     "w": "como",
+     "start": 113.291,
+     "end": 113.5
+    },
+    {
+     "w": "placas",
+     "start": 113.558,
+     "end": 113.941
+    },
+    {
+     "w": "e",
+     "start": 113.988,
+     "end": 114.011
+    },
+    {
+     "w": "marcas",
+     "start": 114.081,
+     "end": 114.429
+    },
+    {
+     "w": "no",
+     "start": 114.475,
+     "end": 114.545
+    },
+    {
+     "w": "chão.",
+     "start": 114.58,
+     "end": 114.87
+    }
+   ],
+   "start": 108.732,
+   "end": 114.87
+  },
+  {
+   "id": "b5a",
+   "text": "Agora, as placas. Regulamentação tem borda vermelha: é ordem ou proibição, e desrespeitar é infração.",
+   "words": [
+    {
+     "w": "Agora,",
+     "start": 114.928,
+     "end": 115.38
+    },
+    {
+     "w": "as",
+     "start": 115.415,
+     "end": 115.577
+    },
+    {
+     "w": "placas.",
+     "start": 115.636,
+     "end": 116.11
+    },
+    {
+     "w": "Regulamentação",
+     "start": 116.188,
+     "end": 116.896
+    },
+    {
+     "w": "tem",
+     "start": 116.931,
+     "end": 117.059
+    },
+    {
+     "w": "borda",
+     "start": 117.105,
+     "end": 117.36
+    },
+    {
+     "w": "vermelha:",
+     "start": 117.395,
+     "end": 117.87
+    },
+    {
+     "w": "é",
+     "start": 117.936,
+     "end": 117.994
+    },
+    {
+     "w": "ordem",
+     "start": 118.098,
+     "end": 118.447
+    },
+    {
+     "w": "ou",
+     "start": 118.516,
+     "end": 118.621
+    },
+    {
+     "w": "proibição,",
+     "start": 118.656,
+     "end": 119.25
+    },
+    {
+     "w": "e",
+     "start": 119.28,
+     "end": 119.361
+    },
+    {
+     "w": "desrespeitar",
+     "start": 119.419,
+     "end": 120.069
+    },
+    {
+     "w": "é",
+     "start": 120.113,
+     "end": 120.218
+    },
+    {
+     "w": "infração.",
+     "start": 120.276,
+     "end": 120.95
+    }
+   ],
+   "start": 114.928,
+   "end": 120.95
+  },
+  {
+   "id": "b5b",
+   "text": "A R um, octogonal, manda parar totalmente, mesmo às três da manhã com a rua vazia. A R dois, o triângulo de ponta pra baixo, manda dar a preferência: reduz, olha, e só para se vier alguém.",
+   "words": [
+    {
+     "w": "A",
+     "start": 121.046,
+     "end": 121.151
+    },
+    {
+     "w": "R",
+     "start": 121.255,
+     "end": 121.29
+    },
+    {
+     "w": "um,",
+     "start": 121.441,
+     "end": 121.67
+    },
+    {
+     "w": "octogonal,",
+     "start": 121.729,
+     "end": 122.41
+    },
+    {
+     "w": "manda",
+     "start": 122.484,
+     "end": 122.693
+    },
+    {
+     "w": "parar",
+     "start": 122.728,
+     "end": 122.949
+    },
+    {
+     "w": "totalmente,",
+     "start": 123.007,
+     "end": 123.61
+    },
+    {
+     "w": "mesmo",
+     "start": 123.666,
+     "end": 123.968
+    },
+    {
+     "w": "às",
+     "start": 124.003,
+     "end": 124.073
+    },
+    {
+     "w": "três",
+     "start": 124.131,
+     "end": 124.328
+    },
+    {
+     "w": "da",
+     "start": 124.363,
+     "end": 124.421
+    },
+    {
+     "w": "manhã",
+     "start": 124.456,
+     "end": 124.665
+    },
+    {
+     "w": "com",
+     "start": 124.711,
+     "end": 124.804
+    },
+    {
+     "w": "a",
+     "start": 124.839,
+     "end": 124.862
+    },
+    {
+     "w": "rua",
+     "start": 124.897,
+     "end": 125.025
+    },
+    {
+     "w": "vazia.",
+     "start": 125.06,
+     "end": 125.51
+    },
+    {
+     "w": "A",
+     "start": 125.599,
+     "end": 125.703
+    },
+    {
+     "w": "R",
+     "start": 125.808,
+     "end": 125.889
+    },
+    {
+     "w": "dois,",
+     "start": 125.993,
+     "end": 126.36
+    },
+    {
+     "w": "o",
+     "start": 126.392,
+     "end": 126.462
+    },
+    {
+     "w": "triângulo",
+     "start": 126.497,
+     "end": 126.903
+    },
+    {
+     "w": "de",
+     "start": 126.938,
+     "end": 127.008
+    },
+    {
+     "w": "ponta",
+     "start": 127.054,
+     "end": 127.263
+    },
+    {
+     "w": "pra",
+     "start": 127.298,
+     "end": 127.391
+    },
+    {
+     "w": "baixo,",
+     "start": 127.426,
+     "end": 127.77
+    },
+    {
+     "w": "manda",
+     "start": 127.825,
+     "end": 128.034
+    },
+    {
+     "w": "dar",
+     "start": 128.069,
+     "end": 128.196
+    },
+    {
+     "w": "a",
+     "start": 128.231,
+     "end": 128.254
+    },
+    {
+     "w": "preferência:",
+     "start": 128.301,
+     "end": 128.92
+    },
+    {
+     "w": "reduz,",
+     "start": 128.963,
+     "end": 129.451
+    },
+    {
+     "w": "olha,",
+     "start": 129.486,
+     "end": 129.75
+    },
+    {
+     "w": "e",
+     "start": 129.762,
+     "end": 129.843
+    },
+    {
+     "w": "só",
+     "start": 129.901,
+     "end": 130.017
+    },
+    {
+     "w": "para",
+     "start": 130.075,
+     "end": 130.192
+    },
+    {
+     "w": "se",
+     "start": 130.226,
+     "end": 130.296
+    },
+    {
+     "w": "vier",
+     "start": 130.342,
+     "end": 130.528
+    },
+    {
+     "w": "alguém.",
+     "start": 130.551,
+     "end": 130.92
+    }
+   ],
+   "start": 121.046,
+   "end": 130.92
+  },
+  {
+   "id": "b5c",
+   "text": "R seis A é proibido estacionar, mas pode parar pra embarque e desembarque. R seis C é proibido parar e estacionar: nem pra deixar alguém descer.",
+   "words": [
+    {
+     "w": "R",
+     "start": 131.065,
+     "end": 131.251
+    },
+    {
+     "w": "seis",
+     "start": 131.402,
+     "end": 131.797
+    },
+    {
+     "w": "A",
+     "start": 131.86,
+     "end": 132.139
+    },
+    {
+     "w": "é",
+     "start": 132.29,
+     "end": 132.313
+    },
+    {
+     "w": "proibido",
+     "start": 132.359,
+     "end": 132.696
+    },
+    {
+     "w": "estacionar,",
+     "start": 132.719,
+     "end": 133.2
+    },
+    {
+     "w": "mas",
+     "start": 133.242,
+     "end": 133.37
+    },
+    {
+     "w": "pode",
+     "start": 133.451,
+     "end": 133.695
+    },
+    {
+     "w": "parar",
+     "start": 133.741,
+     "end": 134.032
+    },
+    {
+     "w": "pra",
+     "start": 134.066,
+     "end": 134.159
+    },
+    {
+     "w": "embarque",
+     "start": 134.183,
+     "end": 134.635
+    },
+    {
+     "w": "e",
+     "start": 134.659,
+     "end": 134.693
+    },
+    {
+     "w": "desembarque.",
+     "start": 134.728,
+     "end": 135.35
+    },
+    {
+     "w": "R",
+     "start": 135.55,
+     "end": 135.7
+    },
+    {
+     "w": "seis",
+     "start": 135.817,
+     "end": 136.258
+    },
+    {
+     "w": "C",
+     "start": 136.281,
+     "end": 136.432
+    },
+    {
+     "w": "é",
+     "start": 136.679,
+     "end": 136.748
+    },
+    {
+     "w": "proibido",
+     "start": 136.806,
+     "end": 137.108
+    },
+    {
+     "w": "parar",
+     "start": 137.143,
+     "end": 137.445
+    },
+    {
+     "w": "e",
+     "start": 137.48,
+     "end": 137.514
+    },
+    {
+     "w": "estacionar:",
+     "start": 137.561,
+     "end": 138.1
+    },
+    {
+     "w": "nem",
+     "start": 138.171,
+     "end": 138.31
+    },
+    {
+     "w": "pra",
+     "start": 138.357,
+     "end": 138.473
+    },
+    {
+     "w": "deixar",
+     "start": 138.507,
+     "end": 138.763
+    },
+    {
+     "w": "alguém",
+     "start": 138.798,
+     "end": 138.984
+    },
+    {
+     "w": "descer.",
+     "start": 139.018,
+     "end": 139.39
+    }
+   ],
+   "start": 131.065,
+   "end": 139.39
+  },
+  {
+   "id": "b5d",
+   "text": "R dezenove é a velocidade máxima permitida. R sete proíbe ultrapassar. R vinte e oito avisa duplo sentido de circulação. E a R trinta e sete proíbe o trânsito de motocicletas, motonetas e ciclomotores: de moto, nem entra.",
+   "words": [
+    {
+     "w": "R",
+     "start": 139.554,
+     "end": 139.681
+    },
+    {
+     "w": "dezenove",
+     "start": 139.763,
+     "end": 140.331
+    },
+    {
+     "w": "é",
+     "start": 140.358,
+     "end": 140.427
+    },
+    {
+     "w": "a",
+     "start": 140.474,
+     "end": 140.497
+    },
+    {
+     "w": "velocidade",
+     "start": 140.532,
+     "end": 141.077
+    },
+    {
+     "w": "máxima",
+     "start": 141.135,
+     "end": 141.553
+    },
+    {
+     "w": "permitida.",
+     "start": 141.588,
+     "end": 142.19
+    },
+    {
+     "w": "R",
+     "start": 142.301,
+     "end": 142.452
+    },
+    {
+     "w": "sete",
+     "start": 142.557,
+     "end": 142.916
+    },
+    {
+     "w": "proíbe",
+     "start": 142.963,
+     "end": 143.311
+    },
+    {
+     "w": "ultrapassar.",
+     "start": 143.346,
+     "end": 143.99
+    },
+    {
+     "w": "R",
+     "start": 144.119,
+     "end": 144.27
+    },
+    {
+     "w": "vinte",
+     "start": 144.479,
+     "end": 144.711
+    },
+    {
+     "w": "e",
+     "start": 144.734,
+     "end": 144.769
+    },
+    {
+     "w": "oito",
+     "start": 144.804,
+     "end": 145.036
+    },
+    {
+     "w": "avisa",
+     "start": 145.071,
+     "end": 145.349
+    },
+    {
+     "w": "duplo",
+     "start": 145.407,
+     "end": 145.686
+    },
+    {
+     "w": "sentido",
+     "start": 145.721,
+     "end": 146.162
+    },
+    {
+     "w": "de",
+     "start": 146.208,
+     "end": 146.267
+    },
+    {
+     "w": "circulação.",
+     "start": 146.301,
+     "end": 146.99
+    },
+    {
+     "w": "E",
+     "start": 147.024,
+     "end": 147.129
+    },
+    {
+     "w": "a",
+     "start": 147.233,
+     "end": 147.28
+    },
+    {
+     "w": "R",
+     "start": 147.315,
+     "end": 147.5
+    },
+    {
+     "w": "trinta",
+     "start": 147.605,
+     "end": 147.895
+    },
+    {
+     "w": "e",
+     "start": 147.93,
+     "end": 147.965
+    },
+    {
+     "w": "sete",
+     "start": 148.0,
+     "end": 148.39
+    },
+    {
+     "w": "proíbe",
+     "start": 148.395,
+     "end": 148.778
+    },
+    {
+     "w": "o",
+     "start": 148.813,
+     "end": 148.848
+    },
+    {
+     "w": "trânsito",
+     "start": 148.894,
+     "end": 149.278
+    },
+    {
+     "w": "de",
+     "start": 149.324,
+     "end": 149.382
+    },
+    {
+     "w": "motocicletas,",
+     "start": 149.417,
+     "end": 150.18
+    },
+    {
+     "w": "motonetas",
+     "start": 150.224,
+     "end": 150.839
+    },
+    {
+     "w": "e",
+     "start": 150.93,
+     "end": 151.071
+    },
+    {
+     "w": "ciclomotores:",
+     "start": 151.106,
+     "end": 151.93
+    },
+    {
+     "w": "de",
+     "start": 151.993,
+     "end": 152.074
+    },
+    {
+     "w": "moto,",
+     "start": 152.144,
+     "end": 152.521
+    },
+    {
+     "w": "nem",
+     "start": 152.58,
+     "end": 152.789
+    },
+    {
+     "w": "entra.",
+     "start": 152.87,
+     "end": 153.23
+    }
+   ],
+   "start": 139.554,
+   "end": 153.23
+  },
+  {
+   "id": "b6a",
+   "text": "Advertência é a placa amarela em losango. Ela não dá ordem: avisa perigo ou mudança à frente. A resposta é sempre reduzir e redobrar a atenção.",
+   "words": [
+    {
+     "w": "Advertência",
+     "start": 153.288,
+     "end": 154.008
+    },
+    {
+     "w": "é",
+     "start": 154.01,
+     "end": 154.104
+    },
+    {
+     "w": "a",
+     "start": 154.138,
+     "end": 154.162
+    },
+    {
+     "w": "placa",
+     "start": 154.196,
+     "end": 154.44
+    },
+    {
+     "w": "amarela",
+     "start": 154.463,
+     "end": 154.835
+    },
+    {
+     "w": "em",
+     "start": 154.858,
+     "end": 154.905
+    },
+    {
+     "w": "losango.",
+     "start": 154.94,
+     "end": 155.49
+    },
+    {
+     "w": "Ela",
+     "start": 155.544,
+     "end": 155.718
+    },
+    {
+     "w": "não",
+     "start": 155.753,
+     "end": 155.858
+    },
+    {
+     "w": "dá",
+     "start": 155.892,
+     "end": 155.974
+    },
+    {
+     "w": "ordem:",
+     "start": 156.043,
+     "end": 156.36
+    },
+    {
+     "w": "avisa",
+     "start": 156.399,
+     "end": 156.689
+    },
+    {
+     "w": "perigo",
+     "start": 156.724,
+     "end": 157.107
+    },
+    {
+     "w": "ou",
+     "start": 157.211,
+     "end": 157.258
+    },
+    {
+     "w": "mudança",
+     "start": 157.293,
+     "end": 157.676
+    },
+    {
+     "w": "à",
+     "start": 157.699,
+     "end": 157.722
+    },
+    {
+     "w": "frente.",
+     "start": 157.78,
+     "end": 158.18
+    },
+    {
+     "w": "A",
+     "start": 158.243,
+     "end": 158.301
+    },
+    {
+     "w": "resposta",
+     "start": 158.359,
+     "end": 158.812
+    },
+    {
+     "w": "é",
+     "start": 158.859,
+     "end": 158.893
+    },
+    {
+     "w": "sempre",
+     "start": 158.952,
+     "end": 159.242
+    },
+    {
+     "w": "reduzir",
+     "start": 159.277,
+     "end": 159.764
+    },
+    {
+     "w": "e",
+     "start": 159.78,
+     "end": 159.888
+    },
+    {
+     "w": "redobrar",
+     "start": 159.934,
+     "end": 160.457
+    },
+    {
+     "w": "a",
+     "start": 160.503,
+     "end": 160.526
+    },
+    {
+     "w": "atenção.",
+     "start": 160.561,
+     "end": 161.1
+    }
+   ],
+   "start": 153.288,
+   "end": 161.1
+  },
+  {
+   "id": "b6b",
+   "text": "A dezoito é saliência ou lombada. A dezenove é depressão. Freie antes, não em cima. De moto, passe com a moto reta.",
+   "words": [
+    {
+     "w": "A",
+     "start": 161.157,
+     "end": 161.226
+    },
+    {
+     "w": "dezoito",
+     "start": 161.308,
+     "end": 161.79
+    },
+    {
+     "w": "é",
+     "start": 161.833,
+     "end": 161.879
+    },
+    {
+     "w": "saliência",
+     "start": 161.949,
+     "end": 162.46
+    },
+    {
+     "w": "ou",
+     "start": 162.53,
+     "end": 162.588
+    },
+    {
+     "w": "lombada.",
+     "start": 162.622,
+     "end": 163.13
+    },
+    {
+     "w": "A",
+     "start": 163.208,
+     "end": 163.255
+    },
+    {
+     "w": "dezenove",
+     "start": 163.359,
+     "end": 163.882
+    },
+    {
+     "w": "é",
+     "start": 163.959,
+     "end": 164.04
+    },
+    {
+     "w": "depressão.",
+     "start": 164.145,
+     "end": 164.75
+    },
+    {
+     "w": "Freie",
+     "start": 164.824,
+     "end": 165.079
+    },
+    {
+     "w": "antes,",
+     "start": 165.102,
+     "end": 165.52
+    },
+    {
+     "w": "não",
+     "start": 165.555,
+     "end": 165.671
+    },
+    {
+     "w": "em",
+     "start": 165.706,
+     "end": 165.764
+    },
+    {
+     "w": "cima.",
+     "start": 165.81,
+     "end": 166.18
+    },
+    {
+     "w": "De",
+     "start": 166.261,
+     "end": 166.342
+    },
+    {
+     "w": "moto,",
+     "start": 166.4,
+     "end": 166.76
+    },
+    {
+     "w": "passe",
+     "start": 166.795,
+     "end": 167.073
+    },
+    {
+     "w": "com",
+     "start": 167.108,
+     "end": 167.213
+    },
+    {
+     "w": "a",
+     "start": 167.259,
+     "end": 167.282
+    },
+    {
+     "w": "moto",
+     "start": 167.329,
+     "end": 167.561
+    },
+    {
+     "w": "reta.",
+     "start": 167.596,
+     "end": 167.96
+    }
+   ],
+   "start": 161.157,
+   "end": 167.96
+  },
+  {
+   "id": "b6c",
+   "text": "A vinte e oito é pista escorregadia. A vinte e nove é projeção de cascalho. Na primeira chuva depois de dias secos, o asfalto fica ensaboado de óleo: freie com suavidade, não freie inclinado na curva, e aumente a distância do veículo da frente.",
+   "words": [
+    {
+     "w": "A",
+     "start": 168.024,
+     "end": 168.082
+    },
+    {
+     "w": "vinte",
+     "start": 168.151,
+     "end": 168.383
+    },
+    {
+     "w": "e",
+     "start": 168.418,
+     "end": 168.442
+    },
+    {
+     "w": "oito",
+     "start": 168.488,
+     "end": 168.755
+    },
+    {
+     "w": "é",
+     "start": 168.79,
+     "end": 168.825
+    },
+    {
+     "w": "pista",
+     "start": 168.871,
+     "end": 169.161
+    },
+    {
+     "w": "escorregadia.",
+     "start": 169.196,
+     "end": 170.03
+    },
+    {
+     "w": "A",
+     "start": 170.1,
+     "end": 170.158
+    },
+    {
+     "w": "vinte",
+     "start": 170.228,
+     "end": 170.449
+    },
+    {
+     "w": "e",
+     "start": 170.472,
+     "end": 170.495
+    },
+    {
+     "w": "nove",
+     "start": 170.53,
+     "end": 170.785
+    },
+    {
+     "w": "é",
+     "start": 170.911,
+     "end": 171.016
+    },
+    {
+     "w": "projeção",
+     "start": 171.074,
+     "end": 171.48
+    },
+    {
+     "w": "de",
+     "start": 171.515,
+     "end": 171.573
+    },
+    {
+     "w": "cascalho.",
+     "start": 171.608,
+     "end": 172.15
+    },
+    {
+     "w": "Na",
+     "start": 172.228,
+     "end": 172.321
+    },
+    {
+     "w": "primeira",
+     "start": 172.356,
+     "end": 172.623
+    },
+    {
+     "w": "chuva",
+     "start": 172.669,
+     "end": 173.006
+    },
+    {
+     "w": "depois",
+     "start": 173.041,
+     "end": 173.261
+    },
+    {
+     "w": "de",
+     "start": 173.296,
+     "end": 173.354
+    },
+    {
+     "w": "dias",
+     "start": 173.4,
+     "end": 173.563
+    },
+    {
+     "w": "secos,",
+     "start": 173.598,
+     "end": 174.04
+    },
+    {
+     "w": "o",
+     "start": 174.101,
+     "end": 174.136
+    },
+    {
+     "w": "asfalto",
+     "start": 174.171,
+     "end": 174.508
+    },
+    {
+     "w": "fica",
+     "start": 174.554,
+     "end": 174.74
+    },
+    {
+     "w": "ensaboado",
+     "start": 174.763,
+     "end": 175.343
+    },
+    {
+     "w": "de",
+     "start": 175.378,
+     "end": 175.436
+    },
+    {
+     "w": "óleo:",
+     "start": 175.518,
+     "end": 175.8
+    },
+    {
+     "w": "freie",
+     "start": 175.844,
+     "end": 176.065
+    },
+    {
+     "w": "com",
+     "start": 176.1,
+     "end": 176.204
+    },
+    {
+     "w": "suavidade,",
+     "start": 176.25,
+     "end": 176.958
+    },
+    {
+     "w": "não",
+     "start": 176.993,
+     "end": 177.109
+    },
+    {
+     "w": "freie",
+     "start": 177.167,
+     "end": 177.469
+    },
+    {
+     "w": "inclinado",
+     "start": 177.574,
+     "end": 178.003
+    },
+    {
+     "w": "na",
+     "start": 178.038,
+     "end": 178.108
+    },
+    {
+     "w": "curva,",
+     "start": 178.154,
+     "end": 178.52
+    },
+    {
+     "w": "e",
+     "start": 178.52,
+     "end": 178.633
+    },
+    {
+     "w": "aumente",
+     "start": 178.668,
+     "end": 179.051
+    },
+    {
+     "w": "a",
+     "start": 179.074,
+     "end": 179.097
+    },
+    {
+     "w": "distância",
+     "start": 179.132,
+     "end": 179.573
+    },
+    {
+     "w": "do",
+     "start": 179.608,
+     "end": 179.666
+    },
+    {
+     "w": "veículo",
+     "start": 179.701,
+     "end": 180.026
+    },
+    {
+     "w": "da",
+     "start": 180.061,
+     "end": 180.131
+    },
+    {
+     "w": "frente.",
+     "start": 180.177,
+     "end": 180.59
+    }
+   ],
+   "start": 168.024,
+   "end": 180.59
+  },
+  {
+   "id": "b6d",
+   "text": "A um A avisa curva acentuada à esquerda. A vinte e um A, estreitamento de pista ao centro. E a A doze, interseção em círculo: a famosa rotatória.",
+   "words": [
+    {
+     "w": "A",
+     "start": 180.664,
+     "end": 180.745
+    },
+    {
+     "w": "um",
+     "start": 180.849,
+     "end": 180.954
+    },
+    {
+     "w": "A",
+     "start": 181.058,
+     "end": 181.14
+    },
+    {
+     "w": "avisa",
+     "start": 181.243,
+     "end": 181.557
+    },
+    {
+     "w": "curva",
+     "start": 181.603,
+     "end": 181.94
+    },
+    {
+     "w": "acentuada",
+     "start": 181.963,
+     "end": 182.486
+    },
+    {
+     "w": "à",
+     "start": 182.509,
+     "end": 182.532
+    },
+    {
+     "w": "esquerda.",
+     "start": 182.579,
+     "end": 183.1
+    },
+    {
+     "w": "A",
+     "start": 183.176,
+     "end": 183.234
+    },
+    {
+     "w": "vinte",
+     "start": 183.339,
+     "end": 183.71
+    },
+    {
+     "w": "e",
+     "start": 183.734,
+     "end": 183.838
+    },
+    {
+     "w": "um",
+     "start": 183.885,
+     "end": 183.978
+    },
+    {
+     "w": "A,",
+     "start": 184.082,
+     "end": 184.23
+    },
+    {
+     "w": "estreitamento",
+     "start": 184.252,
+     "end": 184.995
+    },
+    {
+     "w": "de",
+     "start": 185.041,
+     "end": 185.111
+    },
+    {
+     "w": "pista",
+     "start": 185.169,
+     "end": 185.459
+    },
+    {
+     "w": "ao",
+     "start": 185.483,
+     "end": 185.552
+    },
+    {
+     "w": "centro.",
+     "start": 185.599,
+     "end": 186.03
+    },
+    {
+     "w": "E",
+     "start": 186.075,
+     "end": 186.179
+    },
+    {
+     "w": "a",
+     "start": 186.284,
+     "end": 186.388
+    },
+    {
+     "w": "A",
+     "start": 186.516,
+     "end": 186.551
+    },
+    {
+     "w": "doze,",
+     "start": 186.702,
+     "end": 187.11
+    },
+    {
+     "w": "interseção",
+     "start": 187.147,
+     "end": 187.728
+    },
+    {
+     "w": "em",
+     "start": 187.751,
+     "end": 187.809
+    },
+    {
+     "w": "círculo:",
+     "start": 187.855,
+     "end": 188.29
+    },
+    {
+     "w": "a",
+     "start": 188.337,
+     "end": 188.384
+    },
+    {
+     "w": "famosa",
+     "start": 188.442,
+     "end": 188.929
+    },
+    {
+     "w": "rotatória.",
+     "start": 188.975,
+     "end": 189.59
+    }
+   ],
+   "start": 180.664,
+   "end": 189.59
+  },
+  {
+   "id": "b7a",
+   "text": "Cruzamento sem placa e sem semáforo? A preferência é de quem vem pela direita. Na rotatória, de quem já está circulando nela.",
+   "words": [
+    {
+     "w": "Cruzamento",
+     "start": 189.645,
+     "end": 190.179
+    },
+    {
+     "w": "sem",
+     "start": 190.237,
+     "end": 190.434
+    },
+    {
+     "w": "placa",
+     "start": 190.481,
+     "end": 190.771
+    },
+    {
+     "w": "e",
+     "start": 190.817,
+     "end": 190.852
+    },
+    {
+     "w": "sem",
+     "start": 190.887,
+     "end": 191.038
+    },
+    {
+     "w": "semáforo?",
+     "start": 191.084,
+     "end": 191.6
+    },
+    {
+     "w": "A",
+     "start": 191.669,
+     "end": 191.715
+    },
+    {
+     "w": "preferência",
+     "start": 191.773,
+     "end": 192.354
+    },
+    {
+     "w": "é",
+     "start": 192.377,
+     "end": 192.4
+    },
+    {
+     "w": "de",
+     "start": 192.447,
+     "end": 192.516
+    },
+    {
+     "w": "quem",
+     "start": 192.563,
+     "end": 192.69
+    },
+    {
+     "w": "vem",
+     "start": 192.76,
+     "end": 192.923
+    },
+    {
+     "w": "pela",
+     "start": 192.957,
+     "end": 193.12
+    },
+    {
+     "w": "direita.",
+     "start": 193.155,
+     "end": 193.58
+    },
+    {
+     "w": "Na",
+     "start": 193.647,
+     "end": 193.728
+    },
+    {
+     "w": "rotatória,",
+     "start": 193.763,
+     "end": 194.32
+    },
+    {
+     "w": "de",
+     "start": 194.374,
+     "end": 194.444
+    },
+    {
+     "w": "quem",
+     "start": 194.502,
+     "end": 194.629
+    },
+    {
+     "w": "já",
+     "start": 194.676,
+     "end": 194.746
+    },
+    {
+     "w": "está",
+     "start": 194.78,
+     "end": 194.943
+    },
+    {
+     "w": "circulando",
+     "start": 194.978,
+     "end": 195.465
+    },
+    {
+     "w": "nela.",
+     "start": 195.512,
+     "end": 195.86
+    }
+   ],
+   "start": 189.645,
+   "end": 195.86
+  },
+  {
+   "id": "b7b",
+   "text": "E o pedestre: na faixa sem semáforo, ele tem prioridade. Deixar de dar preferência a pedestre na faixa é infração gravíssima.",
+   "words": [
+    {
+     "w": "E",
+     "start": 195.896,
+     "end": 196.0
+    },
+    {
+     "w": "o",
+     "start": 196.047,
+     "end": 196.07
+    },
+    {
+     "w": "pedestre:",
+     "start": 196.105,
+     "end": 196.65
+    },
+    {
+     "w": "na",
+     "start": 196.705,
+     "end": 196.821
+    },
+    {
+     "w": "faixa",
+     "start": 196.902,
+     "end": 197.262
+    },
+    {
+     "w": "sem",
+     "start": 197.32,
+     "end": 197.517
+    },
+    {
+     "w": "semáforo,",
+     "start": 197.575,
+     "end": 198.18
+    },
+    {
+     "w": "ele",
+     "start": 198.213,
+     "end": 198.353
+    },
+    {
+     "w": "tem",
+     "start": 198.387,
+     "end": 198.504
+    },
+    {
+     "w": "prioridade.",
+     "start": 198.538,
+     "end": 199.22
+    },
+    {
+     "w": "Deixar",
+     "start": 199.299,
+     "end": 199.659
+    },
+    {
+     "w": "de",
+     "start": 199.694,
+     "end": 199.752
+    },
+    {
+     "w": "dar",
+     "start": 199.798,
+     "end": 199.914
+    },
+    {
+     "w": "preferência",
+     "start": 199.949,
+     "end": 200.437
+    },
+    {
+     "w": "a",
+     "start": 200.46,
+     "end": 200.483
+    },
+    {
+     "w": "pedestre",
+     "start": 200.518,
+     "end": 201.029
+    },
+    {
+     "w": "na",
+     "start": 201.09,
+     "end": 201.217
+    },
+    {
+     "w": "faixa",
+     "start": 201.299,
+     "end": 201.67
+    },
+    {
+     "w": "é",
+     "start": 201.761,
+     "end": 201.866
+    },
+    {
+     "w": "infração",
+     "start": 201.912,
+     "end": 202.353
+    },
+    {
+     "w": "gravíssima.",
+     "start": 202.376,
+     "end": 202.94
+    }
+   ],
+   "start": 195.896,
+   "end": 202.94
+  },
+  {
+   "id": "b8a",
+   "text": "Rua sem placa de velocidade? A lei define. Na cidade: oitenta na via de trânsito rápido, sessenta na arterial, quarenta na coletora e trinta na via local. Na rodovia de pista dupla, carro e moto vão até cento e dez. Na pista simples, até cem.",
+   "words": [
+    {
+     "w": "Rua",
+     "start": 202.986,
+     "end": 203.241
+    },
+    {
+     "w": "sem",
+     "start": 203.288,
+     "end": 203.439
+    },
+    {
+     "w": "placa",
+     "start": 203.474,
+     "end": 203.671
+    },
+    {
+     "w": "de",
+     "start": 203.706,
+     "end": 203.752
+    },
+    {
+     "w": "velocidade?",
+     "start": 203.787,
+     "end": 204.48
+    },
+    {
+     "w": "A",
+     "start": 204.559,
+     "end": 204.605
+    },
+    {
+     "w": "lei",
+     "start": 204.686,
+     "end": 204.837
+    },
+    {
+     "w": "define.",
+     "start": 204.872,
+     "end": 205.38
+    },
+    {
+     "w": "Na",
+     "start": 205.449,
+     "end": 205.566
+    },
+    {
+     "w": "cidade:",
+     "start": 205.6,
+     "end": 206.04
+    },
+    {
+     "w": "oitenta",
+     "start": 206.082,
+     "end": 206.627
+    },
+    {
+     "w": "na",
+     "start": 206.662,
+     "end": 206.732
+    },
+    {
+     "w": "via",
+     "start": 206.778,
+     "end": 206.918
+    },
+    {
+     "w": "de",
+     "start": 206.953,
+     "end": 207.022
+    },
+    {
+     "w": "trânsito",
+     "start": 207.057,
+     "end": 207.347
+    },
+    {
+     "w": "rápido,",
+     "start": 207.405,
+     "end": 207.83
+    },
+    {
+     "w": "sessenta",
+     "start": 207.877,
+     "end": 208.376
+    },
+    {
+     "w": "na",
+     "start": 208.411,
+     "end": 208.469
+    },
+    {
+     "w": "arterial,",
+     "start": 208.492,
+     "end": 209.03
+    },
+    {
+     "w": "quarenta",
+     "start": 209.042,
+     "end": 209.437
+    },
+    {
+     "w": "na",
+     "start": 209.472,
+     "end": 209.53
+    },
+    {
+     "w": "coletora",
+     "start": 209.565,
+     "end": 210.087
+    },
+    {
+     "w": "e",
+     "start": 210.09,
+     "end": 210.213
+    },
+    {
+     "w": "trinta",
+     "start": 210.329,
+     "end": 210.677
+    },
+    {
+     "w": "na",
+     "start": 210.712,
+     "end": 210.781
+    },
+    {
+     "w": "via",
+     "start": 210.828,
+     "end": 210.967
+    },
+    {
+     "w": "local.",
+     "start": 211.002,
+     "end": 211.42
+    },
+    {
+     "w": "Na",
+     "start": 211.512,
+     "end": 211.617
+    },
+    {
+     "w": "rodovia",
+     "start": 211.652,
+     "end": 212.058
+    },
+    {
+     "w": "de",
+     "start": 212.093,
+     "end": 212.163
+    },
+    {
+     "w": "pista",
+     "start": 212.209,
+     "end": 212.441
+    },
+    {
+     "w": "dupla,",
+     "start": 212.488,
+     "end": 212.81
+    },
+    {
+     "w": "carro",
+     "start": 212.837,
+     "end": 213.15
+    },
+    {
+     "w": "e",
+     "start": 213.185,
+     "end": 213.22
+    },
+    {
+     "w": "moto",
+     "start": 213.255,
+     "end": 213.638
+    },
+    {
+     "w": "vão",
+     "start": 213.696,
+     "end": 213.847
+    },
+    {
+     "w": "até",
+     "start": 213.893,
+     "end": 214.044
+    },
+    {
+     "w": "cento",
+     "start": 214.102,
+     "end": 214.358
+    },
+    {
+     "w": "e",
+     "start": 214.393,
+     "end": 214.416
+    },
+    {
+     "w": "dez.",
+     "start": 214.462,
+     "end": 214.85
+    },
+    {
+     "w": "Na",
+     "start": 214.912,
+     "end": 215.005
+    },
+    {
+     "w": "pista",
+     "start": 215.04,
+     "end": 215.237
+    },
+    {
+     "w": "simples,",
+     "start": 215.295,
+     "end": 215.754
+    },
+    {
+     "w": "até",
+     "start": 215.789,
+     "end": 216.045
+    },
+    {
+     "w": "cem.",
+     "start": 216.126,
+     "end": 216.47
+    }
+   ],
+   "start": 202.986,
+   "end": 216.47
+  },
+  {
+   "id": "b8b",
+   "text": "Celular: usar o telefone dirigindo é infração média. Segurando ou mexendo no aparelho, vira gravíssima.",
+   "words": [
+    {
+     "w": "Celular:",
+     "start": 216.551,
+     "end": 217.08
+    },
+    {
+     "w": "usar",
+     "start": 217.128,
+     "end": 217.418
+    },
+    {
+     "w": "o",
+     "start": 217.453,
+     "end": 217.476
+    },
+    {
+     "w": "telefone",
+     "start": 217.511,
+     "end": 217.894
+    },
+    {
+     "w": "dirigindo",
+     "start": 217.941,
+     "end": 218.51
+    },
+    {
+     "w": "é",
+     "start": 218.551,
+     "end": 218.62
+    },
+    {
+     "w": "infração",
+     "start": 218.667,
+     "end": 219.096
+    },
+    {
+     "w": "média.",
+     "start": 219.131,
+     "end": 219.53
+    },
+    {
+     "w": "Segurando",
+     "start": 219.619,
+     "end": 220.13
+    },
+    {
+     "w": "ou",
+     "start": 220.176,
+     "end": 220.246
+    },
+    {
+     "w": "mexendo",
+     "start": 220.281,
+     "end": 220.664
+    },
+    {
+     "w": "no",
+     "start": 220.699,
+     "end": 220.745
+    },
+    {
+     "w": "aparelho,",
+     "start": 220.768,
+     "end": 221.21
+    },
+    {
+     "w": "vira",
+     "start": 221.262,
+     "end": 221.471
+    },
+    {
+     "w": "gravíssima.",
+     "start": 221.506,
+     "end": 222.2
+    }
+   ],
+   "start": 216.551,
+   "end": 222.2
+  },
+  {
+   "id": "b8c",
+   "text": "Álcool: dirigir sob influência de álcool é gravíssima, com suspensão do direito de dirigir por doze meses. Dependendo da concentração, é crime. Bebeu? Não dirige.",
+   "words": [
+    {
+     "w": "Álcool:",
+     "start": 222.301,
+     "end": 222.68
+    },
+    {
+     "w": "dirigir",
+     "start": 222.747,
+     "end": 223.177
+    },
+    {
+     "w": "sob",
+     "start": 223.235,
+     "end": 223.386
+    },
+    {
+     "w": "influência",
+     "start": 223.444,
+     "end": 223.862
+    },
+    {
+     "w": "de",
+     "start": 223.897,
+     "end": 223.966
+    },
+    {
+     "w": "álcool",
+     "start": 224.036,
+     "end": 224.33
+    },
+    {
+     "w": "é",
+     "start": 224.363,
+     "end": 224.445
+    },
+    {
+     "w": "gravíssima,",
+     "start": 224.514,
+     "end": 225.12
+    },
+    {
+     "w": "com",
+     "start": 225.165,
+     "end": 225.281
+    },
+    {
+     "w": "suspensão",
+     "start": 225.316,
+     "end": 225.838
+    },
+    {
+     "w": "do",
+     "start": 225.873,
+     "end": 225.943
+    },
+    {
+     "w": "direito",
+     "start": 225.989,
+     "end": 226.291
+    },
+    {
+     "w": "de",
+     "start": 226.326,
+     "end": 226.395
+    },
+    {
+     "w": "dirigir",
+     "start": 226.442,
+     "end": 226.802
+    },
+    {
+     "w": "por",
+     "start": 226.86,
+     "end": 226.987
+    },
+    {
+     "w": "doze",
+     "start": 227.092,
+     "end": 227.336
+    },
+    {
+     "w": "meses.",
+     "start": 227.382,
+     "end": 227.83
+    },
+    {
+     "w": "Dependendo",
+     "start": 227.886,
+     "end": 228.35
+    },
+    {
+     "w": "da",
+     "start": 228.385,
+     "end": 228.455
+    },
+    {
+     "w": "concentração,",
+     "start": 228.489,
+     "end": 229.14
+    },
+    {
+     "w": "é",
+     "start": 229.197,
+     "end": 229.255
+    },
+    {
+     "w": "crime.",
+     "start": 229.336,
+     "end": 229.79
+    },
+    {
+     "w": "Bebeu?",
+     "start": 229.872,
+     "end": 230.41
+    },
+    {
+     "w": "Não",
+     "start": 230.53,
+     "end": 230.762
+    },
+    {
+     "w": "dirige.",
+     "start": 230.808,
+     "end": 231.51
+    }
+   ],
+   "start": 222.301,
+   "end": 231.51
+  },
+  {
+   "id": "b8d",
+   "text": "Cinto é obrigatório pra todo mundo no carro. Criança menor de dez anos, que ainda não tem um metro e quarenta e cinco, vai no banco de trás, no dispositivo adequado.",
+   "words": [
+    {
+     "w": "Cinto",
+     "start": 231.596,
+     "end": 231.967
+    },
+    {
+     "w": "é",
+     "start": 232.002,
+     "end": 232.025
+    },
+    {
+     "w": "obrigatório",
+     "start": 232.06,
+     "end": 232.617
+    },
+    {
+     "w": "pra",
+     "start": 232.641,
+     "end": 232.745
+    },
+    {
+     "w": "todo",
+     "start": 232.792,
+     "end": 233.012
+    },
+    {
+     "w": "mundo",
+     "start": 233.059,
+     "end": 233.233
+    },
+    {
+     "w": "no",
+     "start": 233.268,
+     "end": 233.337
+    },
+    {
+     "w": "carro.",
+     "start": 233.372,
+     "end": 233.75
+    },
+    {
+     "w": "Criança",
+     "start": 233.782,
+     "end": 234.13
+    },
+    {
+     "w": "menor",
+     "start": 234.165,
+     "end": 234.362
+    },
+    {
+     "w": "de",
+     "start": 234.409,
+     "end": 234.467
+    },
+    {
+     "w": "dez",
+     "start": 234.525,
+     "end": 234.734
+    },
+    {
+     "w": "anos,",
+     "start": 234.838,
+     "end": 235.13
+    },
+    {
+     "w": "que",
+     "start": 235.153,
+     "end": 235.234
+    },
+    {
+     "w": "ainda",
+     "start": 235.269,
+     "end": 235.443
+    },
+    {
+     "w": "não",
+     "start": 235.478,
+     "end": 235.582
+    },
+    {
+     "w": "tem",
+     "start": 235.617,
+     "end": 235.71
+    },
+    {
+     "w": "um",
+     "start": 235.815,
+     "end": 235.884
+    },
+    {
+     "w": "metro",
+     "start": 235.931,
+     "end": 236.198
+    },
+    {
+     "w": "e",
+     "start": 236.221,
+     "end": 236.244
+    },
+    {
+     "w": "quarenta",
+     "start": 236.279,
+     "end": 236.569
+    },
+    {
+     "w": "e",
+     "start": 236.592,
+     "end": 236.627
+    },
+    {
+     "w": "cinco,",
+     "start": 236.662,
+     "end": 237.0
+    },
+    {
+     "w": "vai",
+     "start": 237.063,
+     "end": 237.202
+    },
+    {
+     "w": "no",
+     "start": 237.237,
+     "end": 237.295
+    },
+    {
+     "w": "banco",
+     "start": 237.33,
+     "end": 237.527
+    },
+    {
+     "w": "de",
+     "start": 237.562,
+     "end": 237.631
+    },
+    {
+     "w": "trás,",
+     "start": 237.666,
+     "end": 238.02
+    },
+    {
+     "w": "no",
+     "start": 238.062,
+     "end": 238.155
+    },
+    {
+     "w": "dispositivo",
+     "start": 238.201,
+     "end": 238.817
+    },
+    {
+     "w": "adequado.",
+     "start": 238.84,
+     "end": 239.34
+    }
+   ],
+   "start": 231.596,
+   "end": 239.34
+  },
+  {
+   "id": "b8e",
+   "text": "Na moto: capacete com viseira ou óculos de proteção, pro piloto e pro garupa. E farol aceso, de dia e de noite.",
+   "words": [
+    {
+     "w": "Na",
+     "start": 239.417,
+     "end": 239.545
+    },
+    {
+     "w": "moto:",
+     "start": 239.591,
+     "end": 239.96
+    },
+    {
+     "w": "capacete",
+     "start": 239.977,
+     "end": 240.419
+    },
+    {
+     "w": "com",
+     "start": 240.453,
+     "end": 240.546
+    },
+    {
+     "w": "viseira",
+     "start": 240.593,
+     "end": 241.011
+    },
+    {
+     "w": "ou",
+     "start": 241.127,
+     "end": 241.243
+    },
+    {
+     "w": "óculos",
+     "start": 241.313,
+     "end": 241.638
+    },
+    {
+     "w": "de",
+     "start": 241.661,
+     "end": 241.719
+    },
+    {
+     "w": "proteção,",
+     "start": 241.754,
+     "end": 242.26
+    },
+    {
+     "w": "pro",
+     "start": 242.277,
+     "end": 242.416
+    },
+    {
+     "w": "piloto",
+     "start": 242.451,
+     "end": 242.916
+    },
+    {
+     "w": "e",
+     "start": 242.951,
+     "end": 242.985
+    },
+    {
+     "w": "pro",
+     "start": 243.009,
+     "end": 243.125
+    },
+    {
+     "w": "garupa.",
+     "start": 243.16,
+     "end": 243.6
+    },
+    {
+     "w": "E",
+     "start": 243.645,
+     "end": 243.714
+    },
+    {
+     "w": "farol",
+     "start": 243.772,
+     "end": 244.062
+    },
+    {
+     "w": "aceso,",
+     "start": 244.121,
+     "end": 244.65
+    },
+    {
+     "w": "de",
+     "start": 244.702,
+     "end": 244.784
+    },
+    {
+     "w": "dia",
+     "start": 244.865,
+     "end": 245.155
+    },
+    {
+     "w": "e",
+     "start": 245.19,
+     "end": 245.299
+    },
+    {
+     "w": "de",
+     "start": 245.357,
+     "end": 245.427
+    },
+    {
+     "w": "noite.",
+     "start": 245.485,
+     "end": 245.92
+    }
+   ],
+   "start": 239.417,
+   "end": 245.92
+  },
+  {
+   "id": "b9a",
+   "text": "Direção defensiva é dirigir pra evitar acidente mesmo quando o outro erra. A base: conhecimento, atenção, previsão, decisão e habilidade.",
+   "words": [
+    {
+     "w": "Direção",
+     "start": 245.982,
+     "end": 246.341
+    },
+    {
+     "w": "defensiva",
+     "start": 246.365,
+     "end": 246.852
+    },
+    {
+     "w": "é",
+     "start": 246.887,
+     "end": 246.91
+    },
+    {
+     "w": "dirigir",
+     "start": 246.957,
+     "end": 247.375
+    },
+    {
+     "w": "pra",
+     "start": 247.421,
+     "end": 247.526
+    },
+    {
+     "w": "evitar",
+     "start": 247.549,
+     "end": 247.851
+    },
+    {
+     "w": "acidente",
+     "start": 247.886,
+     "end": 248.4
+    },
+    {
+     "w": "mesmo",
+     "start": 248.441,
+     "end": 248.824
+    },
+    {
+     "w": "quando",
+     "start": 248.859,
+     "end": 249.102
+    },
+    {
+     "w": "o",
+     "start": 249.172,
+     "end": 249.195
+    },
+    {
+     "w": "outro",
+     "start": 249.23,
+     "end": 249.486
+    },
+    {
+     "w": "erra.",
+     "start": 249.544,
+     "end": 249.83
+    },
+    {
+     "w": "A",
+     "start": 249.908,
+     "end": 249.978
+    },
+    {
+     "w": "base:",
+     "start": 250.059,
+     "end": 250.41
+    },
+    {
+     "w": "conhecimento,",
+     "start": 250.441,
+     "end": 251.19
+    },
+    {
+     "w": "atenção,",
+     "start": 251.228,
+     "end": 251.797
+    },
+    {
+     "w": "previsão,",
+     "start": 251.832,
+     "end": 252.308
+    },
+    {
+     "w": "decisão",
+     "start": 252.343,
+     "end": 252.737
+    },
+    {
+     "w": "e",
+     "start": 252.792,
+     "end": 252.896
+    },
+    {
+     "w": "habilidade.",
+     "start": 252.931,
+     "end": 253.56
+    }
+   ],
+   "start": 245.982,
+   "end": 253.56
+  },
+  {
+   "id": "b9b",
+   "text": "Dica de ouro: mantenha pelo menos dois segundos de distância do veículo da frente. Com chuva, aumente.",
+   "words": [
+    {
+     "w": "Dica",
+     "start": 253.629,
+     "end": 253.884
+    },
+    {
+     "w": "de",
+     "start": 253.919,
+     "end": 253.977
+    },
+    {
+     "w": "ouro:",
+     "start": 254.012,
+     "end": 254.25
+    },
+    {
+     "w": "mantenha",
+     "start": 254.298,
+     "end": 254.611
+    },
+    {
+     "w": "pelo",
+     "start": 254.646,
+     "end": 254.808
+    },
+    {
+     "w": "menos",
+     "start": 254.843,
+     "end": 255.052
+    },
+    {
+     "w": "dois",
+     "start": 255.099,
+     "end": 255.261
+    },
+    {
+     "w": "segundos",
+     "start": 255.284,
+     "end": 255.679
+    },
+    {
+     "w": "de",
+     "start": 255.714,
+     "end": 255.772
+    },
+    {
+     "w": "distância",
+     "start": 255.83,
+     "end": 256.213
+    },
+    {
+     "w": "do",
+     "start": 256.248,
+     "end": 256.318
+    },
+    {
+     "w": "veículo",
+     "start": 256.352,
+     "end": 256.643
+    },
+    {
+     "w": "da",
+     "start": 256.678,
+     "end": 256.747
+    },
+    {
+     "w": "frente.",
+     "start": 256.794,
+     "end": 257.13
+    },
+    {
+     "w": "Com",
+     "start": 257.185,
+     "end": 257.302
+    },
+    {
+     "w": "chuva,",
+     "start": 257.36,
+     "end": 257.66
+    },
+    {
+     "w": "aumente.",
+     "start": 257.727,
+     "end": 258.31
+    }
+   ],
+   "start": 253.629,
+   "end": 258.31
+  },
+  {
+   "id": "b9c",
+   "text": "Presenciou um acidente? Primeiro, sinalize o local. Depois, ligue cento e noventa e dois, o SAMU, ou cento e noventa e três, os Bombeiros. Não mova a vítima sem necessidade, e nunca tire o capacete de um motociclista ferido.",
+   "words": [
+    {
+     "w": "Presenciou",
+     "start": 258.375,
+     "end": 258.886
+    },
+    {
+     "w": "um",
+     "start": 258.921,
+     "end": 258.99
+    },
+    {
+     "w": "acidente?",
+     "start": 259.025,
+     "end": 259.55
+    },
+    {
+     "w": "Primeiro,",
+     "start": 259.618,
+     "end": 260.071
+    },
+    {
+     "w": "sinalize",
+     "start": 260.094,
+     "end": 260.523
+    },
+    {
+     "w": "o",
+     "start": 260.547,
+     "end": 260.57
+    },
+    {
+     "w": "local.",
+     "start": 260.605,
+     "end": 261.0
+    },
+    {
+     "w": "Depois,",
+     "start": 261.086,
+     "end": 261.585
+    },
+    {
+     "w": "ligue",
+     "start": 261.62,
+     "end": 261.817
+    },
+    {
+     "w": "cento",
+     "start": 261.875,
+     "end": 262.166
+    },
+    {
+     "w": "e",
+     "start": 262.2,
+     "end": 262.224
+    },
+    {
+     "w": "noventa",
+     "start": 262.258,
+     "end": 262.607
+    },
+    {
+     "w": "e",
+     "start": 262.63,
+     "end": 262.653
+    },
+    {
+     "w": "dois,",
+     "start": 262.688,
+     "end": 263.07
+    },
+    {
+     "w": "o",
+     "start": 263.102,
+     "end": 263.171
+    },
+    {
+     "w": "SAMU,",
+     "start": 263.229,
+     "end": 263.61
+    },
+    {
+     "w": "ou",
+     "start": 263.66,
+     "end": 263.788
+    },
+    {
+     "w": "cento",
+     "start": 263.822,
+     "end": 264.066
+    },
+    {
+     "w": "e",
+     "start": 264.089,
+     "end": 264.113
+    },
+    {
+     "w": "noventa",
+     "start": 264.148,
+     "end": 264.426
+    },
+    {
+     "w": "e",
+     "start": 264.449,
+     "end": 264.473
+    },
+    {
+     "w": "três,",
+     "start": 264.507,
+     "end": 264.833
+    },
+    {
+     "w": "os",
+     "start": 264.879,
+     "end": 265.018
+    },
+    {
+     "w": "Bombeiros.",
+     "start": 265.053,
+     "end": 265.6
+    },
+    {
+     "w": "Não",
+     "start": 265.667,
+     "end": 265.83
+    },
+    {
+     "w": "mova",
+     "start": 265.865,
+     "end": 266.12
+    },
+    {
+     "w": "a",
+     "start": 266.143,
+     "end": 266.167
+    },
+    {
+     "w": "vítima",
+     "start": 266.213,
+     "end": 266.515
+    },
+    {
+     "w": "sem",
+     "start": 266.55,
+     "end": 266.666
+    },
+    {
+     "w": "necessidade,",
+     "start": 266.701,
+     "end": 267.34
+    },
+    {
+     "w": "e",
+     "start": 267.34,
+     "end": 267.425
+    },
+    {
+     "w": "nunca",
+     "start": 267.529,
+     "end": 267.762
+    },
+    {
+     "w": "tire",
+     "start": 267.797,
+     "end": 267.959
+    },
+    {
+     "w": "o",
+     "start": 267.982,
+     "end": 268.005
+    },
+    {
+     "w": "capacete",
+     "start": 268.04,
+     "end": 268.551
+    },
+    {
+     "w": "de",
+     "start": 268.586,
+     "end": 268.656
+    },
+    {
+     "w": "um",
+     "start": 268.69,
+     "end": 268.749
+    },
+    {
+     "w": "motociclista",
+     "start": 268.783,
+     "end": 269.329
+    },
+    {
+     "w": "ferido.",
+     "start": 269.364,
+     "end": 269.79
+    }
+   ],
+   "start": 258.375,
+   "end": 269.79
+  },
+  {
+   "id": "q0",
+   "text": "Simulado! Cinco perguntas, responde rápido.",
+   "words": [
+    {
+     "w": "Simulado!",
+     "start": 269.889,
+     "end": 270.62
+    },
+    {
+     "w": "Cinco",
+     "start": 270.693,
+     "end": 270.948
+    },
+    {
+     "w": "perguntas,",
+     "start": 270.983,
+     "end": 271.459
+    },
+    {
+     "w": "responde",
+     "start": 271.482,
+     "end": 271.819
+    },
+    {
+     "w": "rápido.",
+     "start": 271.854,
+     "end": 272.26
+    }
+   ],
+   "start": 269.889,
+   "end": 272.26
+  },
+  {
+   "id": "q1",
+   "text": "Um: semáforo verde e agente mandando parar. Quem você obedece? O agente.",
+   "words": [
+    {
+     "w": "Um:",
+     "start": 272.341,
+     "end": 272.61
+    },
+    {
+     "w": "semáforo",
+     "start": 272.668,
+     "end": 273.19
+    },
+    {
+     "w": "verde",
+     "start": 273.248,
+     "end": 273.655
+    },
+    {
+     "w": "e",
+     "start": 273.68,
+     "end": 273.792
+    },
+    {
+     "w": "agente",
+     "start": 273.85,
+     "end": 274.222
+    },
+    {
+     "w": "mandando",
+     "start": 274.268,
+     "end": 274.628
+    },
+    {
+     "w": "parar.",
+     "start": 274.663,
+     "end": 275.01
+    },
+    {
+     "w": "Quem",
+     "start": 275.057,
+     "end": 275.208
+    },
+    {
+     "w": "você",
+     "start": 275.255,
+     "end": 275.417
+    },
+    {
+     "w": "obedece?",
+     "start": 275.452,
+     "end": 275.99
+    },
+    {
+     "w": "O",
+     "start": 276.071,
+     "end": 276.118
+    },
+    {
+     "w": "agente.",
+     "start": 276.222,
+     "end": 276.7
+    }
+   ],
+   "start": 272.341,
+   "end": 276.7
+  },
+  {
+   "id": "q2",
+   "text": "Dois: na permissão, duas infrações médias no ano. Ganha a definitiva? Não. É reincidente.",
+   "words": [
+    {
+     "w": "Dois:",
+     "start": 276.801,
+     "end": 277.21
+    },
+    {
+     "w": "na",
+     "start": 277.246,
+     "end": 277.328
+    },
+    {
+     "w": "permissão,",
+     "start": 277.386,
+     "end": 277.94
+    },
+    {
+     "w": "duas",
+     "start": 278.007,
+     "end": 278.227
+    },
+    {
+     "w": "infrações",
+     "start": 278.274,
+     "end": 278.669
+    },
+    {
+     "w": "médias",
+     "start": 278.715,
+     "end": 279.005
+    },
+    {
+     "w": "no",
+     "start": 279.04,
+     "end": 279.121
+    },
+    {
+     "w": "ano.",
+     "start": 279.191,
+     "end": 279.46
+    },
+    {
+     "w": "Ganha",
+     "start": 279.549,
+     "end": 279.735
+    },
+    {
+     "w": "a",
+     "start": 279.758,
+     "end": 279.781
+    },
+    {
+     "w": "definitiva?",
+     "start": 279.828,
+     "end": 280.502
+    },
+    {
+     "w": "Não.",
+     "start": 280.619,
+     "end": 280.955
+    },
+    {
+     "w": "É",
+     "start": 281.083,
+     "end": 281.153
+    },
+    {
+     "w": "reincidente.",
+     "start": 281.257,
+     "end": 281.91
+    }
+   ],
+   "start": 276.801,
+   "end": 281.91
+  },
+  {
+   "id": "q3",
+   "text": "Três: rua sem placa, via local. Qual o limite? Trinta quilômetros por hora.",
+   "words": [
+    {
+     "w": "Três:",
+     "start": 281.962,
+     "end": 282.39
+    },
+    {
+     "w": "rua",
+     "start": 282.424,
+     "end": 282.633
+    },
+    {
+     "w": "sem",
+     "start": 282.68,
+     "end": 282.819
+    },
+    {
+     "w": "placa,",
+     "start": 282.865,
+     "end": 283.248
+    },
+    {
+     "w": "via",
+     "start": 283.306,
+     "end": 283.469
+    },
+    {
+     "w": "local.",
+     "start": 283.515,
+     "end": 283.93
+    },
+    {
+     "w": "Qual",
+     "start": 283.997,
+     "end": 284.194
+    },
+    {
+     "w": "o",
+     "start": 284.217,
+     "end": 284.241
+    },
+    {
+     "w": "limite?",
+     "start": 284.287,
+     "end": 284.77
+    },
+    {
+     "w": "Trinta",
+     "start": 284.821,
+     "end": 285.1
+    },
+    {
+     "w": "quilômetros",
+     "start": 285.135,
+     "end": 285.553
+    },
+    {
+     "w": "por",
+     "start": 285.599,
+     "end": 285.727
+    },
+    {
+     "w": "hora.",
+     "start": 285.762,
+     "end": 286.01
+    }
+   ],
+   "start": 281.962,
+   "end": 286.01
+  },
+  {
+   "id": "q4",
+   "text": "Quatro: a erre seis A deixa parar pra desembarque? Deixa. Só não pode estacionar.",
+   "words": [
+    {
+     "w": "Quatro:",
+     "start": 286.28,
+     "end": 286.802
+    },
+    {
+     "w": "a",
+     "start": 286.93,
+     "end": 287.035
+    },
+    {
+     "w": "erre",
+     "start": 287.116,
+     "end": 287.348
+    },
+    {
+     "w": "seis",
+     "start": 287.429,
+     "end": 287.801
+    },
+    {
+     "w": "A",
+     "start": 288.08,
+     "end": 288.184
+    },
+    {
+     "w": "deixa",
+     "start": 288.254,
+     "end": 288.439
+    },
+    {
+     "w": "parar",
+     "start": 288.474,
+     "end": 288.73
+    },
+    {
+     "w": "pra",
+     "start": 288.765,
+     "end": 288.869
+    },
+    {
+     "w": "desembarque?",
+     "start": 288.904,
+     "end": 289.577
+    },
+    {
+     "w": "Deixa.",
+     "start": 289.786,
+     "end": 290.274
+    },
+    {
+     "w": "Só",
+     "start": 290.402,
+     "end": 290.518
+    },
+    {
+     "w": "não",
+     "start": 290.552,
+     "end": 290.645
+    },
+    {
+     "w": "pode",
+     "start": 290.68,
+     "end": 290.912
+    },
+    {
+     "w": "estacionar.",
+     "start": 290.936,
+     "end": 291.853
+    }
+   ],
+   "start": 286.28,
+   "end": 291.853
+  },
+  {
+   "id": "q5",
+   "text": "Cinco: cruzamento sem sinalização. A preferência é de quem? De quem vem pela direita.",
+   "words": [
+    {
+     "w": "Cinco:",
+     "start": 292.093,
+     "end": 292.5
+    },
+    {
+     "w": "cruzamento",
+     "start": 292.522,
+     "end": 293.044
+    },
+    {
+     "w": "sem",
+     "start": 293.079,
+     "end": 293.23
+    },
+    {
+     "w": "sinalização.",
+     "start": 293.265,
+     "end": 293.97
+    },
+    {
+     "w": "A",
+     "start": 294.03,
+     "end": 294.088
+    },
+    {
+     "w": "preferência",
+     "start": 294.135,
+     "end": 294.564
+    },
+    {
+     "w": "é",
+     "start": 294.646,
+     "end": 294.669
+    },
+    {
+     "w": "de",
+     "start": 294.704,
+     "end": 294.773
+    },
+    {
+     "w": "quem?",
+     "start": 294.808,
+     "end": 295.07
+    },
+    {
+     "w": "De",
+     "start": 295.133,
+     "end": 295.225
+    },
+    {
+     "w": "quem",
+     "start": 295.272,
+     "end": 295.423
+    },
+    {
+     "w": "vem",
+     "start": 295.469,
+     "end": 295.574
+    },
+    {
+     "w": "pela",
+     "start": 295.609,
+     "end": 295.759
+    },
+    {
+     "w": "direita.",
+     "start": 295.794,
+     "end": 296.22
+    }
+   ],
+   "start": 292.093,
+   "end": 296.22
+  },
+  {
+   "id": "b11",
+   "text": "Resumo: vermelho é ordem, amarelo é alerta, agente manda mais que semáforo, e um ano de permissão sem grave, sem gravíssima e sem repetir média. Salva esse vídeo pra revisar antes da prova, comenta qual parte mais te confundia, e segue pra mais aulas assim.",
+   "words": [
+    {
+     "w": "Resumo:",
+     "start": 296.295,
+     "end": 296.75
+    },
+    {
+     "w": "vermelho",
+     "start": 296.797,
+     "end": 297.192
+    },
+    {
+     "w": "é",
+     "start": 297.239,
+     "end": 297.285
+    },
+    {
+     "w": "ordem,",
+     "start": 297.355,
+     "end": 297.74
+    },
+    {
+     "w": "amarelo",
+     "start": 297.773,
+     "end": 298.249
+    },
+    {
+     "w": "é",
+     "start": 298.296,
+     "end": 298.319
+    },
+    {
+     "w": "alerta,",
+     "start": 298.354,
+     "end": 298.81
+    },
+    {
+     "w": "agente",
+     "start": 298.849,
+     "end": 299.174
+    },
+    {
+     "w": "manda",
+     "start": 299.22,
+     "end": 299.418
+    },
+    {
+     "w": "mais",
+     "start": 299.476,
+     "end": 299.743
+    },
+    {
+     "w": "que",
+     "start": 299.79,
+     "end": 299.871
+    },
+    {
+     "w": "semáforo,",
+     "start": 299.917,
+     "end": 300.43
+    },
+    {
+     "w": "e",
+     "start": 300.442,
+     "end": 300.546
+    },
+    {
+     "w": "um",
+     "start": 300.604,
+     "end": 300.744
+    },
+    {
+     "w": "ano",
+     "start": 300.802,
+     "end": 300.964
+    },
+    {
+     "w": "de",
+     "start": 300.999,
+     "end": 301.069
+    },
+    {
+     "w": "permissão",
+     "start": 301.104,
+     "end": 301.51
+    },
+    {
+     "w": "sem",
+     "start": 301.545,
+     "end": 301.731
+    },
+    {
+     "w": "grave,",
+     "start": 301.765,
+     "end": 302.23
+    },
+    {
+     "w": "sem",
+     "start": 302.265,
+     "end": 302.474
+    },
+    {
+     "w": "gravíssima",
+     "start": 302.508,
+     "end": 303.11
+    },
+    {
+     "w": "e",
+     "start": 303.11,
+     "end": 303.224
+    },
+    {
+     "w": "sem",
+     "start": 303.271,
+     "end": 303.399
+    },
+    {
+     "w": "repetir",
+     "start": 303.433,
+     "end": 303.735
+    },
+    {
+     "w": "média.",
+     "start": 303.77,
+     "end": 304.15
+    },
+    {
+     "w": "Salva",
+     "start": 304.238,
+     "end": 304.528
+    },
+    {
+     "w": "esse",
+     "start": 304.552,
+     "end": 304.679
+    },
+    {
+     "w": "vídeo",
+     "start": 304.726,
+     "end": 305.004
+    },
+    {
+     "w": "pra",
+     "start": 305.051,
+     "end": 305.155
+    },
+    {
+     "w": "revisar",
+     "start": 305.213,
+     "end": 305.655
+    },
+    {
+     "w": "antes",
+     "start": 305.689,
+     "end": 305.945
+    },
+    {
+     "w": "da",
+     "start": 305.98,
+     "end": 306.049
+    },
+    {
+     "w": "prova,",
+     "start": 306.096,
+     "end": 306.44
+    },
+    {
+     "w": "comenta",
+     "start": 306.467,
+     "end": 306.804
+    },
+    {
+     "w": "qual",
+     "start": 306.838,
+     "end": 306.978
+    },
+    {
+     "w": "parte",
+     "start": 307.036,
+     "end": 307.291
+    },
+    {
+     "w": "mais",
+     "start": 307.338,
+     "end": 307.512
+    },
+    {
+     "w": "te",
+     "start": 307.535,
+     "end": 307.593
+    },
+    {
+     "w": "confundia,",
+     "start": 307.64,
+     "end": 308.19
+    },
+    {
+     "w": "e",
+     "start": 308.201,
+     "end": 308.305
+    },
+    {
+     "w": "segue",
+     "start": 308.364,
+     "end": 308.584
+    },
+    {
+     "w": "pra",
+     "start": 308.619,
+     "end": 308.735
+    },
+    {
+     "w": "mais",
+     "start": 308.77,
+     "end": 308.967
+    },
+    {
+     "w": "aulas",
+     "start": 309.072,
+     "end": 309.316
+    },
+    {
+     "w": "assim.",
+     "start": 309.374,
+     "end": 309.884
+    }
+   ],
+   "start": 296.295,
+   "end": 309.884
+  }
+ ]
+}
