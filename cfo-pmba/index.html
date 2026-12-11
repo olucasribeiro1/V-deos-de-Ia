@@ -4,458 +4,175 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Curso CFO PMBA</title>
-<meta name="claude:search" content="Plataforma de estudo para o concurso de oficiais (CFO) da Polícia Militar da Bahia: raio-x do concurso, salários, etapas, plano de estudo por blocos, matérias com bizus e pegadinhas, banco de questões comentadas, redação e TAF. Visual de cursinho preparatório com navegação lateral, cores azul, vermelho e branco, progresso salvo no navegador.">
+<meta name="claude:search" content="Site de estudos para o concurso de oficiais (CFO) da Polícia Militar da Bahia: raio-x do concurso, inscrição, plano por blocos, matérias com bizus e pegadinhas, questões comentadas alternativa por alternativa, simulado cronometrado, gerador de questões com IA e de matemática, caderno de erros, flashcards e anotações. Visual de plataforma de cursinho com menu lateral nas cores azul, vermelho e branco.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0c1424);--soft:light-dark(#f2f5fb,#131e33);--line:light-dark(#d9e0ec,#25324d);
+--bg:light-dark(#ffffff,#0c1424);--soft:light-dark(#f2f5fb,#121d31);--line:light-dark(#d9e0ec,#25324d);
 --ink:light-dark(#111a2b,#eef2f9);--mute:light-dark(#4a5670,#a9b5cc);
---blue:#1d4fa0;--blue2:light-dark(#163d7c,#0a2350);--red:#c8102e;--khaki:light-dark(#e9dfc6,#3a3322);--khakiInk:light-dark(#4d4021,#eadfc2);
---ok:light-dark(#11713f,#5fd394);--bad:light-dark(#b3261e,#ff8a80)}
+--blue:#1d4fa0;--blue2:light-dark(#163d7c,#0a2350);--red:#c8102e;--khaki:light-dark(#efe6d0,#2f2a1c);--khakiInk:light-dark(#4d4021,#eadfc2);
+--ok:light-dark(#11713f,#5fd394);--okbg:light-dark(#e6f6ec,#0f2a1c);--bad:light-dark(#b3261e,#ff8a80);--badbg:light-dark(#fdecea,#2f1414);
+--yel:light-dark(#fff7d6,#2e2810);--yelb:light-dark(#f0d77a,#5a4b17);--pink:light-dark(#ffeef0,#2d1418);--pinkb:light-dark(#f3b6bd,#6a2430)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px}
+html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Saira Condensed",Impact,sans-serif;line-height:1.05;margin:0 0 .4em}
-h1{font-size:clamp(34px,6vw,54px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:23px}
+h1,h2,h3{font-family:"Saira Condensed",Impact,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.6vw,36px)}h3{font-size:22px}
 a{color:inherit}p{margin:.4em 0 .8em}
-button{font:inherit;cursor:pointer}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
-.top{position:sticky;top:0;z-index:5;background:var(--blue2);color:#fff;display:flex;align-items:center;gap:14px;padding:10px max(16px,3vw)}
-.top b{font-family:"Saira Condensed";font-size:22px;letter-spacing:.3px;white-space:nowrap}
-.top .star{width:26px;height:26px;flex:none}
-nav.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
-nav.tabs::-webkit-scrollbar{display:none}
-nav.tabs a{flex:none;text-decoration:none;color:#dbe6ff;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
-nav.tabs a:hover{background:#ffffff1a}
-nav.tabs a.on{background:#fff;color:var(--blue2)}
-.band{padding:clamp(26px,4vw,56px) max(16px,5vw)}
-.wrap{max-width:1240px;margin:0 auto}
+.app{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100%}
+aside{background:var(--blue2);color:#fff;position:sticky;top:0;height:100vh;overflow-y:auto;padding:16px 12px}
+.brand{display:flex;gap:10px;align-items:center;padding:6px 8px 16px}
+.brand b{font-family:"Saira Condensed";font-size:24px;line-height:1}
+.brand small{display:block;font-size:13px;color:#bcd0ff;font-family:Inter}
+aside nav a{display:flex;gap:10px;align-items:center;text-decoration:none;color:#dbe6ff;padding:10px 12px;border-radius:10px;font-weight:600;font-size:15px;min-height:44px}
+aside nav a:hover{background:#ffffff14}
+aside nav a.on{background:#fff;color:var(--blue2)}
+aside nav .grp{font-size:13px;color:#9fb6e6;padding:14px 12px 4px;font-weight:600}
+.sync{font-size:13px;color:#bcd0ff;padding:12px;border-top:1px solid #ffffff22;margin-top:12px}
+.mtop{display:none}
+main{min-width:0;overflow-x:clip}
+.band{padding:clamp(22px,3.4vw,48px) clamp(16px,4vw,48px)}
+.wrap{max-width:1100px;margin:0 auto}
 .hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:340px;height:340px;border-radius:50%;border:46px solid #ffffff12}
-.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;position:relative;z-index:1}
-.hero p{color:#e3ebff;font-size:17px;max-width:60ch}
-.flag{display:inline-flex;gap:8px;align-items:center;background:var(--red);color:#fff;font-weight:700;padding:6px 12px;border-radius:6px;font-size:14px;margin-bottom:14px}
-.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
-.kpi{background:#ffffff14;border-radius:12px;padding:12px}
-.kpi strong{display:block;font-family:"Saira Condensed";font-size:clamp(28px,4vw,38px);line-height:1}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:320px;height:320px;border-radius:50%;border:44px solid #ffffff12;pointer-events:none}
+.hero p{color:#e3ebff}
+.flag{display:inline-block;background:var(--red);color:#fff;font-weight:700;padding:5px 12px;border-radius:6px;font-size:14px;margin-bottom:12px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;position:relative;z-index:1}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.kpi{background:#ffffff16;border-radius:12px;padding:12px}
+.kpi strong{display:block;font-family:"Saira Condensed";font-size:clamp(26px,3.4vw,36px);line-height:1}
 .kpi span{font-size:13.5px;color:#dbe6ff}
 .panel{background:#fff;color:#111a2b;border-radius:16px;padding:18px;box-shadow:0 18px 40px #0a1c4a40}
-.panel h3{color:var(--blue2)}
-.stack-bar{display:flex;height:46px;border-radius:10px;overflow:hidden;margin:8px 0 12px}
-.stack-bar div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:14px}
+.panel h3{color:#163d7c}
+.sbar{display:flex;height:44px;border-radius:10px;overflow:hidden;margin:8px 0 12px}
+.sbar div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:14px}
 .legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;font-size:14.5px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-.view{display:none}.view.on{display:block}
-.soft{background:var(--soft)}
-.khaki{background:var(--khaki);color:var(--khakiInk)}
-.cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
-.cols3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.soft{background:var(--soft)}.khaki{background:var(--khaki);color:var(--khakiInk)}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px}
-.soft .card{background:var(--bg)}
 .card h3{margin-bottom:.3em}
+a.card{display:block;text-decoration:none}
+a.card:hover{border-color:var(--blue)}
 .note{font-size:14px;color:var(--mute)}
-.warn{border-left:5px solid var(--red);background:light-dark(#fff1f2,#2a1418);padding:12px 16px;border-radius:8px;margin:12px 0}
-.bizu{background:light-dark(#fff7d6,#2e2810);border:1px solid light-dark(#f0d77a,#5a4b17);border-radius:10px;padding:10px 14px;margin:10px 0 0}
-.bizu b:first-child,.pega b:first-child{font-family:"Saira Condensed";font-size:18px}
-.pega{background:light-dark(#ffeef0,#2d1418);border:1px solid light-dark(#f3b6bd,#6a2430);border-radius:10px;padding:10px 14px;margin:10px 0 0}
+.warn{border-left:5px solid var(--red);background:var(--pink);padding:12px 16px;border-radius:8px;margin:12px 0}
+.info{border-left:5px solid var(--blue);background:var(--soft);padding:12px 16px;border-radius:8px;margin:12px 0}
+.bizu{background:var(--yel);border:1px solid var(--yelb);border-radius:10px;padding:10px 14px;margin:10px 0 0}
+.pega{background:var(--pink);border:1px solid var(--pinkb);border-radius:10px;padding:10px 14px;margin:10px 0 0}
+.bizu>b:first-child,.pega>b:first-child{font-family:"Saira Condensed";font-size:18px;display:block}
 table{border-collapse:collapse;width:100%}
 th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 th{font-size:14px;color:var(--mute);font-weight:600}
 .scroll{overflow-x:auto}
 table.mini{font-size:15px;margin:6px 0}
-.rank{display:grid;gap:6px;margin:8px 0}
+.rank{display:grid;gap:7px;margin:8px 0}
 .rank .r{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:10px;align-items:center;font-size:15px}
-.rank .bar{height:10px;border-radius:6px;background:var(--line);overflow:hidden}
-.rank .bar i{display:block;height:100%;background:var(--red)}
+.bar{height:10px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--red)}
 .steps{display:grid;gap:12px;counter-reset:s}
-.step{display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;align-items:start}
-.step .n{counter-increment:s;width:54px;height:54px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-family:"Saira Condensed";font-size:24px}
+.step{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start}
+.step .n{counter-increment:s;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-family:"Saira Condensed";font-size:22px}
 .step .n::before{content:counter(s)}
+.step.ok .n{background:var(--ok)}.step.ok .n::before{content:"✓"}
+.step.wait .n{background:var(--line);color:var(--mute)}
 .tl{display:grid;gap:10px}
 .tl .row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px;padding:14px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
 .tl .row.now{border:2px solid var(--red)}
 .tl .when{font-family:"Saira Condensed";font-size:20px;color:var(--blue)}
 .tl .row.pos .when{color:var(--red)}
 .hours{display:grid;gap:8px}
-.hours .h{display:grid;grid-template-columns:150px minmax(0,1fr) 46px;gap:10px;align-items:center;font-size:15px}
+.hours .h{display:grid;grid-template-columns:140px minmax(0,1fr) 110px;gap:10px;align-items:center;font-size:15px}
 .hours .h .b{height:22px;border-radius:6px}
-.mats{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
-.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px;font-weight:600;font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:9px 15px;min-height:44px;font-weight:600;font-size:15px}
 .chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
-.topic{border:1px solid var(--line);border-radius:14px;margin:12px 0;background:var(--bg);overflow:hidden}
-.topic summary{list-style:none;display:flex;gap:12px;align-items:center;padding:14px 16px;cursor:pointer;font-weight:700;font-size:17px}
-.topic summary::-webkit-details-marker{display:none}
-.topic summary::after{content:"+";margin-left:auto;font-size:24px;color:var(--blue);line-height:1}
-.topic[open] summary::after{content:"–"}
-.topic .body{padding:0 16px 16px}
-.topic ul,.topic ol{padding-left:20px;margin:.3em 0}
-.topic li{margin:.25em 0}
-.done{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:600;font-size:15px;min-height:44px}
-.done input{width:22px;height:22px;accent-color:var(--ok)}
-.tick{width:22px;height:22px;border-radius:50%;flex:none;border:2px solid var(--line);display:grid;place-items:center;font-size:13px;color:#fff}
+.btn{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:11px 18px;min-height:44px;font-weight:700;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn.red{background:var(--red)}
+.btn.ghost{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.55;cursor:default}
+.row-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+input[type=text],input[type=search],input[type=number],select,textarea{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px;min-height:44px;width:100%}
+textarea{min-height:140px;resize:vertical;line-height:1.5}
+label.f{display:grid;gap:6px;font-weight:600;font-size:15px}
+.tick{width:22px;height:22px;border-radius:50%;flex:none;border:2px solid var(--line);display:inline-grid;place-items:center;font-size:13px;color:#fff;vertical-align:middle}
 .tick.ok{background:var(--ok);border-color:var(--ok)}
+.tlist a{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:12px;margin:8px 0;text-decoration:none;font-weight:600;background:var(--bg)}
+.tlist a:hover{border-color:var(--blue)}
+.tlist a span.q{margin-left:auto;font-size:13px;color:var(--mute);font-weight:500;white-space:nowrap}
+.crumb{font-size:14px;color:var(--mute);margin-bottom:10px}
+.crumb a{color:var(--blue)}
+.topic-body ul,.topic-body ol{padding-left:20px}
+.topic-body li{margin:.3em 0}
+.pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px}
 .prog{display:grid;gap:8px}
-.prog .p{display:grid;grid-template-columns:200px minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:15px}
-.prog .bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
-.prog .bar i{display:block;height:100%}
-.quiz{max-width:860px}
-.qhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
-.qcard{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,26px)}
-.qtag{display:inline-block;font-size:13px;font-weight:700;color:#fff;border-radius:6px;padding:3px 8px;margin-bottom:8px}
-.qe{font-size:17.5px;font-weight:600;margin:4px 0 14px}
-.alt{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;width:100%;text-align:left;background:var(--soft);color:var(--ink);border:2px solid transparent;border-radius:12px;padding:12px;margin:8px 0;min-height:44px;font-size:16px}
+.prog .p{display:grid;grid-template-columns:120px minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:15px}
+.prog .bar{height:12px}
+.qcard{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,24px)}
+.qtag{display:inline-block;font-size:13px;font-weight:700;color:#fff;border-radius:6px;padding:3px 8px;margin:0 6px 8px 0}
+.qe{font-size:17px;font-weight:600;margin:4px 0 12px;white-space:pre-line}
+.alt{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start;width:100%;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:12px;padding:11px 12px;margin:8px 0;min-height:44px;font-size:16px}
 .alt .l{width:30px;height:30px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-weight:700;border:1px solid var(--line)}
-.alt:hover{border-color:var(--blue)}
-.alt.right{border-color:var(--ok);background:light-dark(#e6f6ec,#0f2a1c)}
-.alt.wrong{border-color:var(--bad);background:light-dark(#fdecea,#2f1414)}
-.exp{margin-top:12px;padding:14px;border-radius:12px;background:light-dark(#eef3ff,#14213d);border:1px solid var(--line)}
-.btn{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:12px 18px;min-height:44px;font-weight:700}
-.btn.alt2{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
-.score{font-family:"Saira Condensed";font-size:22px}
-.big{font-family:"Saira Condensed";font-size:clamp(40px,6vw,64px);line-height:1;color:var(--blue)}
-.redflag{color:var(--red)}
+.alt:not(:disabled):hover{border-color:var(--blue)}
+.alt:disabled{cursor:default;color:inherit}
+.alt.right{border-color:var(--ok);background:var(--okbg)}
+.alt.wrong{border-color:var(--bad);background:var(--badbg)}
+.alt.picked{border-color:var(--blue)}
+.why{display:block;font-size:14.5px;margin-top:6px;color:var(--mute)}
+.alt.right .why{color:var(--ok)}.alt.wrong .why{color:var(--bad)}
+.verdict{font-family:"Saira Condensed";font-size:24px;margin:10px 0 4px}
+.verdict.ok{color:var(--ok)}.verdict.no{color:var(--bad)}
+.ai{background:var(--soft);border:1px dashed var(--blue);border-radius:12px;padding:12px 14px;margin-top:10px;white-space:pre-line}
+.big{font-family:"Saira Condensed";font-size:clamp(40px,6vw,60px);line-height:1;color:var(--blue)}
+.timer{font-family:"Saira Condensed";font-size:28px;color:var(--red)}
+.nlist{display:grid;gap:8px}
+.nitem{text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:12px 14px;width:100%}
+.nitem.on{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue) inset}
+.nitem b{display:block}
+.nitem span{font-size:13.5px;color:var(--mute)}
+.ngrid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px}
+.flash{min-height:240px;display:grid;place-items:center;text-align:center;border-radius:18px;padding:26px;background:var(--blue);color:#fff;font-size:19px;cursor:pointer;border:0;width:100%}
+.flash.back{background:var(--yel);color:var(--ink);border:1px solid var(--yelb);font-size:17px}
+.check{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.check input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--ok)}
+.empty{text-align:center;padding:34px 16px;color:var(--mute)}
+.spin{display:inline-block;width:18px;height:18px;border:3px solid #ffffff55;border-top-color:#fff;border-radius:50%;animation:sp 1s linear infinite;vertical-align:-3px}
+@keyframes sp{to{transform:rotate(360deg)}}
 footer{background:var(--blue2);color:#dbe6ff;font-size:14px}
-.src a{word-break:break-word}
-.printonly{display:none}
-@media(max-width:860px){.hero .grid{grid-template-columns:minmax(0,1fr)}.top b span{display:none}}
-@media(max-width:600px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi strong{font-size:26px}.tl .row{grid-template-columns:minmax(0,1fr)}.hours .h{grid-template-columns:110px minmax(0,1fr) 40px}.prog .p{grid-template-columns:130px minmax(0,1fr) 44px}.rank .r{grid-template-columns:minmax(0,1fr) 70px}.legend{grid-template-columns:minmax(0,1fr)}
-table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mute)}.stack td:empty{display:none}}
+@media(max-width:900px){
+ .app{grid-template-columns:minmax(0,1fr)}
+ aside{position:fixed;inset:0 auto 0 0;width:min(300px,86vw);z-index:20;transform:translateX(-105%);transition:transform .2s}
+ aside.open{transform:none;box-shadow:0 0 0 100vmax #0007}
+ .mtop{display:flex;position:sticky;top:0;z-index:10;background:var(--blue2);color:#fff;align-items:center;gap:12px;padding:8px 14px}
+ .mtop b{font-family:"Saira Condensed";font-size:22px}
+ .mtop button{background:none;border:0;color:#fff;width:44px;height:44px;display:grid;place-items:center}
+ .hgrid{grid-template-columns:minmax(0,1fr)}
+ .ngrid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .tl .row{grid-template-columns:minmax(0,1fr)}.hours .h{grid-template-columns:100px minmax(0,1fr) 92px;font-size:14px}.rank .r{grid-template-columns:minmax(0,1fr) 70px}.rank .r span{overflow-wrap:anywhere}.tlist a{overflow-wrap:anywhere}.legend{grid-template-columns:minmax(0,1fr)}
+ table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mute)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-body.printall .view{display:block}
-body.printall .topic,body.printall body{overflow:visible}
-body.printall{overflow:visible}
-body.printall .top,body.printall .noprint{display:none}
-body.printall .topic .sum{display:flex;gap:12px;align-items:center;padding:14px 16px;font-weight:700;font-size:17px}
-body.printall h1,body.printall h2,body.printall h3{break-after:avoid}
-body.printall .printonly{display:block}
-body.printall .view+.view{break-before:page}
-body.printall .card,body.printall .step,body.printall .tl .row,body.printall .bizu,body.printall .pega,body.printall .sum{break-inside:avoid}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top">
- <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.5l7.1-.6z"/><circle cx="12" cy="12" r="2.6" fill="#c8102e"/></svg>
- <b>CFO PMBA <span>· Curso completo</span></b>
- <nav class="tabs" id="tabs">
-  <a href="#inicio">Início</a><a href="#raio-x">Raio-X</a><a href="#plano">Plano de estudo</a><a href="#materias">Matérias e bizus</a><a href="#questoes">Questões</a><a href="#redacao">Redação</a><a href="#taf">TAF</a><a href="#fontes">Fontes</a>
- </nav>
-</header>
-
-<!-- ================= INÍCIO ================= -->
-<section class="view" id="v-inicio">
- <div class="band hero"><div class="wrap grid">
-  <div>
-   <span class="flag">Pré-edital · atualizado em 11/12/2026</span>
-   <h1>Oficial da PM da Bahia: o último CFO com nível médio</h1>
-   <p>Concurso <b>autorizado com 200 vagas</b> para o Curso de Formação de Oficiais. O edital é esperado entre <b>dez/2026 e fev/2027</b>. Pela Lei 14.751/2023, os Estados têm até dez/2029 para exigir nível superior no ingresso, e o oficialato de Estado-Maior passará a exigir Direito. A hora é agora.</p>
-   <div class="kpis">
-    <div class="kpi"><strong>200</strong><span>vagas autorizadas</span></div>
-    <div class="kpi"><strong>80 + 1</strong><span>questões + redação</span></div>
-    <div class="kpi"><strong>até R$ 17 mil</strong><span>Coronel, referência máxima</span></div>
-   </div>
-  </div>
-  <div class="panel">
-   <h3>Onde estão os pontos da prova</h3>
-   <div class="stack-bar" id="stack"></div>
-   <div class="legend" id="legend"></div>
-   <p class="note" style="color:#4a5670;margin-top:12px">Distribuição do último edital (CFOPM 2024, banca UNEB). Português, Direito e Humanas somam <b>75%</b> da prova objetiva.</p>
-  </div>
- </div></div>
-
- <div class="band soft"><div class="wrap">
-  <h2>Seu painel</h2>
-  <div class="cols2">
-   <div class="card"><h3>Tópicos dominados</h3><div class="prog" id="prog"></div><p class="note">Marque "Dominei" em cada tópico da aba Matérias. O progresso fica salvo neste navegador.</p></div>
-   <div class="card"><h3>Desempenho nas questões</h3><div id="qstats"></div><p class="note">Meta antes da prova: <b>80% de acertos</b> em Português e Direito.</p></div>
-  </div>
- </div></div>
-
- <div class="band"><div class="wrap">
-  <h2>Como usar este curso</h2>
-  <div class="steps">
-   <div class="step"><div class="n"></div><div><b>Leia o Raio-X</b> para entender vagas, salário, etapas e o peso de cada matéria.</div></div>
-   <div class="step"><div class="n"></div><div><b>Siga o Plano de estudo</b> por blocos. Hoje você está no <b>Bloco 0</b> (diagnóstico).</div></div>
-   <div class="step"><div class="n"></div><div><b>Estude pelas Matérias</b>, na ordem do que mais cai. Cada tópico traz explicação, bizu e pegadinha da banca.</div></div>
-   <div class="step"><div class="n"></div><div><b>Faça Questões</b> todo dia e refaça as que errou. Escreva uma <b>Redação</b> por semana e treine o <b>TAF</b> desde já, porque agora tem natação e circuito.</div></div>
-  </div>
- </div></div>
-</section>
-
-<!-- ================= RAIO-X ================= -->
-<section class="view" id="v-raio-x">
- <div class="band"><div class="wrap">
-  <h1>Raio-X do concurso CFO PMBA</h1>
-  <p class="note">Base: autorização de jun/2026 e último edital (DOE de 29/11/2024, banca UNEB, prova em 16/02/2025). Quando o novo edital sair, esta página deve ser revista.</p>
-  <div class="warn"><b>Situação em 11/12/2026:</b> concurso <b>autorizado</b> com 2.700 vagas no total: <b>2.500 de Soldado e 200 do CFO</b>. A banca <b>ainda não foi definida</b>; a UNEB organizou os dois últimos CFOs. O comandante-geral falou em edital até dez/2026 e o governador, até fev/2027. No último ciclo, a prova veio <b>cerca de 2,5 meses depois do edital</b>. Previsão de prova: <b>mar a mai/2027</b>.</div>
-
-  <div class="cols3" style="margin-top:18px">
-   <div class="card"><h3>Último edital (2024)</h3><ul><li>100 vagas, em ampla concorrência e reserva para candidatos negros (30%)</li><li>Taxa: R$ 150</li><li>Inscrições: 05/12/2024 a 05/01/2025</li><li>Prova: 16/02/2025, com 5 horas de duração</li><li>Banca: UNEB</li></ul></div>
-   <div class="card"><h3>Requisitos (edital anterior)</h3><ul><li>Ensino médio completo, comprovado na matrícula</li><li>Idade de <b>18 a 30 anos</b></li><li>Altura mínima (descalço): <b>1,60 m (homens) e 1,55 m (mulheres)</b></li><li>CNH categoria <b>B</b></li><li>Ser brasileiro, estar em dia com as obrigações eleitorais e militares e ter idoneidade moral</li></ul></div>
-   <div class="card"><h3>O novo concurso</h3><ul><li><b>200 vagas</b>, o dobro do anterior</li><li>Banca: a definir</li><li>Novo TAF com 6 provas (natação e circuito)</li><li>Exigência provável: <b>nível médio</b>, possivelmente pela última vez</li></ul></div>
-  </div>
- </div></div>
-
- <div class="band soft"><div class="wrap">
-  <h2>Etapas</h2>
-  <div class="steps">
-   <div class="step"><div class="n"></div><div><b>Provas de Conhecimentos</b>: prova objetiva com 80 questões de 5 alternativas e redação, no mesmo dia. Eliminatória e classificatória.</div></div>
-   <div class="step"><div class="n"></div><div><b>Exame médico-odontológico</b>. Eliminatório.</div></div>
-   <div class="step"><div class="n"></div><div><b>Avaliação física (TAF)</b>: agora com 6 provas em 2 dias. Eliminatória. Veja a aba TAF.</div></div>
-   <div class="step"><div class="n"></div><div><b>Investigação social e exame documental</b>. Eliminatórios. A avaliação psicológica deve ser conferida no novo edital.</div></div>
-   <div class="step"><div class="n"></div><div><b>Matrícula no CFO</b>, curso de 3 anos na Academia de Polícia Militar, em Salvador. O aluno é <b>remunerado desde o 1º ano</b>.</div></div>
-  </div>
- </div></div>
-
- <div class="band"><div class="wrap">
-  <h2>A prova objetiva</h2>
-  <div class="scroll"><table class="stack">
-   <thead><tr><th>Disciplina</th><th>Questões</th><th>% da objetiva</th><th>Na prova de 2025</th></tr></thead>
-   <tbody id="tabdist"></tbody>
-  </table></div>
-  <p class="note">Coluna "Na prova de 2025": levantamento de terceiros (QConcursos e cursinhos), não é dado oficial. Em Direito, Penal Militar teve cerca de 8 das 20 questões, segundo esse levantamento.</p>
-  <div class="cols2" style="margin-top:14px">
-   <div class="card"><h3>Redação</h3><p>Dissertativa, <b>20 a 30 linhas</b>, nota de 0 a 100. Elimina quem tirar <b>menos de 50</b>. Só é corrigida para quem passa na objetiva. Temas de 2025: <i>tecnologia na segurança pública</i> e <i>fake news em emergências</i>.</p></div>
-   <div class="card"><h3>Estilo da UNEB</h3><ul><li>Textos longos em Português, com <b>muita interpretação</b> (cerca de 1/3 das questões da matéria).</li><li>Matemática <b>direta e curta</b>.</li><li>Valoriza muito a <b>História e a Geografia da Bahia</b>.</li><li>Em Direito, cobra a letra da lei com casos práticos de policiamento.</li></ul></div>
-  </div>
- </div></div>
-
- <div class="band khaki"><div class="wrap">
-  <h2>Carreira e salários (2026)</h2>
-  <p>A remuneração na PMBA é <b>soldo + GAP</b> (Gratificação de Atividade Policial), que sobe de referência (I a V) ao longo da carreira (Lei estadual 14.890/2025). Os valores vêm de sites de concursos, não da tabela oficial da SAEB.</p>
-  <div class="hours" id="sal" style="margin-top:14px"></div>
-  <p class="note" style="color:inherit;opacity:.85;margin-top:10px">Aluno-Oficial: valores do edital de 2024. Aspirante: projeção de 2026 (soldo R$ 1.772,26 + GAP R$ 2.289,28). Tenente a Coronel: soldo + GAP na referência I. O Coronel chega a cerca de R$ 17,4 mil na referência V. Não encontrei um valor confiável para o 2º Tenente; ele fica entre o Aspirante e o 1º Tenente.</p>
-  <div class="cols3" style="margin-top:14px">
-   <div class="card"><h3>Hierarquia dos oficiais</h3><p>Aluno-Oficial → Aspirante-a-Oficial → <b>2º Ten → 1º Ten</b> (subalternos) → <b>Capitão</b> (intermediário) → <b>Major → Ten-Coronel → Coronel</b> (superiores).</p></div>
-   <div class="card"><h3>O que o oficial faz</h3><p>Comanda pelotões, companhias e batalhões, planeja operações, conduz processos administrativos e IPMs. Na carreira, pode chegar a comandante de unidade e a Comandante-Geral.</p></div>
-   <div class="card"><h3>Por que pode ser o último com nível médio</h3><p>A <b>Lei 14.751/2023</b> exige nível superior no ingresso, com prazo até dez/2029, e <b>bacharelado em Direito</b> para o Quadro de Oficiais de Estado-Maior. A Bahia precisa adaptar sua lei.</p></div>
-  </div>
- </div></div>
-</section>
-
-<!-- ================= PLANO ================= -->
-<section class="view" id="v-plano">
- <div class="band"><div class="wrap">
-  <h1>Plano de estudo até a prova</h1>
-  <p>O plano é organizado em <b>blocos</b>. No pré-edital você constrói a base pelo que mais cai. Quando o edital sair, passa para o modo pós-edital, com verticalização, questões da banca e simulados. O ritmo de referência é de <b>20 horas por semana</b>; se tiver mais tempo, aumente na mesma proporção.</p>
-  <div class="tl" id="tl" style="margin-top:16px"></div>
- </div></div>
- <div class="band soft"><div class="wrap cols2">
-  <div>
-   <h2>Ciclo semanal (20 h)</h2>
-   <p class="note">As horas seguem o peso de cada matéria e a dificuldade. Estude em ciclo: quando terminar uma matéria, passe para a próxima, sem dia fixo.</p>
-   <div class="hours" id="horas"></div>
-  </div>
-  <div>
-   <h2>Rotina de um dia</h2>
-   <div class="steps">
-    <div class="step"><div class="n"></div><div><b>15 min de revisão</b> do que estudou ontem (revisão de 24 h).</div></div>
-    <div class="step"><div class="n"></div><div><b>Teoria de 1 tópico</b> (50 min), usando os bizus desta plataforma.</div></div>
-    <div class="step"><div class="n"></div><div><b>Questões do mesmo tópico</b> (40 min). Anote cada erro num caderno de erros.</div></div>
-    <div class="step"><div class="n"></div><div><b>Lei seca</b> (20 min): CF, CPM, Estatuto da PMBA.</div></div>
-    <div class="step"><div class="n"></div><div><b>Treino físico</b> conforme a aba TAF.</div></div>
-   </div>
-   <div class="bizu"><b>Bizu de revisão:</b> revise cada assunto em <b>24 horas, 7 dias e 30 dias</b>. O caderno de erros é a sua apostila da reta final.</div>
-  </div>
- </div></div>
-</section>
-
-<!-- ================= MATÉRIAS ================= -->
-<section class="view" id="v-materias">
- <div class="band"><div class="wrap">
-  <h1>Matérias, o que mais cai e bizus</h1>
-  <p class="note">Escolha a matéria. O ranking mostra a incidência do tema; quanto maior a barra, mais tempo ele merece. Abra cada tópico, estude e marque "Dominei".</p>
-  <div class="mats noprint" id="matChips"></div>
-  <div id="matBody"></div>
- </div></div>
-</section>
-
-<!-- ================= QUESTÕES ================= -->
-<section class="view" id="v-questoes">
- <div class="band"><div class="wrap quiz">
-  <h1>Banco de questões comentadas</h1>
-  <p class="note">Questões inéditas no estilo UNEB (5 alternativas), escritas para este curso com a legislação atualizada (Lei 14.688/2023, Lei 14.751/2023, Lei 14.230/2021, Lei 14.532/2023). Responda e leia o comentário de cada uma.</p>
-  <div class="mats noprint" id="qChips"></div>
-  <div class="qhead noprint"><span class="score" id="qScore"></span><span><button class="btn alt2" id="qWrong">Refazer erradas</button> <button class="btn alt2" id="qReset">Zerar</button></span></div>
-  <div id="qBox"></div>
-  <div class="printonly" id="qPrint"></div>
- </div></div>
-</section>
-
-<!-- ================= REDAÇÃO ================= -->
-<section class="view" id="v-redacao">
- <div class="band"><div class="wrap">
-  <h1>Redação: nota mínima de 50 de 100</h1>
-  <p id="redRegras"></p>
-  <div class="cols2" style="margin-top:12px">
-   <div class="card"><h3>Estrutura de 4 parágrafos</h3><div class="steps" id="redEst"></div></div>
-   <div class="card"><h3>Temas cobrados e temas prováveis</h3><p><b>Temas de 2025:</b></p><ul id="red25"></ul><p><b>Temas prováveis em 2027:</b></p><ul id="redProv"></ul></div>
-  </div>
- </div></div>
- <div class="band soft"><div class="wrap cols2">
-  <div class="card"><h3>Repertório que serve para quase tudo</h3><ul id="redRep"></ul></div>
-  <div class="card"><h3>Bizus de nota</h3><ul id="redBiz"></ul></div>
- </div></div>
-</section>
-
-<!-- ================= TAF ================= -->
-<section class="view" id="v-taf">
- <div class="band"><div class="wrap">
-  <h1>TAF: o novo teste de 6 provas</h1>
-  <div class="warn" id="tafAviso"></div>
-  <div class="scroll"><table class="stack"><thead><tr><th>Prova</th><th>Homens</th><th>Mulheres</th><th>Dia</th></tr></thead><tbody id="tafTab"></tbody></table></div>
-  <div class="cols2" style="margin-top:16px">
-   <div class="card"><h3>Regras importantes</h3><ul id="tafReg"></ul></div>
-   <div class="card"><h3>Treino de 12 semanas</h3><div class="steps" id="tafTreino"></div><div class="bizu"><b>Bizu:</b> se você não sabe nadar bem, <b>matricule-se na natação já</b>. Natação não se resolve em 4 semanas e agora elimina.</div></div>
-  </div>
- </div></div>
-</section>
-
-<!-- ================= FONTES ================= -->
-<section class="view" id="v-fontes">
- <div class="band"><div class="wrap src">
-  <h1>Fontes e transparência</h1>
-  <p>Este curso foi montado com pesquisa em notícias e cursinhos de dezembro de 2026. Não foi possível abrir diretamente o PDF do edital no site da UNEB, então o conteúdo programático segue os trechos do edital de 2024 encontrados e a experiência das provas. <b>Quando o novo edital sair, confira cada tópico contra o Anexo de conteúdos.</b> As questões do banco são inéditas, escritas para treino, e não reproduzem provas reais.</p>
-  <ul id="srcList"></ul>
- </div></div>
-</section>
-
-<footer class="band"><div class="wrap">Curso CFO PMBA, pré-edital. Material de estudo independente, sem vínculo com a PMBA ou com a banca.</div></footer>
-
+<div class="mtop"><button id="menuBtn" aria-label="Abrir menu"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button><b>CFO PMBA</b></div>
+<div class="app">
+ <aside id="side">
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7-6.3-3.9-6.3 3.9 1.7-7L2 9.5l7.1-.6z"/><circle cx="12" cy="12" r="2.6" fill="#c8102e"/></svg><div><b>CFO PMBA</b><small>Plataforma de estudos</small></div></div>
+  <nav id="nav"></nav>
+  <div class="sync" id="sync">Salvando neste navegador</div>
+ </aside>
+ <main id="main"><div class="band"><div class="wrap"><h1>Carregando a plataforma…</h1><p>Se esta mensagem não sumir, recarregue a página.</p></div></div></main>
+</div>
 <script src="conteudo.js"></script>
 <script src="questoes.js"></script>
-<script>
-{
-const $=s=>document.querySelector(s);
-const M=window.MATERIAS,Q=window.QUESTOES,R=window.REDACAO,T=window.TAF;
-const store={get(k,d){try{return JSON.parse(localStorage.getItem('cfo_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('cfo_'+k,JSON.stringify(v))}catch(e){}}};
-let done=store.get('done',{}),ans=store.get('ans',{});
-const cor=id=>M.find(m=>m.id===id).cor;
-const nomeCurto={port:'Português',dir:'Direito',hum:'Humanas',mat:'Matemática',ing:'Inglês',inf:'Informática'};
-
-/* Distribuição */
-const real={port:'≈17 de Português',dir:'≈8 de Penal Militar + demais ramos',hum:'≈8 de História + Geografia',mat:'Estatística, trigonometria, sistemas',ing:'Interpretação',inf:'Segurança, ferramentas'};
-$('#stack').innerHTML=M.map(m=>`<div style="width:${m.q/80*100}%;background:${m.cor}" title="${m.nome}">${m.q}</div>`).join('');
-$('#legend').innerHTML=M.map(m=>`<span><i style="background:${m.cor}"></i>${nomeCurto[m.id]}: <b>${m.q}</b></span>`).join('');
-$('#tabdist').innerHTML=M.map(m=>`<tr><td><b>${m.nome}</b></td><td>${m.q}</td><td>${Math.round(m.q/80*100)}%</td><td>${real[m.id]}</td></tr>`).join('')+'<tr><td><b>Total</b></td><td><b>80</b></td><td>100%</td><td>+ redação (0 a 100)</td></tr>';
-
-/* Salários */
-const sal=[['Aluno-Oficial 1º ano',2630.83],['Aluno-Oficial 3º ano',3507.78],['Aspirante (proj.)',4061.54],['1º Tenente',6131.35],['Capitão',8468.12],['Major',9326.98],['Coronel (ref. I)',11190.50],['Coronel (ref. V)',17395.31]];
-const fmt=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
-$('#sal').innerHTML=sal.map(([n,v])=>`<div class="h" style="grid-template-columns:150px minmax(0,1fr) 110px"><span>${n}</span><div class="b" style="width:${v/17395.31*100}%;background:var(--blue)"></div><b>${fmt(v)}</b></div>`).join('');
-
-/* Plano */
-const tl=[
- ['12 a 20/dez','Bloco 0 · Diagnóstico',false,'Leia o Raio-X, monte sua rotina e resolva <b>todas as questões do banco</b> sem estudar, para medir o ponto de partida. Comece o treino físico e a natação.'],
- ['21/dez a 17/jan','Bloco 1 · Fundação',false,'<b>Português</b>: interpretação, conectivos, concordância. <b>Direito</b>: CF arts. 5º, 37, 42 e 144. <b>Matemática</b>: porcentagem, regra de três, funções. <b>Informática</b>: segurança. Primeira redação.'],
- ['18/jan a 14/fev','Bloco 2 · Núcleo duro',false,'<b>Direito Penal Militar</b> completo (art. 9º, Lei 13.491/2017, Lei 14.688/2023, crimes em espécie). <b>Direitos Humanos</b> (tortura, abuso de autoridade, uso da força). <b>História da Bahia</b>. Trigonometria e estatística. Inglês.'],
- ['15/fev até o edital','Bloco 3 · Expansão',false,'<b>Estatuto PMBA</b> (Lei 7.990/2001, arts. 1º a 92) e <b>Lei 14.751/2023</b>. Direito Administrativo, Penal e Processo Penal. Geografia da Bahia e do Brasil, História do Brasil e Geral. Sistemas, combinatória e geometria. Crase, regência, pontuação, colocação.'],
- ['Edital + 2 semanas','Pós-edital A · Verticalizar',true,'Compare o edital novo com esta plataforma, marque o que entrou e o que saiu, ajuste o peso das matérias e estude a banca escolhida.'],
- ['Edital + 3 a 8 semanas','Pós-edital B · Questões e simulados',true,'60% do tempo em <b>questões da banca</b>, <b>1 simulado completo por semana</b> (5 h, 80 questões + redação) e 2 redações por semana. Revise o caderno de erros.'],
- ['Últimos 15 dias','Reta final',true,'Só revisão: bizus, lei seca, caderno de erros e 2 simulados. Durma bem, ajuste o horário do corpo ao da prova e não comece assunto novo.']
-];
-$('#tl').innerHTML=tl.map((r,i)=>`<div class="row ${r[2]?'pos':''} ${i===0?'now':''}"><div><div class="when">${r[0]}</div><b>${r[1]}</b>${i===0?'<div class="note redflag">Você está aqui</div>':''}</div><div>${r[3]}</div></div>`).join('');
-const horas=[['port',5],['dir',6],['hum',4],['mat',3],['ing',1],['inf',1]];
-$('#horas').innerHTML=horas.map(([id,h])=>`<div class="h"><span>${nomeCurto[id]}</span><div class="b" style="width:${h/6*100}%;background:${cor(id)}"></div><b>${h} h</b></div>`).join('')+'<p class="note">+ 1 redação por semana (cerca de 1 h)</p>';
-
-/* Matérias */
-let matAtual=store.get('mat','dir');
-function renderMat(){
- $('#matChips').innerHTML=M.map(m=>`<button class="chip ${m.id===matAtual?'on':''}" data-m="${m.id}">${nomeCurto[m.id]} · ${m.q}q</button>`).join('');
- const lista=document.body.classList.contains('printall')?M:[M.find(m=>m.id===matAtual)];
- $('#matBody').innerHTML=lista.map(m=>`
-  <div class="card" style="border-top:6px solid ${m.cor};margin-bottom:18px">
-   <h2 style="color:${m.cor}">${m.nome} <span class="note" style="font-family:Inter;font-size:16px">· ${m.q} questões</span></h2>
-   <p>${m.resumo}</p>
-   <h3>O que mais cai</h3>
-   <div class="rank">${m.incid.map(([t,n])=>`<div class="r"><span>${t}</span><div class="bar"><i style="width:${n*20}%"></i></div></div>`).join('')}</div>
-  </div>
-  ${m.topicos.map((t,i)=>{const k=m.id+i;const P=document.body.classList.contains('printall');return `<${P?'div':'details'} class="topic"><${P?'div class="sum"':'summary'}><span class="tick ${done[k]?'ok':''}">${done[k]?'✓':''}</span>${t.t}</${P?'div':'summary'}><div class="body">${t.txt}${t.bizu?`<div class="bizu"><b>Bizu</b><br>${t.bizu}</div>`:''}${t.pega?`<div class="pega"><b>Pegadinha da banca</b><br>${t.pega}</div>`:''}<label class="done noprint"><input type="checkbox" data-k="${k}" ${done[k]?'checked':''}> Dominei este tópico</label></div></${P?'div':'details'}>`}).join('')}`).join('');
-}
-$('#matChips').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;matAtual=b.dataset.m;store.set('mat',matAtual);renderMat()});
-$('#matBody').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;store.set('done',done);const tk=e.target.closest('.topic').querySelector('.tick');tk.className='tick '+(done[k]?'ok':'');tk.textContent=done[k]?'✓':'';renderPainel()});
-
-/* Questões */
-let qFiltro='todas',qModo='normal',qIdx=0;
-let wrongSet=[];
-const lista=()=>Q.map((q,i)=>({...q,i})).filter(q=>(qFiltro==='todas'||q.m===qFiltro)&&(qModo==='normal'||wrongSet.includes(q.i)));
-function renderQ(){
- $('#qChips').innerHTML=[['todas','Todas']].concat(M.map(m=>[m.id,nomeCurto[m.id]])).map(([id,n])=>`<button class="chip ${id===qFiltro?'on':''}" data-f="${id}">${n} (${id==='todas'?Q.length:Q.filter(q=>q.m===id).length})</button>`).join('');
- const L=lista();const feitas=L.filter(q=>q.i in ans).length,cert=L.filter(q=>ans[q.i]===true).length;
- $('#qScore').textContent=`${cert}/${feitas} acertos · ${L.length} questões${qModo==='erradas'?' (só as erradas)':''}`;
- if(!L.length){$('#qBox').innerHTML='<div class="qcard"><p>Nenhuma questão aqui. '+(qModo==='erradas'?'Você não tem erros nesta matéria.':'')+'</p><button class="btn" id="qBack">Ver todas</button></div>';return}
- if(qIdx>=L.length)qIdx=0;
- const q=L[qIdx],res=ans[q.i],m=M.find(x=>x.id===q.m);
- $('#qBox').innerHTML=`<div class="qcard"><span class="qtag" style="background:${m.cor}">${nomeCurto[q.m]}</span> <span class="note">Questão ${qIdx+1} de ${L.length}</span>
- <p class="qe">${q.e}</p>${q.a.map((a,j)=>{let c='';if(q.i in ans){if(j===q.c)c='right';else if(j===store.get('pick',{})[q.i])c='wrong'}return `<button class="alt ${c}" data-j="${j}" ${q.i in ans?'disabled':''}><span class="l">${'ABCDE'[j]}</span><span>${a}</span></button>`}).join('')}
- ${q.i in ans?`<div class="exp"><b class="${res?'':'redflag'}">${res?'Acertou!':'Errou. Gabarito: '+'ABCDE'[q.c]}</b><br>${q.x}</div>`:''}
- <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><button class="btn alt2" id="qPrev">Anterior</button><button class="btn" id="qNext">Próxima</button></div></div>`;
-}
-$('#qBox').addEventListener('click',e=>{
- const L=lista();const q=L[qIdx];
- const a=e.target.closest('.alt');
- if(a&&q&&!(q.i in ans)){const j=+a.dataset.j;ans[q.i]=j===q.c;const p=store.get('pick',{});p[q.i]=j;store.set('pick',p);store.set('ans',ans);renderQ();renderPainel();return}
- if(e.target.id==='qNext'){qIdx=(qIdx+1)%L.length;renderQ()}
- if(e.target.id==='qPrev'){qIdx=(qIdx-1+L.length)%L.length;renderQ()}
- if(e.target.id==='qBack'){qModo='normal';qFiltro='todas';qIdx=0;renderQ()}
-});
-$('#qChips').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;qFiltro=b.dataset.f;qIdx=0;renderQ()});
-$('#qWrong').addEventListener('click',()=>{
- if(qModo==='normal'){wrongSet=Object.keys(ans).filter(k=>ans[k]===false).map(Number);wrongSet.forEach(i=>delete ans[i]);store.set('ans',ans);qModo='erradas'}else{qModo='normal'}
- $('#qWrong').textContent=qModo==='erradas'?'Ver todas':'Refazer erradas';qIdx=0;renderQ();renderPainel()});
-$('#qReset').addEventListener('click',()=>{ans={};wrongSet=[];store.set('ans',ans);store.set('pick',{});qIdx=0;renderQ();renderPainel()});
-
-/* Painel */
-function renderPainel(){
- $('#prog').innerHTML=M.map(m=>{const t=m.topicos.length,d=m.topicos.filter((_,i)=>done[m.id+i]).length;return `<div class="p"><span>${nomeCurto[m.id]}</span><div class="bar"><i style="width:${d/t*100}%;background:${m.cor}"></i></div><b>${d}/${t}</b></div>`}).join('');
- $('#qstats').innerHTML='<div class="prog">'+M.map(m=>{const qs=Q.map((q,i)=>({...q,i})).filter(q=>q.m===m.id),f=qs.filter(q=>q.i in ans).length,c=qs.filter(q=>ans[q.i]===true).length;const pct=f?Math.round(c/f*100):0;return `<div class="p"><span>${nomeCurto[m.id]}</span><div class="bar"><i style="width:${pct}%;background:${pct>=80?'var(--ok)':m.cor}"></i></div><b>${f?pct+'%':'–'}</b></div>`}).join('')+'</div>';
-}
-
-/* Redação e TAF */
-$('#redRegras').innerHTML=R.regras;
-$('#redEst').innerHTML=R.estrutura.map(([a,b])=>`<div class="step"><div class="n"></div><div><b>${a}</b><br>${b}</div></div>`).join('');
-$('#red25').innerHTML=R.temas2025.map(t=>`<li>${t}</li>`).join('');
-$('#redProv').innerHTML=R.provaveis.map(t=>`<li>${t}</li>`).join('');
-$('#redRep').innerHTML=R.repertorio.map(t=>`<li>${t}</li>`).join('');
-$('#redBiz').innerHTML=R.bizus.map(t=>`<li>${t}</li>`).join('');
-$('#tafAviso').innerHTML=T.aviso;
-$('#tafTab').innerHTML=T.provas.map(p=>`<tr><td><b>${p[0]}</b></td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3]}</td></tr>`).join('');
-$('#tafReg').innerHTML=T.regras.map(t=>`<li>${t}</li>`).join('');
-$('#tafTreino').innerHTML=T.treino.map(([a,b])=>`<div class="step"><div class="n"></div><div><b>${a}</b><br>${b}</div></div>`).join('');
-
-/* Fontes */
-const src=[
- ['Gran Cursos: PM BA Oficial, 200 vagas e edital','https://blog.grancursosonline.com.br/concurso-pm-ba-oficial/'],
- ['Gran Cursos: PM BA, 2.700 vagas autorizadas','https://blog.grancursosonline.com.br/concurso-pm-ba/'],
- ['Direção Concursos: PM BA, edital até fev/2027','https://www.direcaoconcursos.com.br/noticias/concurso-pm-ba-edital-ate-fevereiro-2027'],
- ['Estratégia: edital PM BA Oficial 2024 publicado','https://www.estrategiaconcursos.com.br/blog/concurso-pm-ba-edital-publicado-oficial-2024/'],
- ['Edital CFOPM/BM 2024 (DOE 29/11/2024, UNEB)','https://www.cfopmbm2024.uneb.br/documentos/Edital_CFOPM-BM-2025-DOE.pdf'],
- ['Profissão Policial: edital CFO PMBA 2024','https://profissaopolicial.com.br/edital-cfo-pmba-2024/'],
- ['Rumo Concursos: como é a prova de oficial da PMBA','https://rumoconcursos.com.br/blog/concurso-cfo-pmba/'],
- ['QConcursos: prova UNEB 2025 PM-BA Oficial','https://www.qconcursos.com/questoes-militares/provas/uneb-2025-pm-ba-oficial-da-policia-militar'],
- ['Rumo Concursos: salário PMBA por patente','https://rumoconcursos.com.br/blog/salario-pmba-por-patente/'],
- ['Pensar Cursos: soldo e gratificação na PM baiana','https://blog.pensarcursos.com.br/quanto-ganha-um-policial-militar-da-bahia/'],
- ['Correio: PM da Bahia aumenta exigências do TAF','https://www.correio24horas.com.br/bahia/pm-da-bahia-aumenta-exigencias-do-teste-fisico-e-inclui-novas-provas-no-taf-veja-mudancas-1226'],
- ['Mais Oeste: índices do novo TAF PMBA','https://maisoeste.com.br/policia-militar-da-bahia-define-novas-regras-para-concursos-e-estabelece-seis-provas-no-taf'],
- ['Lei 14.751/2023 (Planalto)','https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14751.htm'],
- ['Senado: entenda a nova lei orgânica das PMs','https://www12.senado.leg.br/noticias/infomaterias/2023/12/entenda-a-nova-lei-organica-das-pms-e-dos-bombeiros-militares'],
- ['Migalhas: Lei 14.688/2023 e o CPM','https://www.migalhas.com.br/depeso/395684/a-lei-14-688-23-e-a-compatibilizacao-do-cp-militar-com-o-cp-comum'],
- ['Lei 7.990/2001, Estatuto da PMBA (SAEB)','https://www.ba.gov.br/administracao/sites/site-saeb/files/migracao_2024/uploads/lei_est_7_990_27-12-01_dispoe-sobreestatutodos.pdf']
-];
-$('#srcList').innerHTML=src.map(([n,u])=>`<li><a href="${u}">${n}</a><br><span class="note">${u}</span></li>`).join('');
-
-/* Impressão: todas as questões com gabarito */
-$('#qPrint').innerHTML=Q.map((q,i)=>`<div class="card" style="margin:10px 0;break-inside:avoid"><b>${i+1}. [${nomeCurto[q.m]}]</b> ${q.e}<ol type="A">${q.a.map(a=>`<li>${a}</li>`).join('')}</ol><div class="exp"><b>Gabarito: ${'ABCDE'[q.c]}.</b> ${q.x}</div></div>`).join('');
-
-/* Rotas */
-const views=['inicio','raio-x','plano','materias','questoes','redacao','taf','fontes'];
-function route(){const h=location.hash.slice(1);const v=views.includes(h)?h:'inicio';document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v));window.scrollTo(0,0)}
-window.addEventListener('hashchange',route);
-window.cfoPrint=()=>{document.body.classList.add('printall');renderMat()};
-renderMat();renderQ();renderPainel();route();
-}
-</script>
+<script src="app.js"></script>
 </body>
 </html>
