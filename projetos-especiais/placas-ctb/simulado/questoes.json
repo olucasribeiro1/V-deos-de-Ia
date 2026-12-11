@@ -1,0 +1,395 @@
+[
+{
+"tema": "Legislação",
+"q": "São requisitos para obter a habilitação, segundo o CTB:",
+"a": [
+"Ser penalmente imputável, saber ler e escrever e possuir documento de identidade",
+"Ter 18 anos e ensino fundamental completo",
+"Ter 18 anos e comprovar curso de mecânica básica",
+"Ter 16 anos com autorização dos pais e saber ler"
+],
+"c": 0,
+"e": "O art. 140 exige ser penalmente imputável (18 anos), saber ler e escrever e possuir documento de identidade.",
+"ref": "CTB art. 140"
+},
+{
+"tema": "Legislação",
+"q": "Aprovado nos exames, o candidato recebe a Permissão para Dirigir, válida por:",
+"a": [
+"1 ano",
+"6 meses",
+"5 anos",
+"2 anos"
+],
+"c": 0,
+"e": "A Permissão para Dirigir vale por um ano. Ao final, se cumprir os requisitos, o condutor recebe a CNH definitiva.",
+"ref": "CTB art. 148, § 2º"
+},
+{
+"tema": "Legislação",
+"q": "O condutor com Permissão para Dirigir NÃO recebe a CNH definitiva se, durante o ano, tiver cometido:",
+"a": [
+"Uma única infração média",
+"Uma infração leve",
+"Uma infração grave",
+"Nenhuma infração"
+],
+"c": 2,
+"e": "Impedem a CNH definitiva: qualquer infração grave ou gravíssima, ou ser reincidente em infração média. Uma única média não impede.",
+"ref": "CTB art. 148, § 3º"
+},
+{
+"tema": "Legislação",
+"q": "A categoria A habilita o condutor de:",
+"a": [
+"Qualquer veículo de até 3.500 kg",
+"Somente motocicletas acima de 125 cc",
+"Veículo motorizado de duas ou três rodas, com ou sem carro lateral",
+"Ciclomotores e automóveis"
+],
+"c": 2,
+"e": "Categoria A: veículos motorizados de duas ou três rodas, com ou sem carro lateral (moto, motoneta, triciclo).",
+"ref": "CTB art. 143, I"
+},
+{
+"tema": "Legislação",
+"q": "A categoria B habilita o condutor de veículo motorizado não abrangido pela categoria A, com:",
+"a": [
+"PBT até 3.500 kg e lotação de até 9 lugares, incluído o motorista",
+"Qualquer peso, desde que tenha até 5 lugares",
+"PBT até 3.500 kg e lotação de até 8 lugares, excluído o do motorista",
+"PBT até 6.000 kg e até 20 lugares"
+],
+"c": 2,
+"e": "Categoria B: peso bruto total de até 3.500 kg e lotação de até 8 lugares, excluído o do motorista.",
+"ref": "CTB art. 143, II"
+},
+{
+"tema": "Legislação",
+"q": "Uma infração de natureza gravíssima soma quantos pontos no prontuário do condutor?",
+"a": [
+"3 pontos",
+"7 pontos",
+"5 pontos",
+"4 pontos"
+],
+"c": 1,
+"e": "Leve 3, média 4, grave 5 e gravíssima 7 pontos.",
+"ref": "CTB art. 259"
+},
+{
+"tema": "Legislação",
+"q": "Sem nenhuma infração gravíssima no período, o direito de dirigir é suspenso ao atingir, em 12 meses:",
+"a": [
+"50 pontos",
+"40 pontos",
+"30 pontos",
+"20 pontos"
+],
+"c": 1,
+"e": "Os limites são 20 pontos (2 ou mais gravíssimas), 30 pontos (1 gravíssima) e 40 pontos (nenhuma gravíssima).",
+"ref": "CTB art. 261, I"
+},
+{
+"tema": "Sinalização",
+"q": "O semáforo está verde, mas o agente de trânsito sinaliza para você parar. Você deve:",
+"a": [
+"Parar só se houver pedestre",
+"Buzinar e seguir com cuidado",
+"Seguir, pois o semáforo é automático",
+"Parar, porque as ordens do agente prevalecem sobre o semáforo"
+],
+"c": 3,
+"e": "As ordens do agente prevalecem sobre as indicações do semáforo, que por sua vez prevalecem sobre os demais sinais.",
+"ref": "CTB art. 89"
+},
+{
+"tema": "Sinalização",
+"q": "A luz amarela do semáforo veicular indica:",
+"a": [
+"Atenção: o condutor deve parar, salvo se não for possível fazê-lo com segurança",
+"Acelere para passar antes do vermelho",
+"Preferência para quem vem pela direita",
+"Passagem livre para todos"
+],
+"c": 0,
+"e": "Amarelo significa atenção: o condutor deve parar o veículo, a não ser que a parada gere situação de perigo.",
+"ref": "MBST / CTB Anexo II"
+},
+{
+"tema": "Legislação",
+"q": "Numa via urbana local sem placa de velocidade, o limite máximo é:",
+"a": [
+"30 km/h",
+"80 km/h",
+"40 km/h",
+"60 km/h"
+],
+"c": 0,
+"e": "Sem sinalização, nas vias urbanas: 80 km/h (trânsito rápido), 60 (arterial), 40 (coletora) e 30 (local).",
+"ref": "CTB art. 61, § 1º, I"
+},
+{
+"tema": "Legislação",
+"q": "Numa rodovia de pista dupla sem placa de velocidade, o limite para automóveis e motocicletas é:",
+"a": [
+"80 km/h",
+"100 km/h",
+"90 km/h",
+"110 km/h"
+],
+"c": 3,
+"e": "Rodovia de pista dupla: 110 km/h para automóveis, camionetas e motocicletas. Na pista simples, 100 km/h.",
+"ref": "CTB art. 61, § 1º, II"
+},
+{
+"tema": "Legislação",
+"q": "Num cruzamento sem sinalização, que não envolve rodovia nem rotatória, tem preferência o veículo:",
+"a": [
+"Que chegar mais rápido",
+"Que vier pela direita do condutor",
+"De maior porte",
+"Que vier pela esquerda"
+],
+"c": 1,
+"e": "Nos demais casos, a preferência é de quem vier pela direita do condutor. Na rotatória, de quem já circula nela.",
+"ref": "CTB art. 29, III"
+},
+{
+"tema": "Legislação",
+"q": "Em regra, a ultrapassagem de outro veículo em movimento deve ser feita:",
+"a": [
+"Pela direita",
+"Pela esquerda, observada a sinalização",
+"Pelo acostamento",
+"Por qualquer lado, se a via estiver livre"
+],
+"c": 1,
+"e": "A ultrapassagem deve ser feita pela esquerda, obedecida a sinalização regulamentar e as demais normas.",
+"ref": "CTB art. 29, IX"
+},
+{
+"tema": "Legislação",
+"q": "Deixar de dar preferência ao pedestre que está atravessando na faixa, em local sem semáforo, é infração:",
+"a": [
+"Gravíssima",
+"Leve",
+"Grave",
+"Média"
+],
+"c": 0,
+"e": "Deixar de dar preferência de passagem ao pedestre na faixa a ele destinada é infração gravíssima.",
+"ref": "CTB art. 214, I"
+},
+{
+"tema": "Legislação",
+"q": "Dirigir segurando ou manuseando o telefone celular é infração:",
+"a": [
+"Gravíssima",
+"Grave",
+"Leve",
+"Média"
+],
+"c": 0,
+"e": "Usar o celular ao dirigir é média; segurando ou manuseando o aparelho passa a ser gravíssima.",
+"ref": "CTB art. 252, VI e parágrafo único"
+},
+{
+"tema": "Legislação",
+"q": "Dirigir sob a influência de álcool é infração gravíssima com:",
+"a": [
+"Apenas recolhimento do veículo",
+"Advertência por escrito",
+"Multa e suspensão do direito de dirigir por 12 meses",
+"Multa simples, sem suspensão"
+],
+"c": 2,
+"e": "O art. 165 prevê multa (multiplicada por dez) e suspensão do direito de dirigir por 12 meses. Conforme a concentração, também é crime (art. 306).",
+"ref": "CTB art. 165 e 306"
+},
+{
+"tema": "Legislação",
+"q": "O condutor que se recusa a fazer o teste do etilômetro (bafômetro) está sujeito a:",
+"a": [
+"Infração leve",
+"Nenhuma penalidade, pois o teste é opcional",
+"Apenas uma advertência",
+"As mesmas penalidades e medidas da infração de dirigir sob influência de álcool"
+],
+"c": 3,
+"e": "A recusa ao teste tem as mesmas penalidades e medidas administrativas do art. 165.",
+"ref": "CTB art. 165-A"
+},
+{
+"tema": "Legislação",
+"q": "Na motocicleta, o capacete de segurança com viseira ou óculos de proteção é obrigatório para:",
+"a": [
+"Apenas o passageiro",
+"O condutor e o passageiro",
+"Ninguém, nas vias urbanas",
+"Apenas o condutor"
+],
+"c": 1,
+"e": "Condutor e passageiro devem usar capacete com viseira ou óculos de proteção. Circular sem capacete é gravíssima, com suspensão.",
+"ref": "CTB art. 54, 55 e 244"
+},
+{
+"tema": "Legislação",
+"q": "Durante o dia, é obrigatório manter o farol baixo aceso:",
+"a": [
+"Apenas em vias urbanas",
+"Somente em rodovias duplicadas",
+"Em túneis e sob chuva, neblina ou cerração",
+"Nunca: farol só à noite"
+],
+"c": 2,
+"e": "O CTB exige luz baixa à noite e, mesmo de dia, em túneis e sob chuva, neblina ou cerração (entre outros casos).",
+"ref": "CTB art. 40, I"
+},
+{
+"tema": "Legislação",
+"q": "Transportar na motocicleta criança menor de 10 anos de idade é:",
+"a": [
+"Permitido, se ela usar capacete",
+"Infração gravíssima, com suspensão do direito de dirigir",
+"Infração leve",
+"Permitido em trajetos curtos"
+],
+"c": 1,
+"e": "Transportar criança menor de 10 anos (ou sem condições de cuidar da própria segurança) na moto é gravíssima, com suspensão.",
+"ref": "CTB art. 244, V"
+},
+{
+"tema": "Sinalização",
+"q": "A placa abaixo é a:",
+"sign": "R-1",
+"a": [
+"R-6a: Proibido estacionar",
+"R-1: Parada obrigatória",
+"R-2: Dê a preferência",
+"A-18: Saliência"
+],
+"c": 1,
+"e": "Octógono vermelho com a palavra PARE: R-1, parada obrigatória. O condutor deve parar totalmente antes de prosseguir.",
+"ref": "MBST Vol. I"
+},
+{
+"tema": "Sinalização",
+"q": "A placa abaixo significa:",
+"sign": "R-6c",
+"a": [
+"Proibido entrar",
+"Proibido estacionar, mas é permitido parar",
+"Proibido parar e estacionar",
+"Estacionamento regulamentado"
+],
+"c": 2,
+"e": "R-6c (\"E\" cortado por duas tarjas em X): proibido parar e estacionar. A R-6a proíbe só estacionar; a R-6b é estacionamento regulamentado.",
+"ref": "MBST Vol. I"
+},
+{
+"tema": "Sinalização",
+"q": "A placa abaixo adverte sobre:",
+"sign": "A-18",
+"a": [
+"Projeção de cascalho",
+"Pista escorregadia",
+"Depressão",
+"Saliência ou lombada"
+],
+"c": 3,
+"e": "A-18: saliência ou lombada. A A-19 indica depressão. Reduza a velocidade antes do obstáculo.",
+"ref": "MBST Vol. II"
+},
+{
+"tema": "Sinalização",
+"q": "As placas de advertência, em geral, têm:",
+"a": [
+"Forma circular, fundo branco e orla vermelha",
+"Forma retangular e fundo verde",
+"Forma triangular e fundo azul",
+"Forma quadrada com uma diagonal na vertical, fundo amarelo e símbolo preto"
+],
+"c": 3,
+"e": "Advertência: quadrado com uma diagonal na vertical (losango), fundo amarelo, orla e símbolo pretos. Circular com orla vermelha é regulamentação.",
+"ref": "MBST Vol. II / Res. CONTRAN 160/2004"
+},
+{
+"tema": "Sinalização",
+"q": "A linha simples contínua amarela no centro da pista:",
+"a": [
+"Separa fluxos de mesmo sentido e permite ultrapassar",
+"Separa fluxos opostos e proíbe a ultrapassagem",
+"Indica área de estacionamento",
+"Indica faixa exclusiva de ônibus"
+],
+"c": 1,
+"e": "Linha amarela separa fluxos de sentidos opostos; contínua indica que a ultrapassagem é proibida.",
+"ref": "MBST Vol. IV (sinalização horizontal)"
+},
+{
+"tema": "Direção defensiva",
+"q": "São elementos básicos da direção defensiva:",
+"a": [
+"Conhecimento, atenção, previsão, decisão e habilidade",
+"Velocidade, força, coragem, reflexo e sorte",
+"Potência, freio, buzina, farol e seta",
+"Pressa, atenção, buzina, seta e espelho"
+],
+"c": 0,
+"e": "Os cinco elementos da direção defensiva: conhecimento, atenção, previsão, decisão e habilidade.",
+"ref": "Manual de direção defensiva (CONTRAN)"
+},
+{
+"tema": "Direção defensiva",
+"q": "Se o veículo começar a aquaplanar (perder contato com a pista molhada), o condutor deve:",
+"a": [
+"Frear bruscamente e virar o volante",
+"Acelerar para sair da poça",
+"Puxar o freio de mão",
+"Segurar firme o volante e tirar o pé do acelerador, sem frear bruscamente"
+],
+"c": 3,
+"e": "Na aquaplanagem: mantenha o volante firme e reto, alivie o acelerador e não freie de forma brusca até recuperar a aderência.",
+"ref": "Manual de direção defensiva (CONTRAN)"
+},
+{
+"tema": "Primeiros socorros",
+"q": "Ao presenciar um acidente, a primeira providência é:",
+"a": [
+"Sinalizar o local para evitar novos acidentes",
+"Retirar as vítimas dos veículos imediatamente",
+"Dar água às vítimas",
+"Ir embora para não atrapalhar"
+],
+"c": 0,
+"e": "Primeiro garanta a segurança: sinalize o local (pisca-alerta, triângulo). Depois peça socorro: SAMU 192 ou Bombeiros 193.",
+"ref": "Noções de primeiros socorros (curso teórico)"
+},
+{
+"tema": "Primeiros socorros",
+"q": "Num acidente com motociclista consciente ou inconsciente, você NÃO deve:",
+"a": [
+"Chamar o SAMU (192)",
+"Manter a vítima calma",
+"Retirar o capacete da vítima",
+"Sinalizar o local"
+],
+"c": 2,
+"e": "Nunca retire o capacete de um motociclista acidentado: pode agravar uma lesão na coluna cervical. Espere o socorro especializado.",
+"ref": "Noções de primeiros socorros (curso teórico)"
+},
+{
+"tema": "Meio ambiente e mecânica",
+"q": "Com o motor funcionando, acende no painel a luz vermelha de pressão do óleo. O condutor deve:",
+"a": [
+"Desligar só o ar-condicionado",
+"Acelerar para aumentar a pressão",
+"Ignorar até a próxima revisão",
+"Parar assim que possível, em local seguro, e desligar o motor"
+],
+"c": 3,
+"e": "A luz vermelha do óleo indica falta de lubrificação: pare com segurança e desligue o motor para evitar danos graves. E atirar objetos ou substâncias do veículo na via também é infração (média, art. 172).",
+"ref": "Mecânica básica / CTB art. 172"
+}
+]
