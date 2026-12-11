@@ -75,9 +75,9 @@ aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px)}
 </style>
 
 <header class="band"><div class="hwrap">
-  <div><h1>Simulado DETRAN · Categorias A e B</h1>
-  <p class="sub">30 questões no formato da prova teórica: legislação, sinalização, direção defensiva, primeiros socorros, meio ambiente e mecânica.</p></div>
-  <div class="rule"><span class="pill">30 QUESTÕES</span><span class="pill y">PASSA COM 21</span></div>
+  <div><h1>Simulado DETRAN-BA · Categorias A e B</h1>
+  <p class="sub">Nível prova: artigos do CTB, natureza e medidas das infrações, crimes de trânsito, gestos e apitos do agente, marcas viárias, órgãos do SNT, direção defensiva, socorros, mecânica e meio ambiente.</p></div>
+  <div class="rule"><span class="pill">30 QUESTÕES</span><span class="pill y">PASSA COM 20</span><span class="pill" id="timer">00:00</span></div>
 </div></header>
 
 <main class="band">
@@ -93,7 +93,7 @@ aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px)}
         <button class="btn alt" id="reset" type="button">Refazer</button>
       </div>
       <label class="filter" id="flt" hidden><input type="checkbox" id="onlyBad"> Mostrar só as que errei</label>
-      <p class="note">Formato tradicional da prova: 30 questões, aprovação com 21 acertos (70%). O processo foi atualizado pela Res. CONTRAN 1.020/2025; confira as regras no DETRAN do seu estado. Questões feitas com base no CTB e nos manuais do CONTRAN, não são questões oficiais.</p>
+      <p class="note">Formato atual (Res. CONTRAN 1.020/2025, art. 33 e 34): 30 questões do Banco Nacional, aprovação com 20 acertos, duração mínima de 60 minutos. Questões elaboradas no estilo e nível da prova, com base no CTB e nos manuais do CONTRAN; não são as questões oficiais. Confira o agendamento no DETRAN-BA.</p>
     </div>
   </aside>
 </main>
@@ -106,12 +106,14 @@ const L = ['A','B','C','D'];
 const SIGNS = {
  'R-1': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa octogonal vermelha escrita PARE"><polygon points="-45,-106 45,-106 106,-45 106,45 45,106 -45,106 -106,45 -106,-45" fill="#fff" stroke="#bbb"/><polygon points="-40,-96 40,-96 96,-40 96,40 40,96 -40,96 -96,40 -96,-40" fill="#C8102E"/><text y="20" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-weight="700" font-size="60" fill="#fff">PARE</text></svg>',
  'R-6c': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa circular de orla vermelha com a letra E cortada por um X vermelho"><circle r="104" fill="#fff" stroke="#bbb"/><circle r="91" fill="#fff" stroke="#C8102E" stroke-width="22"/><text y="32" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-weight="700" font-size="96" fill="#14161a">E</text><line x1="-58" y1="-58" x2="58" y2="58" stroke="#C8102E" stroke-width="18"/><line x1="58" y1="-58" x2="-58" y2="58" stroke="#C8102E" stroke-width="18"/></svg>',
+ 'R-3': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa circular vermelha com uma faixa branca horizontal"><circle r="104" fill="#fff" stroke="#bbb"/><circle r="98" fill="#C8102E"/><rect x="-66" y="-17" width="132" height="34" fill="#fff"/></svg>',
+ 'R-4a': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa circular de orla vermelha com seta virando à esquerda cortada por tarja vermelha"><circle r="104" fill="#fff" stroke="#bbb"/><circle r="91" fill="#fff" stroke="#C8102E" stroke-width="22"/><path d="M 22,60 L 22,0 Q 22,-26 -6,-26 L -22,-26" fill="none" stroke="#14161a" stroke-width="16"/><polygon points="-18,-50 -54,-26 -18,-2" fill="#14161a"/><line x1="-58" y1="-58" x2="58" y2="58" stroke="#C8102E" stroke-width="18"/></svg>',
  'A-18': '<svg class="sign" viewBox="-110 -110 220 220" role="img" aria-label="Placa amarela em losango com o perfil de uma lombada"><rect x="-74" y="-74" width="148" height="148" rx="10" transform="rotate(45)" fill="#14161a"/><rect x="-66" y="-66" width="132" height="132" rx="6" transform="rotate(45)" fill="#FFC72C"/><path d="M -54,24 L -24,24 Q 0,-28 24,24 L 54,24 L 54,36 L -54,36 Z" fill="#14161a"/></svg>'
 };
 const qs = document.getElementById('qs'), grid = document.getElementById('grid');
 let ans = new Array(Q.length).fill(-1), done = false;
-try { const s = JSON.parse(localStorage.getItem('simdetran-ab') || 'null'); if (s && Array.isArray(s.ans) && s.ans.length === Q.length) { ans = s.ans; done = !!s.done; } } catch (e) {}
-const save = () => { try { localStorage.setItem('simdetran-ab', JSON.stringify({ans, done})); } catch (e) {} };
+try { const s = JSON.parse(localStorage.getItem('simdetran-ba-v2') || 'null'); if (s && Array.isArray(s.ans) && s.ans.length === Q.length) { ans = s.ans; done = !!s.done; } } catch (e) {}
+const save = () => { try { localStorage.setItem('simdetran-ba-v2', JSON.stringify({ans, done})); } catch (e) {} };
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 qs.innerHTML = Q.map((q, i) => `<article class="q" id="q${i+1}">
@@ -151,9 +153,9 @@ const render = () => {
     if (done) ex.innerHTML = `<b>${ok ? '✓ Correta' : (ans[i] < 0 ? '— Em branco' : '✗ Errada')}: resposta ${L[q.c]}.</b> ${esc(q.e)}<br><span class="ref">${esc(q.ref)}</span>`;
   });
   document.getElementById('prog').textContent = done ? `Prova corrigida` : `${n} de ${Q.length} respondidas`;
-  document.getElementById('barT').textContent = done ? `${right}/30 acertos · ${right >= 21 ? 'APROVADO' : 'REPROVADO'}` : `${n}/30 respondidas`;
+  document.getElementById('barT').textContent = done ? `${right}/30 acertos · ${right >= 20 ? 'APROVADO' : 'REPROVADO'}` : `${n}/30 respondidas`;
   const sc = document.getElementById('score');
-  sc.innerHTML = done ? `<div class="score ${right >= 21 ? 'pass' : 'fail'}"><div class="big">${right}/30</div><div><b>${right >= 21 ? 'Aprovado!' : 'Reprovado'}</b> · mínimo de 21 acertos${right < 21 ? ` (faltaram ${21 - right})` : ''}</div></div>` : '';
+  sc.innerHTML = done ? `<div class="score ${right >= 20 ? 'pass' : 'fail'}"><div class="big">${right}/30</div><div><b>${right >= 20 ? 'Aprovado!' : 'Reprovado'}</b> · mínimo de 20 acertos${right < 20 ? ` (faltaram ${21 - right})` : ''}</div></div>` : '';
   document.getElementById('check').textContent = done ? 'Corrigida' : (n < Q.length ? `Corrigir (${Q.length - n} em branco)` : 'Corrigir prova');
   document.getElementById('check').disabled = done;
   document.getElementById('check2').disabled = done;
@@ -175,6 +177,11 @@ document.getElementById('check2').addEventListener('click', check);
 document.getElementById('reset').addEventListener('click', () => { ans = new Array(Q.length).fill(-1); done = false; document.getElementById('onlyBad').checked = false; save(); render(); window.scrollTo({top: 0}); });
 document.getElementById('onlyBad').addEventListener('change', applyFilter);
 render();
+const t0 = (() => { try { const v = +localStorage.getItem('simdetran-ba-t0'); if (v) return v; const n = Date.now(); localStorage.setItem('simdetran-ba-t0', String(n)); return n; } catch (e) { return Date.now(); } })();
+let start = t0;
+const tick = () => { if (done) return; const s = Math.floor((Date.now() - start) / 1000); document.getElementById('timer').textContent = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+setInterval(tick, 1000); tick();
+document.getElementById('reset').addEventListener('click', () => { start = Date.now(); try { localStorage.setItem('simdetran-ba-t0', String(start)); } catch (e) {} tick(); });
 }
 </script>
 '''
