@@ -9,7 +9,9 @@ const strip=h=>{const d=document.createElement('div');d.innerHTML=h;return d.tex
 const mat=id=>M.find(m=>m.id===id);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const now=()=>Date.now();
-Q.forEach((q,i)=>{q.id='b'+i;
+/* questões reais de provas anteriores: mantêm a ordem original das alternativas */
+(window.QUESTOES_REAIS||[]).forEach((q,i)=>{const f=q.fonte||{};Q.push(Object.assign({},q,{real:true,id:'r'+(f.ano||'x')+'-'+(f.n||i)}))});
+Q.forEach((q,i)=>{if(q.real)return;q.id='b'+i;
  /* embaralha as alternativas de forma fixa por questão, para o gabarito não se concentrar numa letra */
  let x=(i+1)*9301+49297;const rnd=()=>{x=(x*9301+49297)%233280;return x/233280};
  const idx=q.a.map((_,j)=>j);for(let k=idx.length-1;k>0;k--){const j=Math.floor(rnd()*(k+1));[idx[k],idx[j]]=[idx[j],idx[k]]}
@@ -67,7 +69,7 @@ $('#menuBtn').addEventListener('click',()=>$('#side').classList.toggle('open'));
 $('#side').addEventListener('click',e=>{if(e.target.closest('a'))$('#side').classList.remove('open')});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#side').classList.remove('open')});
 
-const footer='<footer class="band"><div class="wrap">Plataforma de estudos pessoal para o CFO PMBA, pré-edital. Material independente, sem vínculo com a PMBA ou com a banca. Confira tudo no edital oficial.</div></footer>';
+const footer='<footer class="band"><div class="wrap"><b>Águia Aprovado</b> · plataforma de estudos pessoal para o CFO PMBA, pré-edital. Material independente, sem vínculo com a PMBA ou com a banca. Confira tudo no edital oficial.</div></footer>';
 let cleanup=null;
 function route(){
  if(cleanup){cleanup();cleanup=null}
@@ -87,12 +89,18 @@ window.addEventListener('hashchange',route);
 
 /* ============ COMPONENTE DE QUESTÃO ============ */
 /* q: {id,m,e,a:[[txt,why]],c,p,base,gen} ; modo: 'treino' (feedback imediato) */
+function qTag(q){
+ if(q.real){const f=q.fonte||{};return `<span class="qtag" style="background:#11713f">Questão real · ${esc([f.banca,f.prova,f.ano].filter(Boolean).join(' '))}${f.n?' · nº '+esc(f.n):''}</span>`}
+ if(q.gen)return '<span class="qtag" style="background:#5b3f8c">Gerada por IA com base no tópico</span>';
+ if(q.tpl)return '<span class="qtag" style="background:#5b3f8c">Gerada na hora com base no tópico</span>';
+ return '<span class="qtag" style="background:#56627a">Inédita · estilo UNEB</span>';
+}
 function qHTML(q,res,head){
  const m=mat(q.m)||{cor:'#555'};
  const E=q.gen?esc:(x=>x);
  const answered=!!res;
  return `<div class="qcard">
- <div>${head||''}<span class="qtag" style="background:${m.cor}">${NC[q.m]||''}</span>${q.gen?'<span class="qtag" style="background:#5b3f8c">Gerada por IA</span>':''}${q.real?'<span class="qtag" style="background:#11713f">Questão gerada no app</span>':''}</div>
+ <div>${head||''}<span class="qtag" style="background:${m.cor}">${NC[q.m]||''}</span>${qTag(q)}</div>
  <p class="qe">${E(q.e)}</p>
  ${q.a.map((a,j)=>{let c='';if(answered){if(j===q.c)c='right';else if(j===res.pick)c='wrong'}
   return `<button class="alt ${c}" data-j="${j}" ${answered?'disabled':''}><span class="l">${LET[j]}</span><span>${E(a[0])}${answered&&(j===q.c||j===res.pick)?`<span class="why">${j===q.c?'Por que está certa: ':'Por que está errada: '}${E(a[1])}</span>`:''}</span></button>`}).join('')}
@@ -139,11 +147,11 @@ PAGES.inicio=()=>{
  const nAns=Object.keys(S.ans).length,nOk=Object.values(S.ans).filter(a=>a.ok).length,nErr=nAns-nOk;
  const nDone=tps.filter(x=>isDone(x.m+x.i)).length;
  return [`<div class="band hero"><div class="wrap hgrid">
-  <div><span class="flag">Pré-edital · atualizado em 11/12/2026</span>
+  <div><span class="flag">Águia Aprovado · pré-edital · atualizado em 12/12/2026</span>
    <h1>Oficial da PM da Bahia: o último CFO com nível médio</h1>
    <p>Concurso <b>autorizado com 200 vagas</b> para o Curso de Formação de Oficiais. Edital esperado entre <b>dez/2026 e fev/2027</b>. Esta é a sua plataforma particular: estude, treine e anote tudo aqui.</p>
    <div class="kpis"><div class="kpi"><strong>${nDone}/${tps.length}</strong><span>tópicos dominados</span></div><div class="kpi"><strong>${nAns}</strong><span>questões feitas</span></div><div class="kpi"><strong>${nAns?Math.round(nOk/nAns*100)+'%':'–'}</strong><span>de acertos</span></div></div>
-   <div class="row-btns"><a class="btn red" href="#${lastT}">Continuar: ${lt.t.split(':')[0]}</a><a class="btn ghost" style="background:#fff;color:#163d7c;border:0" href="#gerador">Gerar questões</a></div>
+   <div class="row-btns"><a class="btn red" href="#${lastT}">Continuar: ${lt.t.split(':')[0]}</a><a class="btn ghost" style="background:#fff;color:#163d7c;border:0" href="#gerador">Treino infinito</a></div>
   </div>
   <div class="panel"><h3>Onde estão os pontos da prova</h3><div class="sbar">${M.map(m=>`<div style="width:${m.q/80*100}%;background:${m.cor}">${m.q}</div>`).join('')}</div>
    <div class="legend">${M.map(m=>`<span><i style="background:${m.cor}"></i>${NC[m.id]}: <b>${m.q}</b></span>`).join('')}</div>
@@ -161,7 +169,7 @@ PAGES.inicio=()=>{
   <div class="g3">
    <a class="card" href="#materias"><h3>Matérias e bizus</h3><p class="note">Conteúdo pelo que mais cai, com pegadinhas.</p></a>
    <a class="card" href="#questoes"><h3>Questões comentadas</h3><p class="note">${Q.length} questões, com explicação de cada alternativa.</p></a>
-   <a class="card" href="#gerador"><h3>Gerador de questões</h3><p class="note">Questões novas com IA, matemática infinita e provas reais.</p></a>
+   <a class="card" href="#gerador"><h3>Gerador de questões</h3><p class="note">Treino infinito por tópico, lotes com IA e matemática na hora.</p></a>
    <a class="card" href="#simulado"><h3>Simulado</h3><p class="note">Prova cronometrada com resultado por matéria.</p></a>
    <a class="card" href="#anotacoes"><h3>Minhas anotações</h3><p class="note">${notes.length} anotação(ões) salvas.</p></a>
    <a class="card" href="#inscricao"><h3>Inscrição e edital</h3><p class="note">Status do concurso e checklist de documentos.</p></a>
@@ -331,14 +339,14 @@ function pgApostila(id){const m=mat(id);
 /* ---------- Questões ---------- */
 const qState={m:'',t:'',only:'todas',i:0};
 PAGES.questoes=()=>{
- const pool=()=>allQ().filter(q=>(!qState.m||q.m===qState.m)&&(qState.t===''||String(q.t)===String(qState.t))&&(qState.only==='todas'||(qState.only==='novas'&&!S.ans[q.id])||(qState.only==='geradas'&&q.gen)));
+ const pool=()=>allQ().filter(q=>(!qState.m||q.m===qState.m)&&(qState.t===''||String(q.t)===String(qState.t))&&(qState.only==='todas'||(qState.only==='novas'&&!S.ans[q.id])||(qState.only==='geradas'&&q.gen)||(qState.only==='reais'&&q.real)||(qState.only==='ineditas'&&!q.real&&!q.gen)||(qState.only==='erradas'&&S.ans[q.id]&&!S.ans[q.id].ok)));
  return [`<div class="band"><div class="wrap" style="max-width:880px">
  <h1>Questões comentadas</h1>
- <p class="note">Clique numa alternativa: a plataforma mostra se você acertou, <b>por que a sua resposta está errada</b>, por que a certa está certa e a pegadinha da banca. As questões do banco foram escritas para este curso, no estilo UNEB e com a lei atualizada. As geradas por IA aparecem aqui também.</p>
+ <p class="note">Clique numa alternativa: a plataforma mostra se você acertou, <b>por que a sua resposta está errada</b>, por que a certa está certa e a pegadinha da banca. Cada questão tem uma etiqueta: <b style="color:#11713f">Questão real</b> (cobrada em prova, com banca e ano), <b>Inédita · estilo UNEB</b> (escrita para esta plataforma) ou <b style="color:#5b3f8c">Gerada com base no tópico</b> (criada pela IA ou pelo gerador de matemática).</p>
  <div class="g3" style="margin:10px 0 6px">
   <label class="f">Matéria<select id="fm"><option value="">Todas</option>${M.map(m=>`<option value="${m.id}" ${qState.m===m.id?'selected':''}>${m.nome}</option>`).join('')}</select></label>
   <label class="f">Tópico<select id="ft"></select></label>
-  <label class="f">Mostrar<select id="fo"><option value="todas">Todas</option><option value="novas">Só as não respondidas</option><option value="geradas">Só as geradas por IA</option></select></label>
+  <label class="f">Mostrar<select id="fo"><option value="todas">Todas</option><option value="novas">Só as não respondidas</option><option value="erradas">Só as que errei</option><option value="reais">Só questões reais de prova</option><option value="ineditas">Só inéditas do banco</option><option value="geradas">Só as geradas por IA</option></select></label>
  </div>
  <p class="note" id="qcount"></p>
  <div id="qbox"></div>
@@ -346,7 +354,7 @@ PAGES.questoes=()=>{
  </div></div>`,()=>{
   const fm=$('#fm'),ft=$('#ft'),fo=$('#fo');fo.value=qState.only;
   const fillT=()=>{const m=mat(qState.m);ft.innerHTML='<option value="">Todos</option>'+(m?m.topicos.map((t,i)=>`<option value="${i}" ${String(qState.t)===String(i)?'selected':''}>${t.t}</option>`).join(''):'');ft.disabled=!m};
-  const draw=()=>{const P=pool();$('#qcount').textContent=P.length?`Questão ${qState.i+1} de ${P.length}`:'';if(!P.length){$('#qbox').innerHTML='<div class="qcard empty">Nenhuma questão com esses filtros. <a href="#gerador">Gere novas com a IA</a>.</div>';return}if(qState.i>=P.length)qState.i=0;mountQ($('#qbox'),P[qState.i])};
+  const draw=()=>{const P=pool();$('#qcount').textContent=P.length?`Questão ${qState.i+1} de ${P.length}`:'';if(!P.length){$('#qbox').innerHTML=qState.only==='reais'?'<div class="qcard empty"><h3>Ainda não há questões reais cadastradas</h3><p>A plataforma já está pronta para recebê-las: cada questão real entra com banca, ano e número, e aparece com a etiqueta verde "Questão real". Enquanto isso, treine com as inéditas e com o <a href="#gerador">treino infinito</a>.</p></div>':'<div class="qcard empty">Nenhuma questão com esses filtros. <a href="#gerador">Use o treino infinito</a>.</div>';return}if(qState.i>=P.length)qState.i=0;mountQ($('#qbox'),P[qState.i])};
   fillT();draw();
   fm.addEventListener('change',()=>{qState.m=fm.value;qState.t='';qState.i=0;fillT();draw()});
   ft.addEventListener('change',()=>{qState.t=ft.value;qState.i=0;draw()});
@@ -357,7 +365,7 @@ PAGES.questoes=()=>{
 };
 
 /* ---------- Gerador ---------- */
-const genState={tab:'ia',m:'dir',t:'',dif:'médio',n:3,mt:'mix'};
+const genState={tab:'inf',m:'dir',t:'',dif:'médio',n:3,mt:'mix'};
 function sanitizeGen(g){const s=x=>String(x??'').slice(0,1200);return {id:s(g.id),gen:true,m:M.some(m=>m.id===g.m)?g.m:'dir',t:g.t===''||g.t==null?'':+g.t,e:s(g.e),a:(Array.isArray(g.a)?g.a:[]).slice(0,5).map(x=>[s(x&&x[0]),s(x&&x[1])]),c:Math.max(0,Math.min(4,+g.c||0)),p:s(g.p),base:s(g.base),t0:+g.t0||0}}
 const MATH=[
  ['pct','Porcentagem sucessiva'],['r3','Regra de três inversa'],['med','Mediana'],['vert','Vértice da parábola'],['pa','Progressão aritmética'],['comb','Combinação'],['pit','Pitágoras'],['sis','Sistema linear']];
@@ -367,7 +375,7 @@ function mk(e,ok,okWhy,ds,p,fmtv=v=>String(v)){
  const used=new Set([fmtv(ok)]);const alts=[[fmtv(ok),okWhy,true]];
  for(const [v,w] of ds){const f=fmtv(v);if(!used.has(f)&&alts.length<5){used.add(f);alts.push([f,w,false])}}
  let k=1;while(alts.length<5){const v=typeof ok==='number'?ok+(k%2?k:-k)*(Number.isInteger(ok)?1:0.5):ok;k++;const f=fmtv(v);if(!used.has(f)){used.add(f);alts.push([f,'Não confere: o cálculo correto dá '+fmtv(ok)+'.',false])}}
- const sh=shuffle(alts);return {id:'m'+now()+ri(0,999),m:'mat',real:true,e,a:sh.map(x=>[x[0],x[1]]),c:sh.findIndex(x=>x[2]),p}
+ const sh=shuffle(alts);return {id:'m'+now()+ri(0,999),m:'mat',tpl:true,e,a:sh.map(x=>[x[0],x[1]]),c:sh.findIndex(x=>x[2]),p}
 }
 const br=v=>String(Math.round(v*100)/100).replace('.',',');
 function genMath(type){
@@ -389,13 +397,87 @@ function genMath(type){
  const x=ri(2,12),y=ri(1,x-1);
  return mk(`Resolvendo o sistema x + y = ${x+y} e x − y = ${x-y}, o valor de x · y é`,x*y,`Correta. Somando: 2x = ${2*x}, então x = ${x} e y = ${y}. Produto: ${x*y}.`,[[x+y,'Esse é x + y, não o produto.'],[x,'Esse é só o x.'],[2*x,'Esse é 2x.'],[x*y+x,'Sem base no cálculo.']],'Sistemas com x + y e x − y: SOME as equações e o y some.');
 }
+function aiPrompt(m,ti,n,dif){
+ const ref=ti==null?m.topicos.map(t=>t.t).join('; '):strip(m.topicos[ti].t+'. '+m.topicos[ti].txt+' '+(m.topicos[ti].bizu||'')+' '+(m.topicos[ti].pega||'')).slice(0,1800);
+ return `Você é um professor experiente de cursinho preparatório para o concurso de Oficial (CFO) da Polícia Militar da Bahia, cuja última banca foi a UNEB.
+Crie ${n} questão(ões) INÉDITA(S) de múltipla escolha, com 5 alternativas (A a E) e apenas UMA correta, no estilo das provas da UNEB para o CFO PMBA: enunciados objetivos, alternativas plausíveis, ${m.id==='dir'?'cobrança da letra da lei aplicada a casos práticos de policiamento':m.id==='port'?'frases ou trechos curtos para análise, como a banca faz':m.id==='hum'?'valorizando a História e a Geografia da Bahia quando couber':m.id==='ing'?'um trecho curto em inglês seguido da pergunta':'cálculos diretos e curtos'}.
+Matéria: ${m.nome}. ${ti==null?'Tópicos possíveis: '+ref:'Tópico: '+ref}
+Dificuldade: ${dif}.
+Use somente informações corretas e verificáveis e a legislação vigente em dezembro de 2026 (considere, quando pertinente: Lei 14.688/2023 que reformou o CPM, Lei 13.491/2017, Lei 14.751/2023, Lei 14.230/2021, Lei 14.532/2023, Lei 14.994/2024, Decreto 12.341/2024, Lei 13.869/2019, Lei 9.455/97). Se não tiver certeza de um dado, não o use. Não copie questões existentes e não diga que a questão caiu em prova.
+REGRAS CONTRA PISTAS (obrigatórias): as 5 alternativas devem ter tamanho e nível de detalhe parecidos; a correta NÃO pode ser a mais longa, a mais completa nem a única com ressalvas ("em regra", "salvo"); as erradas devem ser plausíveis e errar só um detalhe (prazo, número, órgão, exceção, autor, data), como faz a banca, nunca absurdas; palavras como "sempre", "nunca", "apenas" podem aparecer também na correta; não use "todas as anteriores" nem "nenhuma das anteriores".
+Para CADA alternativa, explique em uma frase curta por que ela está certa ou errada. Indique a pegadinha da banca e a base legal ou fonte.
+Responda SOMENTE com JSON válido, sem texto fora dele, neste formato:
+{"questoes":[{"enunciado":"...","alternativas":[{"texto":"...","correta":false,"explicacao":"..."},{"texto":"...","correta":true,"explicacao":"..."}],"pegadinha":"...","base":"..."}]}
+Escreva em português do Brasil.`;
+}
+function aiParse(res,m,ti){
+ const arr=(res&&Array.isArray(res.questoes))?res.questoes:[];const ok=[];
+ arr.forEach((x,k)=>{const alts=Array.isArray(x&&x.alternativas)?x.alternativas.slice(0,5):[];if(alts.length!==5)return;const ci=alts.findIndex(a=>a&&a.correta===true);if(ci<0||alts.filter(a=>a&&a.correta===true).length!==1)return;
+  const mix=shuffle(alts.map((a,j)=>({a,j})));
+  ok.push(sanitizeGen({id:'g'+now()+k+ri(0,999),m:m.id,t:ti==null?'':ti,e:x.enunciado,a:mix.map(o=>[o.a.texto,o.a.explicacao]),c:mix.findIndex(o=>o.j===ci),p:x.pegadinha,base:x.base,t0:now()}))});
+ return ok;
+}
+const aiErr=err=>err&&err.code==='rate_limited'?'Muitos pedidos seguidos. Espere um minuto e tente de novo.':err&&err.code==='not_granted'?'Você precisa permitir que a página use o Claude para gerar questões.':'Não consegui gerar questões válidas desta vez. Tente de novo.';
+
+/* ---------- Treino infinito ---------- */
+const inf={m:'all',t:'',dif:'médio',q:null,next:null,ok:0,tot:0,seen:new Set(),tok:0,ai:null,src:''};
+function infTopic(){
+ let mid=inf.m;
+ if(mid==='all'){let r=Math.random()*80;for(const m of M){r-=W[m.id];if(r<=0){mid=m.id;break}}if(mid==='all')mid='port'}
+ const m=mat(mid);const ti=inf.m!=='all'&&inf.t!==''?+inf.t:Math.floor(Math.random()*m.topicos.length);
+ return [m,ti];
+}
+function infFallback(m,ti){
+ const fits=q=>q.m===m.id&&(ti==null||String(q.t)===String(ti));
+ let pool=allQ().filter(q=>fits(q)&&!inf.seen.has(q.id));
+ if(!pool.length&&allQ().some(fits)){allQ().filter(fits).forEach(q=>inf.seen.delete(q.id));pool=allQ().filter(fits)}
+ if(m.id==='mat'&&(!pool.length||Math.random()<.5))return genMath('mix');
+ if(!pool.length)pool=allQ().filter(q=>q.m===m.id&&!inf.seen.has(q.id));
+ if(!pool.length)pool=allQ().filter(q=>q.m===m.id);
+ return pick(pool);
+}
+async function infMake(){
+ const tok=inf.tok;const [m,ti]=infTopic();
+ const smp=await getSampler();inf.ai=!!smp;
+ let q=null;
+ if(smp){try{const ok=aiParse(await smp.json(aiPrompt(m,ti,1,inf.dif),{modelTier:'default'}),m,ti);if(ok.length){q=ok[0];if(tok===inf.tok){S.gen=[q].concat(S.gen).slice(0,300);saveS()}}}catch(e){inf.src=aiErr(e)}}
+ if(!q)q=infFallback(m,ti);
+ if(tok!==inf.tok)return null;
+ inf.seen.add(q.id);q._topic=m.topicos[ti]?m.topicos[ti].t:'';return q;
+}
+function infPrefetch(){if(!inf.next)inf.next=infMake()}
+async function infShow(){
+ const box=$('#iout'),btn=$('#ibtn');if(!box)return;
+ btn.disabled=true;btn.innerHTML='<span class="spin"></span> Preparando a questão…';
+ box.innerHTML='<div class="info">Preparando uma questão nova com base no tópico…</div>';
+ infPrefetch();const p=inf.next;inf.next=null;const q=await p;
+ if(!q||!$('#iout'))return;
+ inf.q=q;drawInf();
+}
+function drawInf(){
+ const box=$('#iout'),btn=$('#ibtn');if(!box||!inf.q)return;const q=inf.q;
+ btn.disabled=false;btn.textContent='Próxima questão →';
+ $('#iscore').innerHTML=inf.tot?`Nesta sessão: <b>${inf.ok}/${inf.tot}</b> (${Math.round(inf.ok/inf.tot*100)}%)`:'Nesta sessão: nenhuma respondida ainda';
+ $('#iinfo').innerHTML=(q._topic?`Tópico: <b>${esc(q._topic)}</b>. `:'')+(inf.ai===false?'A IA não está disponível nesta visualização: o treino usa o banco e o gerador de matemática.':inf.src?esc(inf.src)+' Mostrando uma questão do banco.':'');inf.src='';
+ mountQ(box,q,{fresh:true,onAnswer:(qq,ok)=>{if(ok==null)return;inf.tot++;if(ok)inf.ok++;$('#iscore').innerHTML=`Nesta sessão: <b>${inf.ok}/${inf.tot}</b> (${Math.round(inf.ok/inf.tot*100)}%)`;infPrefetch()}});
+}
+
 PAGES.gerador=()=>{
- const m=mat(genState.m);
+ const m=mat(genState.m),im=inf.m==='all'?null:mat(inf.m);
  return [`<div class="band"><div class="wrap" style="max-width:900px">
  <h1>Gerador de questões</h1>
- <div class="chips"><button class="chip ${genState.tab==='ia'?'on':''}" data-tab="ia">Questões novas com IA</button><button class="chip ${genState.tab==='mat'?'on':''}" data-tab="mat">Matemática infinita</button><button class="chip ${genState.tab==='real'?'on':''}" data-tab="real">Provas reais</button></div>
+ <div class="chips"><button class="chip ${genState.tab==='inf'?'on':''}" data-tab="inf">Treino infinito</button><button class="chip ${genState.tab==='ia'?'on':''}" data-tab="ia">Lote com IA</button><button class="chip ${genState.tab==='mat'?'on':''}" data-tab="mat">Matemática na hora</button></div>
+ ${genState.tab==='inf'?`
+ <p>Uma questão atrás da outra, <b>sem fim</b>, criada na hora com base nos tópicos do conteúdo programático. Escolha a matéria e o tópico, responda e siga. Enquanto você lê o comentário, a próxima já está sendo preparada.</p>
+ <div class="g3"><label class="f">Matéria<select id="im"><option value="all" ${inf.m==='all'?'selected':''}>Todas (no peso da prova)</option>${M.map(x=>`<option value="${x.id}" ${x.id===inf.m?'selected':''}>${x.nome}</option>`).join('')}</select></label>
+ <label class="f">Tópico<select id="it" ${im?'':'disabled'}><option value="">Todos os tópicos</option>${im?im.topicos.map((t,i)=>`<option value="${i}" ${String(inf.t)===String(i)?'selected':''}>${t.t}</option>`).join(''):''}</select></label>
+ <label class="f">Dificuldade<select id="id">${['fácil','médio','difícil'].map(d=>`<option ${inf.dif===d?'selected':''}>${d}</option>`).join('')}</select></label></div>
+ <div class="row-btns" style="align-items:center"><button class="btn red" id="ibtn">${inf.q?'Próxima questão →':'Começar treino'}</button><span class="note" id="iscore"></span></div>
+ <p class="note" id="iinfo"></p>
+ <div id="iout" style="margin-top:10px"></div>
+ <p class="note">As questões geradas recebem a etiqueta <b>"Gerada com base no tópico"</b> e ficam salvas no seu banco. Questões feitas por IA podem conter erros: confira na lei ou na apostila e use "Explicar de outro jeito".</p>`:''}
  ${genState.tab==='ia'?`
- <p>A IA cria questões <b>inéditas e parecidas com as da prova real</b> (estilo UNEB, CFO PMBA 2025), com explicação de cada alternativa, pegadinha e base legal. Elas ficam salvas no seu banco de questões e no caderno de erros.</p>
+ <p>A IA cria um lote de questões <b>inéditas no estilo UNEB</b>, com explicação de cada alternativa, pegadinha e base legal. Elas ficam salvas no seu banco de questões e no caderno de erros.</p>
  <div class="g3"><label class="f">Matéria<select id="gm">${M.map(x=>`<option value="${x.id}" ${x.id===genState.m?'selected':''}>${x.nome}</option>`).join('')}</select></label>
  <label class="f">Tópico<select id="gt"><option value="">Qualquer tópico da matéria</option>${m.topicos.map((t,i)=>`<option value="${i}" ${String(genState.t)===String(i)?'selected':''}>${t.t}</option>`).join('')}</select></label>
  <label class="f">Dificuldade<select id="gd">${['fácil','médio','difícil'].map(d=>`<option ${genState.dif===d?'selected':''}>${d}</option>`).join('')}</select></label>
@@ -405,21 +487,20 @@ PAGES.gerador=()=>{
  <div id="gout" style="display:grid;gap:14px;margin-top:14px"></div>
  ${S.gen.length?`<p class="note" style="margin-top:14px">Você já tem <b>${S.gen.length}</b> questões geradas salvas. <a href="#questoes" id="seeGen">Ver todas no banco</a>.</p>`:''}`:''}
  ${genState.tab==='mat'?`
- <p>Questões de matemática criadas na hora, com números diferentes a cada clique, no formato da prova. Treine até ficar automático.</p>
+ <p>Questões de matemática criadas na hora, com números diferentes a cada clique e alternativas montadas a partir dos erros mais comuns. Funciona mesmo sem IA.</p>
  <div class="g3"><label class="f">Assunto<select id="mt"><option value="mix">Misturado</option>${MATH.map(([k,n])=>`<option value="${k}" ${genState.mt===k?'selected':''}>${n}</option>`).join('')}</select></label></div>
  <div class="row-btns"><button class="btn red" id="mbtn">Nova questão</button></div>
  <div id="mout" style="margin-top:14px"></div>`:''}
- ${genState.tab==='real'?`
- <p>As provas reais da UNEB estão nos sites abaixo. Resolva a prova real cronometrando e depois peça à IA questões parecidas sobre os temas em que errou.</p>
- <div class="g2">
-  <a class="card" href="https://www.cfopmbm2024.uneb.br/documentos/24979-POLICIA-MILITAR-DA-BAHIA-CFOPM-1-M.pdf"><h3>Prova CFO PMBA 2025 (UNEB)</h3><p class="note">Caderno de questões aplicado em 16/02/2025.</p></a>
-  <a class="card" href="https://www.cfopmbm2024.uneb.br/"><h3>Gabaritos e resultados</h3><p class="note">Site oficial do último concurso.</p></a>
-  <a class="card" href="https://www.qconcursos.com/questoes-militares/provas/uneb-2025-pm-ba-oficial-da-policia-militar"><h3>Prova 2025 resolvida (QConcursos)</h3><p class="note">Questão por questão, com comentários de alunos.</p></a>
-  <a class="card" href="https://www.qconcursos.com/questoes-militares/questoes?examining_board_ids%5B%5D=295"><h3>Todas as questões militares da UNEB</h3><p class="note">Filtre por matéria para treinar o estilo da banca.</p></a>
- </div>
- <div class="bizu"><b>Bizu</b>Antes de usar questões antigas de Direito, confira a data: questões de antes de set/2023 sobre o CPM podem estar <b>desatualizadas</b> (reforma da Lei 14.688/2023).</div>`:''}
  </div></div>`,()=>{
   main.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{genState.tab=b.dataset.tab;route()}));
+  if(genState.tab==='inf'){
+   const reset=()=>{inf.tok++;inf.q=null;inf.next=null};
+   $('#im').addEventListener('change',e=>{inf.m=e.target.value;inf.t='';reset();route()});
+   $('#it').addEventListener('change',e=>{inf.t=e.target.value;reset();$('#iout').innerHTML='';$('#ibtn').textContent='Começar treino'});
+   $('#id').addEventListener('change',e=>{inf.dif=e.target.value;inf.next=null;inf.tok++});
+   $('#ibtn').addEventListener('click',()=>{infShow();window.scrollTo({top:0})});
+   if(inf.q)drawInf();else $('#iscore').innerHTML=inf.tot?`Nesta sessão: <b>${inf.ok}/${inf.tot}</b>`:'';
+  }
   if(genState.tab==='ia'){
    $('#gm').addEventListener('change',e=>{genState.m=e.target.value;genState.t='';route()});
    $('#gt').addEventListener('change',e=>genState.t=e.target.value);
@@ -435,33 +516,16 @@ let genBusy=false;
 async function genIA(){
  if(genBusy)return;const out=$('#gout'),btn=$('#gbtn');
  const smp=await getSampler();
- if(!smp){out.innerHTML='<div class="warn">O gerador com IA não está disponível nesta visualização. Abra a plataforma pelo claude.ai, conectado à sua conta.</div>';return}
+ if(!smp){out.innerHTML='<div class="warn">O gerador com IA não está disponível nesta visualização. Abra a plataforma pelo claude.ai, conectado à sua conta. O "Treino infinito" e a "Matemática na hora" funcionam mesmo assim.</div>';return}
  genBusy=true;btn.disabled=true;btn.innerHTML='<span class="spin"></span> Gerando…';out.innerHTML='<div class="info">A IA está escrevendo as questões. Isso leva alguns segundos.</div>';
  const m=mat(genState.m);const ti=genState.t===''?null:+genState.t;
- const ref=ti==null?m.topicos.map(t=>t.t).join('; '):strip(m.topicos[ti].t+'. '+m.topicos[ti].txt+' '+(m.topicos[ti].bizu||'')+' '+(m.topicos[ti].pega||'')).slice(0,1800);
- const prompt=`Você é um professor experiente de cursinho preparatório para o concurso de Oficial (CFO) da Polícia Militar da Bahia, cuja última banca foi a UNEB.
-Crie ${genState.n} questão(ões) INÉDITA(S) de múltipla escolha, com 5 alternativas (A a E) e apenas UMA correta, no estilo das provas reais da UNEB para o CFO PMBA (2025): enunciados objetivos, alternativas plausíveis, ${m.id==='dir'?'cobrança da letra da lei aplicada a casos práticos de policiamento':m.id==='port'?'frases ou trechos curtos para análise, como a banca faz':m.id==='hum'?'valorizando a História e a Geografia da Bahia quando couber':'cálculos diretos e curtos'}.
-Matéria: ${m.nome}. ${ti==null?'Tópicos possíveis: '+ref:'Tópico: '+ref}
-Dificuldade: ${genState.dif}.
-Use somente informações corretas e a legislação vigente em dezembro de 2026 (considere, quando pertinente: Lei 14.688/2023 que reformou o CPM, Lei 13.491/2017, Lei 14.751/2023, Lei 14.230/2021, Lei 14.532/2023, Lei 14.994/2024, Decreto 12.341/2024, Lei 13.869/2019, Lei 9.455/97). Não copie questões existentes. Varie a posição da alternativa correta.
-REGRAS CONTRA PISTAS (obrigatórias): as 5 alternativas devem ter tamanho e nível de detalhe parecidos; a correta NÃO pode ser a mais longa, a mais completa nem a única com ressalvas ("em regra", "salvo"); as erradas devem ser plausíveis e errar só um detalhe (prazo, número, órgão, exceção, autor, data), como faz a banca, nunca absurdas; palavras como "sempre", "nunca", "apenas" podem aparecer também na correta; não use "todas as anteriores" nem "nenhuma das anteriores".
-Para CADA alternativa, explique em uma frase curta por que ela está certa ou errada. Indique a pegadinha da banca e a base legal ou fonte.
-Responda SOMENTE com JSON válido, sem texto fora dele, neste formato:
-{"questoes":[{"enunciado":"...","alternativas":[{"texto":"...","correta":false,"explicacao":"..."},{"texto":"...","correta":true,"explicacao":"..."}],"pegadinha":"...","base":"..."}]}
-Escreva em português do Brasil.`;
  try{
-  const res=await smp.json(prompt,{modelTier:'default'});
-  const arr=(res&&Array.isArray(res.questoes))?res.questoes:[];
-  const ok=[];
-  arr.forEach((x,k)=>{const alts=Array.isArray(x&&x.alternativas)?x.alternativas.slice(0,5):[];if(alts.length!==5)return;const ci=alts.findIndex(a=>a&&a.correta===true);if(ci<0||alts.filter(a=>a&&a.correta===true).length!==1)return;
-   const mix=shuffle(alts.map((a,j)=>({a,j})));
-   ok.push(sanitizeGen({id:'g'+now()+k,m:m.id,t:ti==null?'':ti,e:x.enunciado,a:mix.map(o=>[o.a.texto,o.a.explicacao]),c:mix.findIndex(o=>o.j===ci),p:x.pegadinha,base:x.base,t0:now()}))});
+  const ok=aiParse(await smp.json(aiPrompt(m,ti,genState.n,genState.dif),{modelTier:'default'}),m,ti);
   if(!ok.length)throw {code:'parse'};
-  S.gen=ok.concat(S.gen).slice(0,150);saveS();
+  S.gen=ok.concat(S.gen).slice(0,300);saveS();
   out.innerHTML='';ok.forEach((q,k)=>{const d=document.createElement('div');out.appendChild(d);mountQ(d,q,{head:`<span class="note">Questão gerada ${k+1} de ${ok.length} · </span>`})});
  }catch(err){
-  out.innerHTML='';const w=document.createElement('div');w.className='warn';
-  w.textContent=err&&err.code==='rate_limited'?'Muitos pedidos seguidos. Espere um minuto e tente de novo.':err&&err.code==='not_granted'?'Você precisa permitir que a página use o Claude para gerar questões.':'Não consegui gerar questões válidas desta vez. Tente de novo.';out.appendChild(w);
+  out.innerHTML='';const w=document.createElement('div');w.className='warn';w.textContent=aiErr(err);out.appendChild(w);
  }
  genBusy=false;btn.disabled=false;btn.textContent='Gerar mais questões';
 }
@@ -480,7 +544,7 @@ PAGES.simulado=()=>{
   return [`<div class="band"><div class="wrap" style="max-width:880px">
   <div class="qhead" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h2 style="margin:0">Simulado · ${sim.i+1}/${sim.qs.length}</h2><span class="timer" id="tmr"></span></div>
   <div class="chips">${sim.qs.map((x,j)=>`<button class="chip ${j===sim.i?'on':''}" data-go="${j}" style="min-width:44px;padding:9px 0;${sim.pick[j]!=null&&j!==sim.i?'border-color:var(--blue);font-weight:800':''}">${j+1}</button>`).join('')}</div>
-  <div class="qcard"><span class="qtag" style="background:${mat(q.m).cor}">${NC[q.m]}</span><p class="qe">${q.gen?esc(q.e):q.e}</p>
+  <div class="qcard"><span class="qtag" style="background:${mat(q.m).cor}">${NC[q.m]}</span>${qTag(q)}<p class="qe">${q.gen?esc(q.e):q.e}</p>
   ${q.a.map((a,j)=>`<button class="alt ${sim.pick[sim.i]===j?'picked':''}" data-sp="${j}"><span class="l">${LET[j]}</span><span>${q.gen?esc(a[0]):a[0]}</span></button>`).join('')}</div>
   <div class="pager"><button class="btn ghost" id="sprev">← Anterior</button><button class="btn" id="snext">Próxima →</button><button class="btn red" id="send">Entregar simulado</button></div>
   </div></div>`,()=>{
@@ -512,7 +576,7 @@ function startSim(n,tm){
  sim={qs:fin,pick:fin.map(()=>null),i:0,start:now(),lim:tm?Math.round(tm*n*60):0,done:false,used:0};route();
 }
 function tick(){clearInterval(simTimer);const el=$('#tmr');const upd=()=>{if(!sim||sim.done){clearInterval(simTimer);return}const el2=$('#tmr');const used=Math.floor((now()-sim.start)/1000);if(sim.lim){const left=sim.lim-used;if(left<=0){finishSim();return}if(el2)el2.textContent='⏱ '+Math.floor(left/60)+':'+String(left%60).padStart(2,'0')}else if(el2)el2.textContent='⏱ '+Math.floor(used/60)+' min'};upd();simTimer=setInterval(upd,1000);cleanup=()=>clearInterval(simTimer)}
-function finishSim(){clearInterval(simTimer);sim.used=Math.floor((now()-sim.start)/1000);sim.done=true;sim.qs.forEach((q,j)=>{if(sim.pick[j]!=null&&!q.real)S.ans[q.id]={ok:sim.pick[j]===q.c,pick:sim.pick[j],t:now(),m:q.m}});saveS();route()}
+function finishSim(){clearInterval(simTimer);sim.used=Math.floor((now()-sim.start)/1000);sim.done=true;sim.qs.forEach((q,j)=>{if(sim.pick[j]!=null&&!q.tpl)S.ans[q.id]={ok:sim.pick[j]===q.c,pick:sim.pick[j],t:now(),m:q.m}});saveS();route()}
 
 /* ---------- Caderno de erros ---------- */
 PAGES.erros=()=>{
@@ -603,7 +667,7 @@ PAGES.taf=()=>[`<div class="band"><div class="wrap"><h1>TAF: o novo teste de 6 p
  <div class="card"><h3>Treino de 12 semanas</h3><div class="steps">${T.treino.map(([a,b])=>`<div class="step"><div class="n"></div><div><b>${a}</b><br>${b}</div></div>`).join('')}</div><div class="bizu"><b>Bizu</b>Se você não nada bem, matricule-se na natação já. Natação não se resolve em 4 semanas.</div></div></div></div></div>`];
 
 PAGES.fontes=()=>{const src=[['Gran Cursos: PM BA Oficial, 200 vagas','https://blog.grancursosonline.com.br/concurso-pm-ba-oficial/'],['Gran Cursos: PM BA, 2.700 vagas autorizadas','https://blog.grancursosonline.com.br/concurso-pm-ba/'],['Direção Concursos: edital até fev/2027','https://www.direcaoconcursos.com.br/noticias/concurso-pm-ba-edital-ate-fevereiro-2027'],['Estratégia: edital PM BA Oficial 2024','https://www.estrategiaconcursos.com.br/blog/concurso-pm-ba-edital-publicado-oficial-2024/'],['Edital CFOPM/BM 2024 (UNEB)','https://www.cfopmbm2024.uneb.br/documentos/Edital_CFOPM-BM-2025-DOE.pdf'],['Rumo Concursos: prova de oficial da PMBA','https://rumoconcursos.com.br/blog/concurso-cfo-pmba/'],['QConcursos: prova UNEB 2025','https://www.qconcursos.com/questoes-militares/provas/uneb-2025-pm-ba-oficial-da-policia-militar'],['Rumo Concursos: salário PMBA por patente','https://rumoconcursos.com.br/blog/salario-pmba-por-patente/'],['Correio: novo TAF da PMBA','https://www.correio24horas.com.br/bahia/pm-da-bahia-aumenta-exigencias-do-teste-fisico-e-inclui-novas-provas-no-taf-veja-mudancas-1226'],['Mais Oeste: índices do novo TAF','https://maisoeste.com.br/policia-militar-da-bahia-define-novas-regras-para-concursos-e-estabelece-seis-provas-no-taf'],['Lei 14.751/2023 (Planalto)','https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14751.htm'],['Senado: nova lei orgânica das PMs','https://www12.senado.leg.br/noticias/infomaterias/2023/12/entenda-a-nova-lei-organica-das-pms-e-dos-bombeiros-militares'],['Migalhas: Lei 14.688/2023 e o CPM','https://www.migalhas.com.br/depeso/395684/a-lei-14-688-23-e-a-compatibilizacao-do-cp-militar-com-o-cp-comum'],['Lei 7.990/2001, Estatuto da PMBA (SAEB)','https://www.ba.gov.br/administracao/sites/site-saeb/files/migracao_2024/uploads/lei_est_7_990_27-12-01_dispoe-sobreestatutodos.pdf']];
- return [`<div class="band"><div class="wrap"><h1>Fontes e transparência</h1><p>Conteúdo montado com notícias e cursinhos de dezembro de 2026. O PDF do edital da UNEB não pôde ser aberto diretamente, então o conteúdo programático segue os trechos encontrados do edital de 2024. <b>Quando o novo edital sair, confira cada tópico.</b> As questões do banco e as geradas por IA são inéditas e não reproduzem provas reais; para as reais, use a aba "Provas reais" do gerador.</p>
+ return [`<div class="band"><div class="wrap"><h1>Fontes e transparência</h1><p>Conteúdo montado com notícias e cursinhos de dezembro de 2026. O PDF do edital da UNEB não pôde ser aberto diretamente, então o conteúdo programático segue os trechos encontrados do edital de 2024. <b>Quando o novo edital sair, confira cada tópico.</b> As questões do banco ("Inédita · estilo UNEB") e as geradas ("Gerada com base no tópico") não reproduzem provas. Questões reais só aparecem com a etiqueta verde "Questão real", com banca, ano e número.</p>
  <p>Seus dados (progresso, respostas e anotações) ficam na sua conta, num espaço privado, e também neste navegador.</p>
  <ul>${src.map(([n,u])=>`<li style="margin:6px 0"><a href="${u}">${n}</a></li>`).join('')}</ul></div></div>`]};
 

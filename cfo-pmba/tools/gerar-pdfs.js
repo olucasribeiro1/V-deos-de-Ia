@@ -3,12 +3,12 @@
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const { chromium } = require('playwright');
 const ROOT = path.join(__dirname, '..');
-const ctx = { window: {} }; vm.createContext(ctx);
-for (const f of ['conteudo.js', 'questoes.js', ...['port', 'dir', 'hum', 'mat', 'ing', 'inf'].map(m => 'apostila/' + m + '.js')])
+const ctx = {}; ctx.window = ctx; vm.createContext(ctx);
+for (const f of ['conteudo.js', ...['port', 'dir', 'hum', 'mat', 'ing', 'inf'].map(m => 'apostila/' + m + '.js'), 'questoes.js', 'questoes-reais.js', 'extra/_base.js', 'extra/port.js', 'extra/dir.js', 'extra/hum.js', 'extra/mat.js', 'extra/ing-inf.js'])
   vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx);
 const { MATERIAS: M, QUESTOES: Q, REDACAO: R, TAF: T, APOSTILA: AP } = ctx.window;
 const LET = 'ABCDE';
-const DATA = '11/12/2026';
+const DATA = '12/12/2026';
 const FILES = { port: 'CFO-PMBA-Portugues.pdf', dir: 'CFO-PMBA-Direito.pdf', hum: 'CFO-PMBA-Ciencias-Humanas.pdf', mat: 'CFO-PMBA-Matematica.pdf', ing: 'CFO-PMBA-Ingles.pdf', inf: 'CFO-PMBA-Informatica.pdf', all: 'CFO-PMBA-Apostila-Completa.pdf', red: 'CFO-PMBA-Redacao-e-TAF.pdf' };
 
 const CSS = `
@@ -50,7 +50,7 @@ th{background:#eef2f9}
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const cover = (title, sub, cor) => `<section class="cover" style="--c:${cor}"><div><span class="tag">Pré-edital · atualizado em ${DATA}</span><h1>${title}</h1><div class="sub">${sub}</div><div class="bar"></div></div>
-<div style="font-size:11pt;opacity:.9">CFO PMBA · Curso de Formação de Oficiais da Polícia Militar da Bahia<br>Material de estudo pessoal, independente, sem vínculo com a PMBA ou com a banca. Confira tudo no edital oficial.</div></section>`;
+<div style="font-size:11pt;opacity:.9">Águia Aprovado · CFO PMBA, Curso de Formação de Oficiais da Polícia Militar da Bahia<br>Material de estudo pessoal, independente, sem vínculo com a PMBA ou com a banca. Confira tudo no edital oficial.</div></section>`;
 
 function materia(m, opts = {}) {
   const ap = AP[m.id] || [];
@@ -106,7 +106,7 @@ const doc = (title, body) => `<!DOCTYPE html><html lang="pt-BR"><head><meta char
     await p.setContent(doc(title, body), { waitUntil: 'load' });
     await p.pdf({ path: path.join(out, FILES[key]), format: 'A4', printBackground: true, displayHeaderFooter: true, preferCSSPageSize: true,
       headerTemplate: '<span></span>',
-      footerTemplate: `<div style="font:8px Arial;color:#667;width:100%;padding:0 15mm;display:flex;justify-content:space-between"><span>${esc(title)} · CFO PMBA</span><span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>` });
+      footerTemplate: `<div style="font:8px Arial;color:#667;width:100%;padding:0 15mm;display:flex;justify-content:space-between"><span>${esc(title)} · Águia Aprovado</span><span><span class="pageNumber"></span>/<span class="totalPages"></span></span></div>` });
     console.log('ok', FILES[key]);
   };
   for (const m of M) await make(m.id, 'Apostila de ' + m.nome, cover(m.nome, 'Apostila completa: resumo, bizus, pegadinhas, aprofundamento e questões comentadas', m.cor) + materia(m));
